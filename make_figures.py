@@ -12,7 +12,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import NullLocator
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent
 TOY = ROOT / "toy_experiment" / "results"
 LLM = ROOT / "llm_experiment" / "results"
 OUT = Path(__file__).resolve().parent / "figures"
