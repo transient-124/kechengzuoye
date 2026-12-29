@@ -1,0 +1,22 @@
+# 版本备份目录（保留在本地，不入库）
+paper_backup_*/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# LaTeX 编译中间产物
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.xdv
+paper/indent.log
+paper/build-check.txt
+
+# 语言模型实验数据（由 data.py 生成/下载，体积大）
+llm_experiment/data/

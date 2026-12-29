@@ -1,0 +1,42 @@
+{
+  "trials": 12,
+  "proxy_tokens": 20000000,
+  "seed": 0,
+  "search_seed": 1234,
+  "eval_tokens": 524288,
+  "spaces": {
+    "muon_std": {
+      "lr_muon": {"dist": "loguniform", "low": 0.003, "high": 0.05},
+      "wd": {"dist": "choice", "values": [0.01, 0.05, 0.1, 0.2]},
+      "momentum": {"dist": "choice", "values": [0.9, 0.95, 0.99]},
+      "lr_sgd": {"dist": "loguniform", "low": 0.003, "high": 0.1}
+    },
+    "muon_nowd": {
+      "lr_muon": {"dist": "loguniform", "low": 0.003, "high": 0.05},
+      "momentum": {"dist": "choice", "values": [0.9, 0.95, 0.99]},
+      "lr_sgd": {"dist": "loguniform", "low": 0.003, "high": 0.1}
+    },
+    "muon_ns3": {
+      "lr_muon": {"dist": "loguniform", "low": 0.003, "high": 0.05},
+      "wd": {"dist": "choice", "values": [0.01, 0.05, 0.1, 0.2]},
+      "momentum": {"dist": "choice", "values": [0.9, 0.95, 0.99]},
+      "lr_sgd": {"dist": "loguniform", "low": 0.003, "high": 0.1}
+    },
+    "sgd": {
+      "lr_sgd": {"dist": "loguniform", "low": 0.01, "high": 1.0},
+      "momentum": {"dist": "choice", "values": [0.9, 0.95, 0.99]}
+    },
+    "muon_all2d": {
+      "lr_muon": {"dist": "loguniform", "low": 0.003, "high": 0.05},
+      "wd": {"dist": "choice", "values": [0.01, 0.05, 0.1, 0.2]},
+      "momentum": {"dist": "choice", "values": [0.9, 0.95, 0.99]},
+      "lr_sgd": {"dist": "loguniform", "low": 0.003, "high": 0.1}
+    },
+    "muon_ns1": {
+      "lr_muon": {"dist": "loguniform", "low": 0.003, "high": 0.05},
+      "wd": {"dist": "choice", "values": [0.01, 0.05, 0.1, 0.2]},
+      "momentum": {"dist": "choice", "values": [0.9, 0.95, 0.99]},
+      "lr_sgd": {"dist": "loguniform", "low": 0.003, "high": 0.1}
+    }
+  }
+}

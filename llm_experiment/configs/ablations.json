@@ -1,0 +1,35 @@
+{
+  "base_method": "muon_std",
+  "ns_lr_heatmap": {
+    "ns_steps": [1, 2, 3, 5, 8],
+    "lr_factors": [0.25, 0.5, 1.0, 2.0, 4.0],
+    "tokens": 20000000,
+    "seed": 0
+  },
+  "ns_momentum": {
+    "ns_steps": [1, 3, 5],
+    "momentum": [0.9, 0.99],
+    "tokens": 20000000,
+    "seed": 0
+  },
+  "wd": {
+    "values": [0.0, 0.01, 0.1],
+    "tokens": 50000000,
+    "seed": 0
+  },
+  "rms": {
+    "values": [0.1, 0.2, 0.3],
+    "tokens": 50000000,
+    "seed": 0
+  },
+  "momentum": {
+    "values": [0.9, 0.95, 0.99],
+    "tokens": 50000000,
+    "seed": 0
+  },
+  "batch": {
+    "values": [262144, 524288, 1048576],
+    "tokens": 50000000,
+    "seed": 0
+  }
+}

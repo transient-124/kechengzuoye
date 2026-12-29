@@ -1,0 +1,30 @@
+[
+  {
+    "micro_batch": 16,
+    "micro_tokens": 4096,
+    "grad_accum": 64,
+    "steps": 20,
+    "status": "ok",
+    "sec_per_step": 3.016410035,
+    "ms_per_micro_step": 47.131406796875,
+    "tokens_per_sec": 86905.95673608413,
+    "peak_mem_allocated_mb": 1556.8095703125,
+    "peak_mem_reserved_mb": 2554.0,
+    "eval_tokens_per_sec": 366585.9501862346,
+    "final_val_loss": 6.792552314698696
+  },
+  {
+    "micro_batch": 32,
+    "micro_tokens": 8192,
+    "grad_accum": 32,
+    "steps": 20,
+    "status": "ok",
+    "sec_per_step": 2.3984840849999998,
+    "ms_per_micro_step": 74.95262765624999,
+    "tokens_per_sec": 109295.701247065,
+    "peak_mem_allocated_mb": 2461.09228515625,
+    "peak_mem_reserved_mb": 2944.0,
+    "eval_tokens_per_sec": 342979.99457813654,
+    "final_val_loss": 6.793023966252804
+  }
+]

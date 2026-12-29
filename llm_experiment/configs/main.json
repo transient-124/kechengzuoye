@@ -1,0 +1,14 @@
+{
+  "tokens": 200000000,
+  "seeds": [0, 1, 2],
+  "methods": ["muon_std", "muon_nowd", "muon_ns1", "muon_ns3", "sgd", "muon_all2d"],
+  "batch_tokens": 262144,
+  "micro_batch": 32,
+  "eval_tokens": 524288,
+  "eval_batch": 32,
+  "eval_every": 100,
+  "nuclear_every": 50,
+  "attn_every": 50,
+  "vram_fraction": 0.5,
+  "threads": 16
+}

@@ -1,0 +1,1052 @@
+{
+  "muon_std": {
+    "method": "muon_std",
+    "proxy_tokens": 20000000,
+    "n_trials": 12,
+    "n_ok": 12,
+    "n_diverged": 0,
+    "n_error": 0,
+    "n_missing": 0,
+    "trials": [
+      {
+        "run_id": "tune_muon_std_t00",
+        "trial": 0,
+        "params": {
+          "lr_muon": 0.045497,
+          "wd": 0.2,
+          "momentum": 0.9,
+          "lr_sgd": 0.00308
+        },
+        "status": "ok",
+        "val_loss": 5.93958056718111,
+        "throughput": 135903.26226482945
+      },
+      {
+        "run_id": "tune_muon_std_t01",
+        "trial": 1,
+        "params": {
+          "lr_muon": 0.038922,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.034089
+        },
+        "status": "ok",
+        "val_loss": 4.8976853638887405,
+        "throughput": 133484.71049915688
+      },
+      {
+        "run_id": "tune_muon_std_t02",
+        "trial": 2,
+        "params": {
+          "lr_muon": 0.003957,
+          "wd": 0.1,
+          "momentum": 0.9,
+          "lr_sgd": 0.003189
+        },
+        "status": "ok",
+        "val_loss": 5.883917406201363,
+        "throughput": 126866.4229013907
+      },
+      {
+        "run_id": "tune_muon_std_t03",
+        "trial": 3,
+        "params": {
+          "lr_muon": 0.048162,
+          "wd": 0.01,
+          "momentum": 0.95,
+          "lr_sgd": 0.029136
+        },
+        "status": "ok",
+        "val_loss": 4.870511755347252,
+        "throughput": 126394.1359005877
+      },
+      {
+        "run_id": "tune_muon_std_t04",
+        "trial": 4,
+        "params": {
+          "lr_muon": 0.011716,
+          "wd": 0.2,
+          "momentum": 0.9,
+          "lr_sgd": 0.004132
+        },
+        "status": "ok",
+        "val_loss": 5.652088783681393,
+        "throughput": 126975.92992307025
+      },
+      {
+        "run_id": "tune_muon_std_t05",
+        "trial": 5,
+        "params": {
+          "lr_muon": 0.022325,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.016534
+        },
+        "status": "ok",
+        "val_loss": 5.118740431964397,
+        "throughput": 126712.76034416782
+      },
+      {
+        "run_id": "tune_muon_std_t06",
+        "trial": 6,
+        "params": {
+          "lr_muon": 0.045299,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.020005
+        },
+        "status": "ok",
+        "val_loss": 5.146947883069515,
+        "throughput": 126945.29896845685
+      },
+      {
+        "run_id": "tune_muon_std_t07",
+        "trial": 7,
+        "params": {
+          "lr_muon": 0.011127,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.022849
+        },
+        "status": "ok",
+        "val_loss": 4.877566859126091,
+        "throughput": 126693.66054930183
+      },
+      {
+        "run_id": "tune_muon_std_t08",
+        "trial": 8,
+        "params": {
+          "lr_muon": 0.006405,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.008663
+        },
+        "status": "ok",
+        "val_loss": 5.369561202824116,
+        "throughput": 127144.94509790461
+      },
+      {
+        "run_id": "tune_muon_std_t09",
+        "trial": 9,
+        "params": {
+          "lr_muon": 0.032803,
+          "wd": 0.1,
+          "momentum": 0.9,
+          "lr_sgd": 0.029877
+        },
+        "status": "ok",
+        "val_loss": 4.635401077568531,
+        "throughput": 126728.71568746699
+      },
+      {
+        "run_id": "tune_muon_std_t10",
+        "trial": 10,
+        "params": {
+          "lr_muon": 0.005267,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.003843
+        },
+        "status": "ok",
+        "val_loss": 5.911907523870468,
+        "throughput": 137925.74706002028
+      },
+      {
+        "run_id": "tune_muon_std_t11",
+        "trial": 11,
+        "params": {
+          "lr_muon": 0.007667,
+          "wd": 0.2,
+          "momentum": 0.99,
+          "lr_sgd": 0.011266
+        },
+        "status": "ok",
+        "val_loss": 5.1946030259132385,
+        "throughput": 139027.26165204946
+      }
+    ],
+    "best": {
+      "lr_muon": 0.032803,
+      "wd": 0.1,
+      "momentum": 0.9,
+      "lr_sgd": 0.029877,
+      "sgd_momentum": 0.9,
+      "rms_scale": 0.2,
+      "ns_steps": 5
+    },
+    "best_val_loss": 4.635401077568531,
+    "best_run_id": "tune_muon_std_t09",
+    "median_val_loss": 5.170775454491377,
+    "min_val_loss": 4.635401077568531,
+    "max_val_loss": 5.93958056718111
+  },
+  "muon_nowd": {
+    "method": "muon_nowd",
+    "proxy_tokens": 20000000,
+    "n_trials": 12,
+    "n_ok": 12,
+    "n_diverged": 0,
+    "n_error": 0,
+    "n_missing": 0,
+    "trials": [
+      {
+        "run_id": "tune_muon_nowd_t00",
+        "trial": 0,
+        "params": {
+          "lr_muon": 0.027488,
+          "momentum": 0.9,
+          "lr_sgd": 0.004227
+        },
+        "status": "ok",
+        "val_loss": 5.624865345656872,
+        "throughput": 133076.99704664687
+      },
+      {
+        "run_id": "tune_muon_nowd_t01",
+        "trial": 1,
+        "params": {
+          "lr_muon": 0.012443,
+          "momentum": 0.99,
+          "lr_sgd": 0.018784
+        },
+        "status": "ok",
+        "val_loss": 4.973639495670795,
+        "throughput": 124224.71298020109
+      },
+      {
+        "run_id": "tune_muon_nowd_t02",
+        "trial": 2,
+        "params": {
+          "lr_muon": 0.016295,
+          "momentum": 0.99,
+          "lr_sgd": 0.052446
+        },
+        "status": "ok",
+        "val_loss": 4.666827812790871,
+        "throughput": 123784.22085463948
+      },
+      {
+        "run_id": "tune_muon_nowd_t03",
+        "trial": 3,
+        "params": {
+          "lr_muon": 0.025157,
+          "momentum": 0.9,
+          "lr_sgd": 0.010407
+        },
+        "status": "ok",
+        "val_loss": 5.05022157728672,
+        "throughput": 123591.3974706371
+      },
+      {
+        "run_id": "tune_muon_nowd_t04",
+        "trial": 4,
+        "params": {
+          "lr_muon": 0.012996,
+          "momentum": 0.95,
+          "lr_sgd": 0.007354
+        },
+        "status": "ok",
+        "val_loss": 5.313400439918041,
+        "throughput": 124465.7404122178
+      },
+      {
+        "run_id": "tune_muon_nowd_t05",
+        "trial": 5,
+        "params": {
+          "lr_muon": 0.039001,
+          "momentum": 0.99,
+          "lr_sgd": 0.054999
+        },
+        "status": "ok",
+        "val_loss": 4.7417246624827385,
+        "throughput": 136617.7854449685
+      },
+      {
+        "run_id": "tune_muon_nowd_t06",
+        "trial": 6,
+        "params": {
+          "lr_muon": 0.03561,
+          "momentum": 0.99,
+          "lr_sgd": 0.003161
+        },
+        "status": "ok",
+        "val_loss": 6.204412281513214,
+        "throughput": 128982.56818576981
+      },
+      {
+        "run_id": "tune_muon_nowd_t07",
+        "trial": 7,
+        "params": {
+          "lr_muon": 0.022414,
+          "momentum": 0.9,
+          "lr_sgd": 0.025292
+        },
+        "status": "ok",
+        "val_loss": 4.625863067805767,
+        "throughput": 123492.16306755357
+      },
+      {
+        "run_id": "tune_muon_nowd_t08",
+        "trial": 8,
+        "params": {
+          "lr_muon": 0.023105,
+          "momentum": 0.9,
+          "lr_sgd": 0.026244
+        },
+        "status": "ok",
+        "val_loss": 4.609869547188282,
+        "throughput": 123973.5403965807
+      },
+      {
+        "run_id": "tune_muon_nowd_t09",
+        "trial": 9,
+        "params": {
+          "lr_muon": 0.037585,
+          "momentum": 0.9,
+          "lr_sgd": 0.090327
+        },
+        "status": "ok",
+        "val_loss": 4.331136163324118,
+        "throughput": 123868.93697021503
+      },
+      {
+        "run_id": "tune_muon_nowd_t10",
+        "trial": 10,
+        "params": {
+          "lr_muon": 0.018999,
+          "momentum": 0.9,
+          "lr_sgd": 0.007684
+        },
+        "status": "ok",
+        "val_loss": 5.225973181426525,
+        "throughput": 126573.21512632858
+      },
+      {
+        "run_id": "tune_muon_nowd_t11",
+        "trial": 11,
+        "params": {
+          "lr_muon": 0.007946,
+          "momentum": 0.95,
+          "lr_sgd": 0.052659
+        },
+        "status": "ok",
+        "val_loss": 4.513030648231506,
+        "throughput": 124952.61619844353
+      }
+    ],
+    "best": {
+      "lr_muon": 0.037585,
+      "momentum": 0.9,
+      "lr_sgd": 0.090327,
+      "sgd_momentum": 0.9,
+      "rms_scale": 0.2,
+      "ns_steps": 5,
+      "wd": 0.0
+    },
+    "best_val_loss": 4.331136163324118,
+    "best_run_id": "tune_muon_nowd_t09",
+    "median_val_loss": 4.857682079076767,
+    "min_val_loss": 4.331136163324118,
+    "max_val_loss": 6.204412281513214
+  },
+  "muon_ns3": {
+    "method": "muon_ns3",
+    "proxy_tokens": 20000000,
+    "n_trials": 12,
+    "n_ok": 12,
+    "n_diverged": 0,
+    "n_error": 0,
+    "n_missing": 0,
+    "trials": [
+      {
+        "run_id": "tune_muon_ns3_t00",
+        "trial": 0,
+        "params": {
+          "lr_muon": 0.015232,
+          "wd": 0.05,
+          "momentum": 0.95,
+          "lr_sgd": 0.039844
+        },
+        "status": "ok",
+        "val_loss": 4.965649537742138,
+        "throughput": 125122.08756224526
+      },
+      {
+        "run_id": "tune_muon_ns3_t01",
+        "trial": 1,
+        "params": {
+          "lr_muon": 0.012342,
+          "wd": 0.01,
+          "momentum": 0.9,
+          "lr_sgd": 0.010211
+        },
+        "status": "ok",
+        "val_loss": 5.3180974796414375,
+        "throughput": 123532.02848483853
+      },
+      {
+        "run_id": "tune_muon_ns3_t02",
+        "trial": 2,
+        "params": {
+          "lr_muon": 0.003985,
+          "wd": 0.05,
+          "momentum": 0.9,
+          "lr_sgd": 0.003437
+        },
+        "status": "ok",
+        "val_loss": 5.9453175365924835,
+        "throughput": 123912.81060143586
+      },
+      {
+        "run_id": "tune_muon_ns3_t03",
+        "trial": 3,
+        "params": {
+          "lr_muon": 0.028601,
+          "wd": 0.01,
+          "momentum": 0.9,
+          "lr_sgd": 0.007599
+        },
+        "status": "ok",
+        "val_loss": 5.5831145122647285,
+        "throughput": 123925.38481306942
+      },
+      {
+        "run_id": "tune_muon_ns3_t04",
+        "trial": 4,
+        "params": {
+          "lr_muon": 0.01523,
+          "wd": 0.01,
+          "momentum": 0.9,
+          "lr_sgd": 0.010678
+        },
+        "status": "ok",
+        "val_loss": 5.37022789567709,
+        "throughput": 124012.87338039598
+      },
+      {
+        "run_id": "tune_muon_ns3_t05",
+        "trial": 5,
+        "params": {
+          "lr_muon": 0.007709,
+          "wd": 0.1,
+          "momentum": 0.99,
+          "lr_sgd": 0.016405
+        },
+        "status": "ok",
+        "val_loss": 5.230104207992554,
+        "throughput": 124566.01442476852
+      },
+      {
+        "run_id": "tune_muon_ns3_t06",
+        "trial": 6,
+        "params": {
+          "lr_muon": 0.00428,
+          "wd": 0.05,
+          "momentum": 0.9,
+          "lr_sgd": 0.017466
+        },
+        "status": "ok",
+        "val_loss": 4.965564154088497,
+        "throughput": 124407.8387536994
+      },
+      {
+        "run_id": "tune_muon_ns3_t07",
+        "trial": 7,
+        "params": {
+          "lr_muon": 0.014482,
+          "wd": 0.01,
+          "momentum": 0.9,
+          "lr_sgd": 0.016585
+        },
+        "status": "ok",
+        "val_loss": 5.124292626976967,
+        "throughput": 124627.53220166212
+      },
+      {
+        "run_id": "tune_muon_ns3_t08",
+        "trial": 8,
+        "params": {
+          "lr_muon": 0.015043,
+          "wd": 0.05,
+          "momentum": 0.99,
+          "lr_sgd": 0.004349
+        },
+        "status": "ok",
+        "val_loss": 6.0811629220843315,
+        "throughput": 124443.1255200274
+      },
+      {
+        "run_id": "tune_muon_ns3_t09",
+        "trial": 9,
+        "params": {
+          "lr_muon": 0.041861,
+          "wd": 0.01,
+          "momentum": 0.95,
+          "lr_sgd": 0.0513
+        },
+        "status": "ok",
+        "val_loss": 5.057482145726681,
+        "throughput": 129410.29737083794
+      },
+      {
+        "run_id": "tune_muon_ns3_t10",
+        "trial": 10,
+        "params": {
+          "lr_muon": 0.003865,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.079174
+        },
+        "status": "ok",
+        "val_loss": 5.17488120496273,
+        "throughput": 125259.48923475463
+      },
+      {
+        "run_id": "tune_muon_ns3_t11",
+        "trial": 11,
+        "params": {
+          "lr_muon": 0.028722,
+          "wd": 0.05,
+          "momentum": 0.95,
+          "lr_sgd": 0.01229
+        },
+        "status": "ok",
+        "val_loss": 5.45591925829649,
+        "throughput": 125463.44508817316
+      }
+    ],
+    "best": {
+      "lr_muon": 0.00428,
+      "wd": 0.05,
+      "momentum": 0.9,
+      "lr_sgd": 0.017466,
+      "sgd_momentum": 0.9,
+      "rms_scale": 0.2,
+      "ns_steps": 3
+    },
+    "best_val_loss": 4.965564154088497,
+    "best_run_id": "tune_muon_ns3_t06",
+    "median_val_loss": 5.274100843816996,
+    "min_val_loss": 4.965564154088497,
+    "max_val_loss": 6.0811629220843315
+  },
+  "sgd": {
+    "method": "sgd",
+    "proxy_tokens": 20000000,
+    "n_trials": 12,
+    "n_ok": 10,
+    "n_diverged": 2,
+    "n_error": 0,
+    "n_missing": 0,
+    "trials": [
+      {
+        "run_id": "tune_sgd_t00",
+        "trial": 0,
+        "params": {
+          "lr_sgd": 0.022044,
+          "momentum": 0.99
+        },
+        "status": "ok",
+        "val_loss": 6.150583408772945,
+        "throughput": 126943.66434034727
+      },
+      {
+        "run_id": "tune_sgd_t01",
+        "trial": 1,
+        "params": {
+          "lr_sgd": 0.09186,
+          "momentum": 0.9
+        },
+        "status": "ok",
+        "val_loss": 5.905159622430801,
+        "throughput": 127065.37687699299
+      },
+      {
+        "run_id": "tune_sgd_t02",
+        "trial": 2,
+        "params": {
+          "lr_sgd": 0.015002,
+          "momentum": 0.9
+        },
+        "status": "ok",
+        "val_loss": 5.903994202613831,
+        "throughput": 126841.08501313803
+      },
+      {
+        "run_id": "tune_sgd_t03",
+        "trial": 3,
+        "params": {
+          "lr_sgd": 0.071567,
+          "momentum": 0.9
+        },
+        "status": "ok",
+        "val_loss": 6.152125641703606,
+        "throughput": 127258.43663384268
+      },
+      {
+        "run_id": "tune_sgd_t04",
+        "trial": 4,
+        "params": {
+          "lr_sgd": 0.112019,
+          "momentum": 0.99
+        },
+        "status": "ok",
+        "val_loss": 6.895099766552448,
+        "throughput": 127550.28085833836
+      },
+      {
+        "run_id": "tune_sgd_t05",
+        "trial": 5,
+        "params": {
+          "lr_sgd": 0.098272,
+          "momentum": 0.9
+        },
+        "status": "ok",
+        "val_loss": 6.229675397276878,
+        "throughput": 127478.52007453144
+      },
+      {
+        "run_id": "tune_sgd_t06",
+        "trial": 6,
+        "params": {
+          "lr_sgd": 0.091739,
+          "momentum": 0.99
+        },
+        "status": "ok",
+        "val_loss": 6.4867928102612495,
+        "throughput": 127624.6309255284
+      },
+      {
+        "run_id": "tune_sgd_t07",
+        "trial": 7,
+        "params": {
+          "lr_sgd": 0.010472,
+          "momentum": 0.99
+        },
+        "status": "ok",
+        "val_loss": 6.359998293220997,
+        "throughput": 128460.48687201757
+      },
+      {
+        "run_id": "tune_sgd_t08",
+        "trial": 8,
+        "params": {
+          "lr_sgd": 0.171765,
+          "momentum": 0.9
+        },
+        "status": "diverged",
+        "val_loss": null,
+        "throughput": 127745.38360115683
+      },
+      {
+        "run_id": "tune_sgd_t09",
+        "trial": 9,
+        "params": {
+          "lr_sgd": 0.015023,
+          "momentum": 0.9
+        },
+        "status": "ok",
+        "val_loss": 5.893242530524731,
+        "throughput": 126655.47935543577
+      },
+      {
+        "run_id": "tune_sgd_t10",
+        "trial": 10,
+        "params": {
+          "lr_sgd": 0.942481,
+          "momentum": 0.99
+        },
+        "status": "diverged",
+        "val_loss": null,
+        "throughput": 129205.44056016378
+      },
+      {
+        "run_id": "tune_sgd_t11",
+        "trial": 11,
+        "params": {
+          "lr_sgd": 0.023478,
+          "momentum": 0.99
+        },
+        "status": "ok",
+        "val_loss": 6.199148312211037,
+        "throughput": 126746.75110831243
+      }
+    ],
+    "best": {
+      "lr_sgd": 0.015023,
+      "momentum": 0.9,
+      "sgd_momentum": 0.0,
+      "wd": 0.0,
+      "ns_steps": 0,
+      "rms_scale": 0.0,
+      "lr_muon": 0.0
+    },
+    "best_val_loss": 5.893242530524731,
+    "best_run_id": "tune_sgd_t09",
+    "median_val_loss": 6.175636976957321,
+    "min_val_loss": 5.893242530524731,
+    "max_val_loss": 6.895099766552448
+  },
+  "muon_all2d": {
+    "method": "muon_all2d",
+    "proxy_tokens": 20000000,
+    "n_trials": 12,
+    "n_ok": 12,
+    "n_diverged": 0,
+    "n_error": 0,
+    "n_missing": 0,
+    "trials": [
+      {
+        "run_id": "tune_muon_all2d_t00",
+        "trial": 0,
+        "params": {
+          "lr_muon": 0.02775,
+          "wd": 0.1,
+          "momentum": 0.95,
+          "lr_sgd": 0.046996
+        },
+        "status": "ok",
+        "val_loss": 13.775673285126686,
+        "throughput": 124963.44528264266
+      },
+      {
+        "run_id": "tune_muon_all2d_t01",
+        "trial": 1,
+        "params": {
+          "lr_muon": 0.012039,
+          "wd": 0.01,
+          "momentum": 0.9,
+          "lr_sgd": 0.004655
+        },
+        "status": "ok",
+        "val_loss": 4.1073458679020405,
+        "throughput": 124884.82198042271
+      },
+      {
+        "run_id": "tune_muon_all2d_t02",
+        "trial": 2,
+        "params": {
+          "lr_muon": 0.003951,
+          "wd": 0.1,
+          "momentum": 0.95,
+          "lr_sgd": 0.022608
+        },
+        "status": "ok",
+        "val_loss": 3.7224924117326736,
+        "throughput": 124811.65535923523
+      },
+      {
+        "run_id": "tune_muon_all2d_t03",
+        "trial": 3,
+        "params": {
+          "lr_muon": 0.007838,
+          "wd": 0.1,
+          "momentum": 0.9,
+          "lr_sgd": 0.003648
+        },
+        "status": "ok",
+        "val_loss": 3.7500569820404053,
+        "throughput": 124759.8974996651
+      },
+      {
+        "run_id": "tune_muon_all2d_t04",
+        "trial": 4,
+        "params": {
+          "lr_muon": 0.023022,
+          "wd": 0.2,
+          "momentum": 0.95,
+          "lr_sgd": 0.087959
+        },
+        "status": "ok",
+        "val_loss": 7.1584561839699745,
+        "throughput": 124829.53465041408
+      },
+      {
+        "run_id": "tune_muon_all2d_t05",
+        "trial": 5,
+        "params": {
+          "lr_muon": 0.004757,
+          "wd": 0.2,
+          "momentum": 0.9,
+          "lr_sgd": 0.011433
+        },
+        "status": "ok",
+        "val_loss": 3.5713330022990704,
+        "throughput": 124728.35438142219
+      },
+      {
+        "run_id": "tune_muon_all2d_t06",
+        "trial": 6,
+        "params": {
+          "lr_muon": 0.010017,
+          "wd": 0.2,
+          "momentum": 0.95,
+          "lr_sgd": 0.028843
+        },
+        "status": "ok",
+        "val_loss": 4.047456808388233,
+        "throughput": 124780.51332238193
+      },
+      {
+        "run_id": "tune_muon_all2d_t07",
+        "trial": 7,
+        "params": {
+          "lr_muon": 0.014471,
+          "wd": 0.01,
+          "momentum": 0.9,
+          "lr_sgd": 0.022721
+        },
+        "status": "ok",
+        "val_loss": 4.120211895555258,
+        "throughput": 124803.15180718667
+      },
+      {
+        "run_id": "tune_muon_all2d_t08",
+        "trial": 8,
+        "params": {
+          "lr_muon": 0.006713,
+          "wd": 0.1,
+          "momentum": 0.99,
+          "lr_sgd": 0.016278
+        },
+        "status": "ok",
+        "val_loss": 3.814356677234173,
+        "throughput": 124501.4288211704
+      },
+      {
+        "run_id": "tune_muon_all2d_t09",
+        "trial": 9,
+        "params": {
+          "lr_muon": 0.010183,
+          "wd": 0.2,
+          "momentum": 0.9,
+          "lr_sgd": 0.004754
+        },
+        "status": "ok",
+        "val_loss": 3.807307254523039,
+        "throughput": 124704.1847620995
+      },
+      {
+        "run_id": "tune_muon_all2d_t10",
+        "trial": 10,
+        "params": {
+          "lr_muon": 0.042763,
+          "wd": 0.05,
+          "momentum": 0.99,
+          "lr_sgd": 0.050145
+        },
+        "status": "ok",
+        "val_loss": 167.04941725730896,
+        "throughput": 124852.29897987466
+      },
+      {
+        "run_id": "tune_muon_all2d_t11",
+        "trial": 11,
+        "params": {
+          "lr_muon": 0.007212,
+          "wd": 0.01,
+          "momentum": 0.95,
+          "lr_sgd": 0.021942
+        },
+        "status": "ok",
+        "val_loss": 3.7181971929967403,
+        "throughput": 124702.8404111423
+      }
+    ],
+    "best": {
+      "lr_muon": 0.004757,
+      "wd": 0.2,
+      "momentum": 0.9,
+      "lr_sgd": 0.011433,
+      "sgd_momentum": 0.9,
+      "rms_scale": 0.2,
+      "ns_steps": 5
+    },
+    "best_val_loss": 3.5713330022990704,
+    "best_run_id": "tune_muon_all2d_t05",
+    "median_val_loss": 3.930906742811203,
+    "min_val_loss": 3.5713330022990704,
+    "max_val_loss": 167.04941725730896
+  },
+  "muon_ns1": {
+    "method": "muon_ns1",
+    "proxy_tokens": 20000000,
+    "n_trials": 12,
+    "n_ok": 12,
+    "n_diverged": 0,
+    "n_error": 0,
+    "n_missing": 0,
+    "trials": [
+      {
+        "run_id": "tune_muon_ns1_t00",
+        "trial": 0,
+        "params": {
+          "lr_muon": 0.009532,
+          "wd": 0.05,
+          "momentum": 0.99,
+          "lr_sgd": 0.034367
+        },
+        "status": "ok",
+        "val_loss": 6.1721059530973434,
+        "throughput": 121436.84170207016
+      },
+      {
+        "run_id": "tune_muon_ns1_t01",
+        "trial": 1,
+        "params": {
+          "lr_muon": 0.005645,
+          "wd": 0.01,
+          "momentum": 0.99,
+          "lr_sgd": 0.012876
+        },
+        "status": "ok",
+        "val_loss": 5.734551213681698,
+        "throughput": 119442.00433203456
+      },
+      {
+        "run_id": "tune_muon_ns1_t02",
+        "trial": 2,
+        "params": {
+          "lr_muon": 0.025829,
+          "wd": 0.1,
+          "momentum": 0.95,
+          "lr_sgd": 0.023065
+        },
+        "status": "ok",
+        "val_loss": 5.907866641879082,
+        "throughput": 118995.64734642541
+      },
+      {
+        "run_id": "tune_muon_ns1_t03",
+        "trial": 3,
+        "params": {
+          "lr_muon": 0.031924,
+          "wd": 0.01,
+          "momentum": 0.9,
+          "lr_sgd": 0.006174
+        },
+        "status": "ok",
+        "val_loss": 6.3148133754730225,
+        "throughput": 118032.27283815671
+      },
+      {
+        "run_id": "tune_muon_ns1_t04",
+        "trial": 4,
+        "params": {
+          "lr_muon": 0.019631,
+          "wd": 0.2,
+          "momentum": 0.99,
+          "lr_sgd": 0.009003
+        },
+        "status": "ok",
+        "val_loss": 6.293395712971687,
+        "throughput": 117595.50839591413
+      },
+      {
+        "run_id": "tune_muon_ns1_t05",
+        "trial": 5,
+        "params": {
+          "lr_muon": 0.04281,
+          "wd": 0.1,
+          "momentum": 0.9,
+          "lr_sgd": 0.064509
+        },
+        "status": "ok",
+        "val_loss": 5.600550524890423,
+        "throughput": 117455.3950475812
+      },
+      {
+        "run_id": "tune_muon_ns1_t06",
+        "trial": 6,
+        "params": {
+          "lr_muon": 0.003258,
+          "wd": 0.05,
+          "momentum": 0.9,
+          "lr_sgd": 0.008512
+        },
+        "status": "ok",
+        "val_loss": 5.680615849792957,
+        "throughput": 116914.21910328246
+      },
+      {
+        "run_id": "tune_muon_ns1_t07",
+        "trial": 7,
+        "params": {
+          "lr_muon": 0.006824,
+          "wd": 0.2,
+          "momentum": 0.9,
+          "lr_sgd": 0.007413
+        },
+        "status": "ok",
+        "val_loss": 5.785843327641487,
+        "throughput": 116819.101481013
+      },
+      {
+        "run_id": "tune_muon_ns1_t08",
+        "trial": 8,
+        "params": {
+          "lr_muon": 0.003926,
+          "wd": 0.1,
+          "momentum": 0.9,
+          "lr_sgd": 0.014255
+        },
+        "status": "ok",
+        "val_loss": 5.423166640102863,
+        "throughput": 116837.39370377707
+      },
+      {
+        "run_id": "tune_muon_ns1_t09",
+        "trial": 9,
+        "params": {
+          "lr_muon": 0.004362,
+          "wd": 0.05,
+          "momentum": 0.95,
+          "lr_sgd": 0.013239
+        },
+        "status": "ok",
+        "val_loss": 5.6098000928759575,
+        "throughput": 117323.2748281057
+      },
+      {
+        "run_id": "tune_muon_ns1_t10",
+        "trial": 10,
+        "params": {
+          "lr_muon": 0.026981,
+          "wd": 0.1,
+          "momentum": 0.9,
+          "lr_sgd": 0.020899
+        },
+        "status": "ok",
+        "val_loss": 5.836082935333252,
+        "throughput": 117597.42521038913
+      },
+      {
+        "run_id": "tune_muon_ns1_t11",
+        "trial": 11,
+        "params": {
+          "lr_muon": 0.004476,
+          "wd": 0.1,
+          "momentum": 0.99,
+          "lr_sgd": 0.021539
+        },
+        "status": "ok",
+        "val_loss": 5.658467762172222,
+        "throughput": 117879.39720653277
+      }
+    ],
+    "best": {
+      "lr_muon": 0.003926,
+      "wd": 0.1,
+      "momentum": 0.9,
+      "lr_sgd": 0.014255,
+      "sgd_momentum": 0.9,
+      "rms_scale": 0.2,
+      "ns_steps": 1
+    },
+    "best_val_loss": 5.423166640102863,
+    "best_run_id": "tune_muon_ns1_t08",
+    "median_val_loss": 5.7601972706615925,
+    "min_val_loss": 5.423166640102863,
+    "max_val_loss": 6.3148133754730225
+  }
+}

@@ -1,0 +1,376 @@
+\section{补充推导}\label{app:derivation}
+
+本附录补齐正文中省略的代数整理，并给出矩阵回归实验中 $L$、$\Delta^0$ 与步长的计算依据。记号与第~\ref{sec:algorithm}--\ref{sec:proof} 节一致。
+
+\subsection{定理~\ref{thm:stoch} 中两种估计的光滑项系数}
+
+从引理~\ref{lem:inexact-descent} 与引理~\ref{lem:momerr} 出发，定理~\ref{thm:stoch} 证明中先移动梯度评价点所得的 $L\eta$ 系数为
+\begin{equation}
+  \frac{3}{2}(1+\delta)^2+2(1+\delta)+\frac{2(1+\delta)}{\alpha}.
+  \label{eq:app-1}
+\end{equation}
+前两项展开得
+\begin{equation}
+  \frac{3}{2}(1+\delta)^2+2(1+\delta)
+  =\Big(\frac{3}{2}+3\delta+\frac{3}{2}\delta^2\Big)+(2+2\delta)
+  =\frac{7}{2}+5\delta+\frac{3}{2}\delta^2
+  =(1+\delta)\Big(\frac{7}{2}+\frac{3}{2}\delta\Big),
+  \label{eq:app-2}
+\end{equation}
+所以
+\begin{equation}
+  \frac{3}{2}(1+\delta)^2+2(1+\delta)+\frac{2(1+\delta)}{\alpha}
+  =(1+\delta)\Big(\frac{7}{2}+\frac{3}{2}\delta\Big)+\frac{2(1+\delta)}{\alpha}.
+  \label{eq:app-3}
+\end{equation}
+文献~\cite{shulgin2025beyond} 定理 2 的首项为 $(7+3\delta)/2$，与 $(1+\delta)(7/2+3\delta/2)$ 相差
+\begin{equation}
+  \delta\Big(\frac{7}{2}+\frac{3}{2}\delta\Big)=\frac{\delta(7+3\delta)}{2}.
+  \label{eq:app-4}
+\end{equation}
+在 $\delta\in[0,1)$ 上该差值为 $O(\delta)$：$\delta=0$ 时两种写法相同；$\delta>0$ 时本文整理的结果比原文多出上述量，相对差为 $\delta$。对固定 $\delta<1$ 还有
+\begin{equation}
+  (1+\delta)\Big(\frac{7}{2}+\frac{3}{2}\delta\Big)\le 5(1+\delta),
+  \label{eq:app-5}
+\end{equation}
+所以光滑项仍为“常数乘 $(1+\delta)$”的形式。代回推论~\ref{cor:opt} 的取参，最优步长与动量的 $(1+\delta)$ 标度不变，速率~\eqref{eq:stoch-rate} 不变。
+
+\subsection{更新 RMS 匹配}
+
+设 $G\in\R^{m\times n}$ 满秩，$r=\min(m,n)$，紧奇异值分解 $G=U\Sigma V^{\top}$，其中 $U\in\R^{m\times r}$、$V\in\R^{n\times r}$ 满足 $U^{\top}U=V^{\top}V=I_r$。令 $O=UV^{\top}$，则
+\begin{equation}
+  OO^{\top}=UV^{\top}VU^{\top}=UU^{\top},
+  \label{eq:app-6}
+\end{equation}
+\begin{equation}
+  O^{\top}O=VU^{\top}UV^{\top}=VV^{\top},
+  \label{eq:app-7}
+\end{equation}
+从而
+\begin{equation}
+  \|O\|_{\F}^2=\tr(O^{\top}O)=\tr(VV^{\top})=\tr(V^{\top}V)=r,
+  \label{eq:app-8}
+\end{equation}
+\begin{equation}
+  \mathrm{RMS}(O)=\frac{\|O\|_{\F}}{\sqrt{mn}}=\sqrt{\frac{r}{mn}}=\frac{1}{\sqrt{\max(m,n)}}.
+  \label{eq:app-9}
+\end{equation}
+乘以 $\gamma_{\mathrm{RMS}}=s\sqrt{\max(m,n)}$ 后 $\mathrm{RMS}(\gamma_{\mathrm{RMS}}O)=s$；再乘学习率 $\eta$，精确正交化时更新 $\eta\gamma_{\mathrm{RMS}}O$ 的 RMS 为 $\eta s$。若 $\rank(G)=r_0<r$，则 $\|O\|_{\F}^2=r_0$，$\mathrm{RMS}(O)=\sqrt{r_0/(mn)}<1/\sqrt{\max(m,n)}$，说明秩亏时更新尺度会低于名义值。
+
+对 NS 迭代，设 $X_0=M/\|M\|_{\F}$ 的紧奇异值分解为 $X_0=\tilde U\operatorname{diag}(x_1,\dots,x_r)\tilde V^{\top}$，$x_i=\sigma_i(M)/\|M\|_{\F}\in[0,1]$。由于 $X_0X_0^{\top}=\tilde U\operatorname{diag}(x_i^2)\tilde U^{\top}$，一次迭代 $X\mapsto aX+[bXX^{\top}+c(XX^{\top})^2]X$ 把每个奇异值按标量多项式
+\begin{equation}
+  p(x)=ax+bx^3+cx^5
+  \label{eq:app-10}
+\end{equation}
+映射，其中 $(a,b,c)=(3.4445,-4.7750,2.0315)$；即 $X_k=\tilde U\operatorname{diag}(p^{\circ k}(x_i))\tilde V^{\top}$。注意 $p(1)=a+b+c=0.701<1$，且 $p$ 在 $[0,1]$ 上不单调，迭代并不把奇异值单调压向 1，而是在 1 附近振荡。因此 5 步 NS 的输出 RMS 与精确极分解因子之间没有一般的大小关系，偏差的符号与幅度取决于初始奇异值分布与矩阵规模；在本文的 Frobenius 归一化与所测梯度谱下，5 步 NS 的输出 RMS 低于精确值（矩阵回归实验 $m=32$、$\kappa=100$ 时 $3.879\times10^{-4}$ 对 $5.524\times10^{-4}$；语言模型标准组约为名义值 $s\eta=0.00656$ 的 0.91 倍），且条件数越大偏差越明显。这与第~\ref{sec:toy} 节测得的 NS 相对误差（0.279--0.712）和更新 RMS 随步数上升并逼近 $\eta/\sqrt{m}$ 的现象一致，也说明“更新 RMS$=0.2$”的约定只对精确极分解严格成立。
+
+\subsection{动量误差的几何级数}
+
+引理~\ref{lem:momerr} 的证明用了两个求和。漂移项中
+\begin{equation}
+  \sum_{i=0}^{t-1}(1-\alpha)^{t-i}
+  =(1-\alpha)\sum_{j=0}^{t-1}(1-\alpha)^j
+  =(1-\alpha)\frac{1-(1-\alpha)^t}{\alpha}
+  \le\frac{1-\alpha}{\alpha}\le\frac{1}{\alpha},
+  \label{eq:app-11}
+\end{equation}
+其中 $j=t-i$。噪声项中
+\begin{equation}
+  \sum_{j=0}^{t}(1-\alpha)^{2j}
+  =\frac{1-(1-\alpha)^{2(t+1)}}{1-(1-\alpha)^2}
+  \le\frac{1}{\alpha(2-\alpha)},
+  \label{eq:app-12}
+\end{equation}
+故 $\E\|V_t\|_{\F}^2\le\alpha^2\sigma^2\cdot\frac{1}{\alpha(2-\alpha)}=\frac{\alpha\sigma^2}{2-\alpha}$；又因 $\alpha\in(0,1)$ 时 $2-\alpha>1$，有 $\sqrt{\alpha/(2-\alpha)}\le\sqrt{\alpha}$。初始项由 $\E\|M_0-\nabla f(W_0)\|_*\le\rho\sigma$ 乘几何因子 $(1-\alpha)^{t+1}$ 得到。
+
+\subsection{不精确下降引理中的系数}
+
+引理~\ref{lem:inexact-descent} 的证明把三处 $\eta^2$ 项合并：下降引理的光滑项 $\frac{L}{2}\eta^2\|\widetilde O_t\|_2^2\le\frac{L}{2}\eta^2(1+\delta)^2$，以及由 $\nabla f(W_t)-M_{t+1}$ 中梯度漂移部分产生的 $L\eta^2(1+\delta)^2$。两者相加得 $\frac{3L}{2}\eta^2(1+\delta)^2$。在定理~\ref{thm:stoch} 中，$\|M_{t+1}\|_*\ge\|\nabla f(W_{t+1})\|_*-\|\nabla f(W_{t+1})-M_{t+1}\|_*$ 使误差项系数从 $(1+\delta)$ 变为 $(1-\delta)+(1+\delta)=2$，这是式~\eqref{eq:stoch-bound} 中 $2\rho\sigma(\cdot)$ 与 $2(1+\delta)/\alpha$ 的来源。
+
+\subsection{最优超参随 \texorpdfstring{$\delta$}{delta} 的单调性}
+
+把推论~\ref{cor:opt} 中的 $\rho\sigma$ 记作 $\sigma$，最优超参为
+\begin{equation}
+  \eta^*(\delta)=\frac{(\Delta^0/T)^{3/4}}{\big(\sigma^2L(1+\delta)\big)^{1/4}},
+  \label{eq:app-13}
+\end{equation}
+\begin{equation}
+  \alpha^*(\delta)=\sqrt{\frac{\Delta^0L(1+\delta)}{T\sigma^2}},
+  \label{eq:app-14}
+\end{equation}
+\begin{equation}
+  \mu^*(\delta)=1-\alpha^*(\delta).
+  \label{eq:app-15}
+\end{equation}
+对 $\delta$ 求导：
+\begin{equation}
+  \frac{\partial\eta^*}{\partial\delta}=-\frac{\eta^*}{4(1+\delta)}<0,
+  \label{eq:app-16}
+\end{equation}
+\begin{equation}
+  \frac{\partial\alpha^*}{\partial\delta}=\frac{\alpha^*}{2(1+\delta)}>0,
+  \label{eq:app-17}
+\end{equation}
+\begin{equation}
+  \frac{\partial\mu^*}{\partial\delta}=-\frac{\alpha^*}{2(1+\delta)}<0.
+  \label{eq:app-18}
+\end{equation}
+因此近似误差 $\delta$ 增大时，最优有效步长减小，最优动量系数 $\mu$ 减小（历史梯度记忆变短）。若按原文用新梯度权重 $\alpha$ 表述，则 $\alpha$ 随 $\delta$ 增大而增大，与上述结论一致；正文引用时统一换算为 $\mu=1-\alpha$。
+
+\subsection{合成问题的光滑常数、初始间隙与理论步长}
+
+合成问题为 $f(W)=\frac{1}{2}\|AWB-C\|_{\F}^2$，梯度 $\nabla f(W)=A^{\top}(AWB-C)B^{\top}$。对任意 $W,W'$，记 $\Delta=W-W'$，则
+\begin{equation}
+  \nabla f(W)-\nabla f(W')=A^{\top}A\,\Delta\,BB^{\top}.
+  \label{eq:app-19}
+\end{equation}
+由矩阵谱范数的次乘性，
+\begin{equation}
+  \|A^{\top}A\|_2=\|A\|_2^2=1,
+  \label{eq:app-20}
+\end{equation}
+\begin{equation}
+  \|BB^{\top}\|_2=\|B\|_2^2=1,
+  \label{eq:app-21}
+\end{equation}
+\begin{equation}
+  \|P\Delta Q\|_{\F}\le\|P\|_2\|\Delta\|_{\F}\|Q\|_2.
+  \label{eq:app-22}
+\end{equation}
+取 $P=A^{\top}A$、$Q=BB^{\top}$，得
+\begin{equation}
+  \|\nabla f(W)-\nabla f(W')\|_{\F}\le\|\Delta\|_{\F},
+  \label{eq:app-23}
+\end{equation}
+即 (A1a) 中的 Frobenius 光滑常数 $L=1$。若改用 (A1b)，则
+\begin{equation}
+  \|P\Delta Q\|_*\le\|P\|_2\|Q\|_2\|\Delta\|_*\le\sqrt{m}\|\Delta\|_2,
+  \label{eq:app-24}
+\end{equation}
+常数为 $\sqrt{m}$；本文实验按 (A1a) 取步长。
+
+由 $C=AW^*B$ 与 $f^*=0$，在 $W_0=0$ 处
+\begin{equation}
+  f(W_0)=\frac{1}{2}\|C\|_{\F}^2=\frac{1}{2}\cdot 2=1,
+  \label{eq:app-25}
+\end{equation}
+\begin{equation}
+  \Delta^0=f(W_0)-f^*=1,
+  \label{eq:app-26}
+\end{equation}
+且 $r=m$。代入定理~\ref{thm:det}(i) 得 $\eta=\sqrt{2\Delta^0/(LrT)}=\sqrt{2/(mT)}$，理论上界 $\sqrt{2Lr\Delta^0/T}=\sqrt{2m/T}$，正是第~\ref{sec:toy} 节使用的步长与图中虚线。此外，$\nabla^2 f$ 作为 $\R^{m\times m}\to\R^{m\times m}$ 的线性算子在 $\operatorname{vec}$ 记号下为 $BB^{\top}\otimes A^{\top}A$，其条件数为 $\kappa^4$，这是矩阵回归实验中“条件数”列的含义。
+
+\section{完整超参搜索记录}\label{app:tuning}
+
+实验二的调参协议为：6 组方法各做 12 次随机搜索，搜索序列由固定随机种子 1234 生成，代理预算 20M token，初始化种子 0，按最终验证损失排序；无权重衰减组固定 $\texttt{wd}=0$，NS-1、NS-3 组固定 NS 步数，动量 SGD 组只搜索 \texttt{lr\_sgd} 与动量。表~\ref{tab:tuning-summary} 给出各组汇总，表~\ref{tab:tuning} 列出全部 72 次记录。动量 SGD 有 2 次发散（学习率 0.171765 与 0.942481），全 2D 组有一次 167.0494 的离群值，均按原样保留。
+
+\begin{table}[htbp]
+\centering
+\caption{实验二调参结果汇总（代理预算 20M token，按最终验证损失排序）}\label{tab:tuning-summary}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l c c c c c@{}}
+\toprule
+方法 & 最优 & 中位数 & 最小 & 最大 & 有效/总数 \\
+\midrule
+Muon 标准 & 4.6354 & 5.1708 & 4.6354 & 5.9396 & 12/12 \\
+Muon 无衰减 & 4.3311 & 4.8577 & 4.3311 & 6.2044 & 12/12 \\
+Muon NS-1 & 5.4232 & 5.7602 & 5.4232 & 6.3148 & 12/12 \\
+Muon NS-3 & 4.9656 & 5.2741 & 4.9656 & 6.0812 & 12/12 \\
+动量 SGD & 5.8932 & 6.1756 & 5.8932 & 6.8951 & 10/12 \\
+Muon 全 2D & 3.5713 & 3.9309 & 3.5713 & 167.0494 & 12/12 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\parbox{0.92\textwidth}{\footnotesize 注：最优与最小相同是因为按最终验证损失排序后取最优配置；最大值中的 167.0494 为全 2D 组的离群运行；动量 SGD 的 2 次发散未计入统计，其验证损失记为“发散”。}
+\end{table}
+
+{\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.0}
+\begin{longtable}{@{}l c l c c c c c@{}}
+\caption{实验二调参搜索全部 72 次记录（代理预算 20M token，初始化种子 0，按最终验证损失排序）}\label{tab:tuning}\\
+\toprule
+方法 & 排名 & run\_id & 验证损失 & \texttt{lr\_muon} & \texttt{lr\_sgd} & \texttt{wd} & $\mu$ \\
+\midrule
+\endfirsthead
+\toprule
+方法 & 排名 & run\_id & 验证损失 & \texttt{lr\_muon} & \texttt{lr\_sgd} & \texttt{wd} & $\mu$ \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Muon 标准 & 1 & \texttt{tune\_muon\_std\_t09} & 4.6354 & 0.032803 & 0.029877 & 0.1 & 0.9 \\
+Muon 标准 & 2 & \texttt{tune\_muon\_std\_t03} & 4.8705 & 0.048162 & 0.029136 & 0.01 & 0.95 \\
+Muon 标准 & 3 & \texttt{tune\_muon\_std\_t07} & 4.8776 & 0.011127 & 0.022849 & 0.01 & 0.99 \\
+Muon 标准 & 4 & \texttt{tune\_muon\_std\_t01} & 4.8977 & 0.038922 & 0.034089 & 0.01 & 0.99 \\
+Muon 标准 & 5 & \texttt{tune\_muon\_std\_t05} & 5.1187 & 0.022325 & 0.016534 & 0.01 & 0.99 \\
+Muon 标准 & 6 & \texttt{tune\_muon\_std\_t06} & 5.1469 & 0.045299 & 0.020005 & 0.01 & 0.99 \\
+Muon 标准 & 7 & \texttt{tune\_muon\_std\_t11} & 5.1946 & 0.007667 & 0.011266 & 0.2 & 0.99 \\
+Muon 标准 & 8 & \texttt{tune\_muon\_std\_t08} & 5.3696 & 0.006405 & 0.008663 & 0.01 & 0.99 \\
+Muon 标准 & 9 & \texttt{tune\_muon\_std\_t04} & 5.6521 & 0.011716 & 0.004132 & 0.2 & 0.9 \\
+Muon 标准 & 10 & \texttt{tune\_muon\_std\_t02} & 5.8839 & 0.003957 & 0.003189 & 0.1 & 0.9 \\
+Muon 标准 & 11 & \texttt{tune\_muon\_std\_t10} & 5.9119 & 0.005267 & 0.003843 & 0.01 & 0.99 \\
+Muon 标准 & 12 & \texttt{tune\_muon\_std\_t00} & 5.9396 & 0.045497 & 0.00308 & 0.2 & 0.9 \\
+Muon 无衰减 & 1 & \texttt{tune\_muon\_nowd\_t09} & 4.3311 & 0.037585 & 0.090327 & 0 & 0.9 \\
+Muon 无衰减 & 2 & \texttt{tune\_muon\_nowd\_t11} & 4.5130 & 0.007946 & 0.052659 & 0 & 0.95 \\
+Muon 无衰减 & 3 & \texttt{tune\_muon\_nowd\_t08} & 4.6099 & 0.023105 & 0.026244 & 0 & 0.9 \\
+Muon 无衰减 & 4 & \texttt{tune\_muon\_nowd\_t07} & 4.6259 & 0.022414 & 0.025292 & 0 & 0.9 \\
+Muon 无衰减 & 5 & \texttt{tune\_muon\_nowd\_t02} & 4.6668 & 0.016295 & 0.052446 & 0 & 0.99 \\
+Muon 无衰减 & 6 & \texttt{tune\_muon\_nowd\_t05} & 4.7417 & 0.039001 & 0.054999 & 0 & 0.99 \\
+Muon 无衰减 & 7 & \texttt{tune\_muon\_nowd\_t01} & 4.9736 & 0.012443 & 0.018784 & 0 & 0.99 \\
+Muon 无衰减 & 8 & \texttt{tune\_muon\_nowd\_t03} & 5.0502 & 0.025157 & 0.010407 & 0 & 0.9 \\
+Muon 无衰减 & 9 & \texttt{tune\_muon\_nowd\_t10} & 5.2260 & 0.018999 & 0.007684 & 0 & 0.9 \\
+Muon 无衰减 & 10 & \texttt{tune\_muon\_nowd\_t04} & 5.3134 & 0.012996 & 0.007354 & 0 & 0.95 \\
+Muon 无衰减 & 11 & \texttt{tune\_muon\_nowd\_t00} & 5.6249 & 0.027488 & 0.004227 & 0 & 0.9 \\
+Muon 无衰减 & 12 & \texttt{tune\_muon\_nowd\_t06} & 6.2044 & 0.03561 & 0.003161 & 0 & 0.99 \\
+Muon NS-1 & 1 & \texttt{tune\_muon\_ns1\_t08} & 5.4232 & 0.003926 & 0.014255 & 0.1 & 0.9 \\
+Muon NS-1 & 2 & \texttt{tune\_muon\_ns1\_t05} & 5.6006 & 0.04281 & 0.064509 & 0.1 & 0.9 \\
+Muon NS-1 & 3 & \texttt{tune\_muon\_ns1\_t09} & 5.6098 & 0.004362 & 0.013239 & 0.05 & 0.95 \\
+Muon NS-1 & 4 & \texttt{tune\_muon\_ns1\_t11} & 5.6585 & 0.004476 & 0.021539 & 0.1 & 0.99 \\
+Muon NS-1 & 5 & \texttt{tune\_muon\_ns1\_t06} & 5.6806 & 0.003258 & 0.008512 & 0.05 & 0.9 \\
+Muon NS-1 & 6 & \texttt{tune\_muon\_ns1\_t01} & 5.7346 & 0.005645 & 0.012876 & 0.01 & 0.99 \\
+Muon NS-1 & 7 & \texttt{tune\_muon\_ns1\_t07} & 5.7858 & 0.006824 & 0.007413 & 0.2 & 0.9 \\
+Muon NS-1 & 8 & \texttt{tune\_muon\_ns1\_t10} & 5.8361 & 0.026981 & 0.020899 & 0.1 & 0.9 \\
+Muon NS-1 & 9 & \texttt{tune\_muon\_ns1\_t02} & 5.9079 & 0.025829 & 0.023065 & 0.1 & 0.95 \\
+Muon NS-1 & 10 & \texttt{tune\_muon\_ns1\_t00} & 6.1721 & 0.009532 & 0.034367 & 0.05 & 0.99 \\
+Muon NS-1 & 11 & \texttt{tune\_muon\_ns1\_t04} & 6.2934 & 0.019631 & 0.009003 & 0.2 & 0.99 \\
+Muon NS-1 & 12 & \texttt{tune\_muon\_ns1\_t03} & 6.3148 & 0.031924 & 0.006174 & 0.01 & 0.9 \\
+Muon NS-3 & 1 & \texttt{tune\_muon\_ns3\_t06} & 4.9656 & 0.00428 & 0.017466 & 0.05 & 0.9 \\
+Muon NS-3 & 2 & \texttt{tune\_muon\_ns3\_t00} & 4.9656 & 0.015232 & 0.039844 & 0.05 & 0.95 \\
+Muon NS-3 & 3 & \texttt{tune\_muon\_ns3\_t09} & 5.0575 & 0.041861 & 0.0513 & 0.01 & 0.95 \\
+Muon NS-3 & 4 & \texttt{tune\_muon\_ns3\_t07} & 5.1243 & 0.014482 & 0.016585 & 0.01 & 0.9 \\
+Muon NS-3 & 5 & \texttt{tune\_muon\_ns3\_t10} & 5.1749 & 0.003865 & 0.079174 & 0.01 & 0.99 \\
+Muon NS-3 & 6 & \texttt{tune\_muon\_ns3\_t05} & 5.2301 & 0.007709 & 0.016405 & 0.1 & 0.99 \\
+Muon NS-3 & 7 & \texttt{tune\_muon\_ns3\_t01} & 5.3181 & 0.012342 & 0.010211 & 0.01 & 0.9 \\
+Muon NS-3 & 8 & \texttt{tune\_muon\_ns3\_t04} & 5.3702 & 0.01523 & 0.010678 & 0.01 & 0.9 \\
+Muon NS-3 & 9 & \texttt{tune\_muon\_ns3\_t11} & 5.4559 & 0.028722 & 0.01229 & 0.05 & 0.95 \\
+Muon NS-3 & 10 & \texttt{tune\_muon\_ns3\_t03} & 5.5831 & 0.028601 & 0.007599 & 0.01 & 0.9 \\
+Muon NS-3 & 11 & \texttt{tune\_muon\_ns3\_t02} & 5.9453 & 0.003985 & 0.003437 & 0.05 & 0.9 \\
+Muon NS-3 & 12 & \texttt{tune\_muon\_ns3\_t08} & 6.0812 & 0.015043 & 0.004349 & 0.05 & 0.99 \\
+动量 SGD & 1 & \texttt{tune\_sgd\_t09} & 5.8932 & --- & 0.015023 & 0 & 0.9 \\
+动量 SGD & 2 & \texttt{tune\_sgd\_t02} & 5.9040 & --- & 0.015002 & 0 & 0.9 \\
+动量 SGD & 3 & \texttt{tune\_sgd\_t01} & 5.9052 & --- & 0.09186 & 0 & 0.9 \\
+动量 SGD & 4 & \texttt{tune\_sgd\_t00} & 6.1506 & --- & 0.022044 & 0 & 0.99 \\
+动量 SGD & 5 & \texttt{tune\_sgd\_t03} & 6.1521 & --- & 0.071567 & 0 & 0.9 \\
+动量 SGD & 6 & \texttt{tune\_sgd\_t11} & 6.1991 & --- & 0.023478 & 0 & 0.99 \\
+动量 SGD & 7 & \texttt{tune\_sgd\_t05} & 6.2297 & --- & 0.098272 & 0 & 0.9 \\
+动量 SGD & 8 & \texttt{tune\_sgd\_t07} & 6.3600 & --- & 0.010472 & 0 & 0.99 \\
+动量 SGD & 9 & \texttt{tune\_sgd\_t06} & 6.4868 & --- & 0.091739 & 0 & 0.99 \\
+动量 SGD & 10 & \texttt{tune\_sgd\_t04} & 6.8951 & --- & 0.112019 & 0 & 0.99 \\
+动量 SGD & 11 & \texttt{tune\_sgd\_t08} & 发散 & --- & 0.171765 & 0 & 0.9 \\
+动量 SGD & 12 & \texttt{tune\_sgd\_t10} & 发散 & --- & 0.942481 & 0 & 0.99 \\
+Muon 全 2D & 1 & \texttt{tune\_muon\_all2d\_t05} & 3.5713 & 0.004757 & 0.011433 & 0.2 & 0.9 \\
+Muon 全 2D & 2 & \texttt{tune\_muon\_all2d\_t11} & 3.7182 & 0.007212 & 0.021942 & 0.01 & 0.95 \\
+Muon 全 2D & 3 & \texttt{tune\_muon\_all2d\_t02} & 3.7225 & 0.003951 & 0.022608 & 0.1 & 0.95 \\
+Muon 全 2D & 4 & \texttt{tune\_muon\_all2d\_t03} & 3.7501 & 0.007838 & 0.003648 & 0.1 & 0.9 \\
+Muon 全 2D & 5 & \texttt{tune\_muon\_all2d\_t09} & 3.8073 & 0.010183 & 0.004754 & 0.2 & 0.9 \\
+Muon 全 2D & 6 & \texttt{tune\_muon\_all2d\_t08} & 3.8144 & 0.006713 & 0.016278 & 0.1 & 0.99 \\
+Muon 全 2D & 7 & \texttt{tune\_muon\_all2d\_t06} & 4.0475 & 0.010017 & 0.028843 & 0.2 & 0.95 \\
+Muon 全 2D & 8 & \texttt{tune\_muon\_all2d\_t01} & 4.1073 & 0.012039 & 0.004655 & 0.01 & 0.9 \\
+Muon 全 2D & 9 & \texttt{tune\_muon\_all2d\_t07} & 4.1202 & 0.014471 & 0.022721 & 0.01 & 0.9 \\
+Muon 全 2D & 10 & \texttt{tune\_muon\_all2d\_t04} & 7.1585 & 0.023022 & 0.087959 & 0.2 & 0.95 \\
+Muon 全 2D & 11 & \texttt{tune\_muon\_all2d\_t00} & 13.7757 & 0.02775 & 0.046996 & 0.1 & 0.95 \\
+Muon 全 2D & 12 & \texttt{tune\_muon\_all2d\_t10} & 167.0494 & 0.042763 & 0.050145 & 0.05 & 0.99 \\
+\end{longtable}
+}
+
+实验一（合成矩阵回归）的基线调参摘要见表~\ref{tab:toy-tuning}。GD、重球动量 SGD 与 Nesterov 动量 SGD 在每个 $(m,\kappa)$ 组合上分别有 8、24、24 个配置，每个配置 3 个种子，共 1008 次运行，全部得到有限值；选参规则为 $T_{\max}$ 处平均核范数最小（与主指标一致），按最终损失选参的对照列在 \texttt{results/selected\_hyperparams.csv}。
+
+\begin{table}[htbp]
+\centering
+\caption{矩阵回归实验基线调参摘要（3 种子均值；学习率与动量按 $T_{\max}$ 处平均核范数最小选取）}\label{tab:toy-tuning}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}c c c c c c@{}}
+\toprule
+$m$ & $\kappa$ & GD 学习率 & \makecell{动量 SGD\\学习率 / 动量} & \makecell{Nesterov\\学习率 / 动量} & 有限配置/总配置 \\
+\midrule
+32 & 10   & 1.9 & 1.0 / 0.90 & 1.05 / 0.90 & 8/8,\ 24/24,\ 24/24 \\
+32 & 100  & 1.9 & 1.5 / 0.90 & 1.05 / 0.90 & 8/8,\ 24/24,\ 24/24 \\
+32 & 1000 & 1.9 & 1.5 / 0.90 & 1.05 / 0.90 & 8/8,\ 24/24,\ 24/24 \\
+128 & 10   & 1.9 & 1.0 / 0.90 & 1.05 / 0.90 & 8/8,\ 24/24,\ 24/24 \\
+128 & 100  & 1.9 & 2.0 / 0.90 & 1.05 / 0.90 & 8/8,\ 24/24,\ 24/24 \\
+128 & 1000 & 1.9 & 2.0 / 0.90 & 1.05 / 0.90 & 8/8,\ 24/24,\ 24/24 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\parbox{0.94\textwidth}{\footnotesize 注：“有限配置/总配置”按 GD、动量 SGD、Nesterov 的顺序列出；$\kappa=10$ 时动量方法的网格最优在平均核范数规则下取较小学习率（1.0），按最终损失选参时会取 2.0 与动量 0.95/0.99，两种规则的对照见 \texttt{selected\_hyperparams.csv}。}
+\end{table}
+
+\section{代码与复现说明}\label{app:code}
+
+\subsection{代码与结果文件}
+
+两个实验目录的文件如下；论文插图由 \texttt{paper/make\_figures.py} 从已有结果文件重绘，不重新训练。
+{\footnotesize
+\begin{verbatim}
+toy_experiment/: muon.py, experiment.py, analyze.py, results/
+llm_experiment/: muon.py, model.py, data.py, train.py, sweep.py, bench.py,
+                 analyze.py, configs/, results/
+\end{verbatim}
+}
+
+\subsection{软件与硬件环境}
+
+实验在单张 RTX 4060 Laptop 8GB（驱动版本 621.24）上完成，操作系统为 Windows，Python 3.9.13。语言模型实验使用 PyTorch 2.5.1+cu124（CUDA 12.4 wheel），其他依赖为 \texttt{tokenizers}、\texttt{pyarrow}、\texttt{tqdm}、\texttt{huggingface\_hub}、\texttt{safetensors}；矩阵回归实验使用 \texttt{numpy} 2.0.2、\texttt{pandas} 2.2.3、\texttt{matplotlib} 3.9.4，全程 float64。安装命令：
+{\footnotesize
+\begin{verbatim}
+python -m pip install torch==2.5.1+cu124 \
+  --index-url https://download.pytorch.org/whl/cu124
+python -m pip install tokenizers pyarrow tqdm huggingface_hub safetensors
+\end{verbatim}
+}
+
+\subsection{运行命令}
+
+矩阵回归实验（实验一）：
+{\footnotesize
+\begin{verbatim}
+cd toy_experiment
+python experiment.py tune --workers 20   # 1008 次基线调参，约 6.3 分钟（32 核）
+python experiment.py run  --workers 20   # 1080 次主实验，约 5.1 分钟
+python analyze.py                        # 生成 CSV、tables.md 与图
+\end{verbatim}
+}
+也可用 \texttt{python experiment.py all --workers 20} 合并前两步；脚本按配置键跳过已完成记录，支持断点续跑，\texttt{python experiment.py select} 可在不重跑的情况下按当前规则重选基线超参。
+
+语言模型实验（实验二）：
+{\footnotesize
+\begin{verbatim}
+cd llm_experiment
+python data.py --shards 3 --train-tokens 300000000 --val-tokens 2000000
+python bench.py --steps 20 --micro-batches 16 32 64
+python sweep.py tune      # 6 组 × 12 次 × 20M token
+python sweep.py main      # 6 方法 × 3 种子 × 0.2B token
+python sweep.py ablate    # 消融（热图、动量、wd、rms、batch）
+python sweep.py all       # 依次执行 tune -> main -> ablate，自动跳过已完成运行
+python sweep.py status    # 查看进度
+python analyze.py         # 生成汇总表与图
+\end{verbatim}
+}
+默认参数为 \texttt{--vram-fraction 0.5}（约 4GB 显存）与 \texttt{--threads 16}，所有命令默认启用断点续跑；按实测约 110k token/s 估算，全流程约 5.4B token，需 13--14 小时。论文插图重绘：
+{\footnotesize
+\begin{verbatim}
+python paper/make_figures.py
+\end{verbatim}
+}
+
+\subsection{随机种子与数据顺序}
+
+数据顺序固定且与种子无关：16k 字节级 BPE 分词器在固定 12 万条故事样本上训练一次后冻结，预分词按分片与行顺序写出训练流与验证流，训练全程不做 shuffle。语言模型主实验的初始化种子为 0、1、2；调参代理运行使用初始化种子 0，搜索序列由 \texttt{search\_seed=1234} 固定；消融为单种子（种子 0）。矩阵回归实验的随机种子为 0、1、2，同一 $(m,\kappa)$ 下不同种子复用同一组正交矩阵与 $W^*$ 方向。不同 GPU 或驱动下墙钟时间与吞吐会变化，验证损失随 token 数的曲线可复现。
+
+\subsection{复现步骤与预期结果}
+
+按以下顺序可复现本文全部图表：
+\begin{enumerate}
+\item 安装上述依赖，确认 \texttt{torch.cuda.is\_available()} 为真；
+\item 运行 \texttt{llm\_experiment/data.py}，生成训练流、验证流与元信息文件（\texttt{data/train.bin}、\texttt{data/val.bin}、\texttt{data/meta.json}）；
+\item 运行矩阵回归实验的 \texttt{tune}、\texttt{run} 与 \texttt{analyze.py}，核对 \texttt{results/tables.md} 中精确 Muon 的尾部斜率在 $-0.497$ 至 $-0.496$、NS-5 相对误差在 0.279--0.712、更新 RMS 与 $\eta/\sqrt{m}$ 吻合；
+\item 运行 \texttt{sweep.py all}（可断点续跑），核对 \texttt{results/tuning\_selected.json} 中 6 组最优验证损失为 4.6354、4.3311、5.4232、4.9656、5.8932、3.5713，以及 \texttt{results/tables.md} 中主实验 6 组最终验证损失；
+\item 运行 \texttt{analyze.py} 与 \texttt{paper/make\_figures.py}，核对图~\ref{fig:valloss}--\ref{fig:diag} 与表~\ref{tab:config}--\ref{tab:ablation} 的数值；
+\item 检查 \texttt{results/logs/} 中无权重衰减组种子 1、2 的后期损失上翘与 \texttt{summaries/} 中状态仍为 ok，确认有限值失稳被保留。
+\end{enumerate}
+\begin{sloppypar}
+结果文件说明：矩阵回归实验的 \texttt{results/tables.md} 为自动生成的完整表格，\texttt{trajectories.csv} 为检查点轨迹，\texttt{ns\_error\_summary.csv} 与 \texttt{slopes\_summary.csv} 分别为 NS 误差与斜率汇总。语言模型实验的 \texttt{results/tables.md} 为主表与消融表。调参记录在 \texttt{tuning\_selected.json} 与 \texttt{tuning\_trials.md} 中，逐次运行的汇总与逐步日志分别为 \texttt{summaries/*.json} 与 \texttt{logs/*.jsonl}。调参中发散的运行与消融中的离群值均保留在原文件中，未做剔除或重跑。
+\end{sloppypar}

@@ -1,0 +1,971 @@
+[sweep] command=all time=2026-12-18 23:18:28 results=M:\课程作业\llm_experiment\results resume=True vram_fraction=0.9 threads=24
+[tune_muon_std_t00] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.045497 lr_sgd=0.00308 mu=0.9
+[tune_muon_std_t00] step 50/76 tok 13.1M loss 6.4635 gn 0.710 urms_m 0.00845 urms_s 1.031e-05 134633 tok/s mem 2459MB
+[tune_muon_std_t00] step 76/76 tok 19.9M loss 5.8939 gn 0.721 urms_m 0.008419 urms_s 8.239e-06 135904 tok/s mem 2459MB
+[tune_muon_std_t00] eval step 76 tokens 19922944 val_loss 5.9396 (146.6s, 135903 tok/s)
+[tune_muon_std_t00] DONE status=ok tokens=19922944 final_val=5.93958056718111 train_time=146.6s throughput=135903 tok/s peak_mem=2459MB
+[tune_muon_std_t01] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.038922 lr_sgd=0.034089 mu=0.99
+[tune_muon_std_t01] step 50/76 tok 13.1M loss 5.2863 gn 0.338 urms_m 0.006113 urms_s 3.6e-05 137497 tok/s mem 2460MB
+[tune_muon_std_t01] step 76/76 tok 19.9M loss 4.8527 gn 0.556 urms_m 0.006191 urms_s 2.988e-05 133485 tok/s mem 2460MB
+[tune_muon_std_t01] eval step 76 tokens 19922944 val_loss 4.8977 (149.3s, 133485 tok/s)
+[tune_muon_std_t01] DONE status=ok tokens=19922944 final_val=4.8976853638887405 train_time=149.3s throughput=133485 tok/s peak_mem=2460MB
+[tune_muon_std_t02] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.003957 lr_sgd=0.003189 mu=0.9
+[tune_muon_std_t02] step 50/76 tok 13.1M loss 6.4124 gn 1.368 urms_m 0.0007153 urms_s 1.044e-05 127036 tok/s mem 2457MB
+[tune_muon_std_t02] step 76/76 tok 19.9M loss 5.8482 gn 0.973 urms_m 0.0007176 urms_s 8.327e-06 126867 tok/s mem 2457MB
+[tune_muon_std_t02] eval step 76 tokens 19922944 val_loss 5.8839 (157.0s, 126867 tok/s)
+[tune_muon_std_t02] DONE status=ok tokens=19922944 final_val=5.883917406201363 train_time=157.0s throughput=126866 tok/s peak_mem=2457MB
+[tune_muon_std_t03] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.048162 lr_sgd=0.029136 mu=0.95
+[tune_muon_std_t03] step 50/76 tok 13.1M loss 5.2923 gn 0.357 urms_m 0.007938 urms_s 3.348e-05 126298 tok/s mem 2457MB
+[tune_muon_std_t03] step 76/76 tok 19.9M loss 4.8207 gn 0.846 urms_m 0.00856 urms_s 2.955e-05 126394 tok/s mem 2457MB
+[tune_muon_std_t03] eval step 76 tokens 19922944 val_loss 4.8705 (157.6s, 126394 tok/s)
+[tune_muon_std_t03] DONE status=ok tokens=19922944 final_val=4.870511755347252 train_time=157.6s throughput=126394 tok/s peak_mem=2457MB
+[tune_muon_std_t04] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.011716 lr_sgd=0.004132 mu=0.9
+[tune_muon_std_t04] step 50/76 tok 13.1M loss 6.2216 gn 0.815 urms_m 0.002146 urms_s 1.197e-05 127020 tok/s mem 2457MB
+[tune_muon_std_t04] step 76/76 tok 19.9M loss 5.6219 gn 0.800 urms_m 0.002142 urms_s 9.914e-06 126976 tok/s mem 2457MB
+[tune_muon_std_t04] eval step 76 tokens 19922944 val_loss 5.6521 (156.9s, 126976 tok/s)
+[tune_muon_std_t04] DONE status=ok tokens=19922944 final_val=5.652088783681393 train_time=156.9s throughput=126976 tok/s peak_mem=2457MB
+[tune_muon_std_t05] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.022325 lr_sgd=0.016534 mu=0.99
+[tune_muon_std_t05] step 50/76 tok 13.1M loss 5.5586 gn 0.355 urms_m 0.003614 urms_s 2.574e-05 126622 tok/s mem 2457MB
+[tune_muon_std_t05] step 76/76 tok 19.9M loss 5.0815 gn 0.335 urms_m 0.003692 urms_s 1.889e-05 126713 tok/s mem 2457MB
+[tune_muon_std_t05] eval step 76 tokens 19922944 val_loss 5.1187 (157.2s, 126713 tok/s)
+[tune_muon_std_t05] DONE status=ok tokens=19922944 final_val=5.118740431964397 train_time=157.2s throughput=126713 tok/s peak_mem=2457MB
+[tune_muon_std_t06] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.045299 lr_sgd=0.020005 mu=0.99
+[tune_muon_std_t06] step 50/76 tok 13.1M loss 5.5420 gn 0.417 urms_m 0.007087 urms_s 2.76e-05 126902 tok/s mem 2457MB
+[tune_muon_std_t06] step 76/76 tok 19.9M loss 5.1123 gn 0.794 urms_m 0.00718 urms_s 2.464e-05 126946 tok/s mem 2457MB
+[tune_muon_std_t06] eval step 76 tokens 19922944 val_loss 5.1469 (156.9s, 126945 tok/s)
+[tune_muon_std_t06] DONE status=ok tokens=19922944 final_val=5.146947883069515 train_time=156.9s throughput=126945 tok/s peak_mem=2457MB
+[tune_muon_std_t07] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.011127 lr_sgd=0.022849 mu=0.99
+[tune_muon_std_t07] step 50/76 tok 13.1M loss 5.3504 gn 0.470 urms_m 0.001837 urms_s 2.94e-05 126574 tok/s mem 2457MB
+[tune_muon_std_t07] step 76/76 tok 19.9M loss 4.8338 gn 0.356 urms_m 0.001894 urms_s 2.185e-05 126694 tok/s mem 2457MB
+[tune_muon_std_t07] eval step 76 tokens 19922944 val_loss 4.8776 (157.3s, 126694 tok/s)
+[tune_muon_std_t07] DONE status=ok tokens=19922944 final_val=4.877566859126091 train_time=157.3s throughput=126694 tok/s peak_mem=2457MB
+[tune_muon_std_t08] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.006405 lr_sgd=0.008663 mu=0.99
+[tune_muon_std_t08] step 50/76 tok 13.1M loss 5.8930 gn 0.963 urms_m 0.001099 urms_s 1.938e-05 127150 tok/s mem 2457MB
+[tune_muon_std_t08] step 76/76 tok 19.9M loss 5.3445 gn 0.526 urms_m 0.001133 urms_s 1.432e-05 127145 tok/s mem 2457MB
+[tune_muon_std_t08] eval step 76 tokens 19922944 val_loss 5.3696 (156.7s, 127145 tok/s)
+[tune_muon_std_t08] DONE status=ok tokens=19922944 final_val=5.369561202824116 train_time=156.7s throughput=127145 tok/s peak_mem=2457MB
+[tune_muon_std_t09] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[tune_muon_std_t09] step 50/76 tok 13.1M loss 5.1741 gn 0.962 urms_m 0.005959 urms_s 3.413e-05 126741 tok/s mem 2457MB
+[tune_muon_std_t09] step 76/76 tok 19.9M loss 4.5778 gn 0.405 urms_m 0.006105 urms_s 2.45e-05 126729 tok/s mem 2457MB
+[tune_muon_std_t09] eval step 76 tokens 19922944 val_loss 4.6354 (157.2s, 126729 tok/s)
+[tune_muon_std_t09] DONE status=ok tokens=19922944 final_val=4.635401077568531 train_time=157.2s throughput=126729 tok/s peak_mem=2457MB
+[tune_muon_std_t10] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.005267 lr_sgd=0.003843 mu=0.99
+[tune_muon_std_t10] step 50/76 tok 13.1M loss 6.3992 gn 0.841 urms_m 0.0009178 urms_s 1.154e-05 126992 tok/s mem 2457MB
+[sweep] command=all time=2026-12-19 13:26:38 results=M:\课程作业\llm_experiment\results resume=True vram_fraction=0.9 threads=24
+[tune_muon_std_t10] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.005267 lr_sgd=0.003843 mu=0.99
+[tune_muon_std_t10] step 50/76 tok 13.1M loss 6.3992 gn 0.841 urms_m 0.0009178 urms_s 1.154e-05 137531 tok/s mem 2459MB
+[tune_muon_std_t10] step 76/76 tok 19.9M loss 5.8804 gn 0.594 urms_m 0.0009428 urms_s 9.539e-06 137926 tok/s mem 2459MB
+[tune_muon_std_t10] eval step 76 tokens 19922944 val_loss 5.9119 (144.4s, 137926 tok/s)
+[tune_muon_std_t10] DONE status=ok tokens=19922944 final_val=5.911907523870468 train_time=144.4s throughput=137926 tok/s peak_mem=2459MB
+[tune_muon_std_t11] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.007667 lr_sgd=0.011266 mu=0.99
+[tune_muon_std_t11] step 50/76 tok 13.1M loss 5.7081 gn 0.753 urms_m 0.001307 urms_s 2.23e-05 138749 tok/s mem 2460MB
+[tune_muon_std_t11] step 76/76 tok 19.9M loss 5.1628 gn 0.419 urms_m 0.001351 urms_s 1.578e-05 139028 tok/s mem 2460MB
+[tune_muon_std_t11] eval step 76 tokens 19922944 val_loss 5.1946 (143.3s, 139027 tok/s)
+[tune_muon_std_t11] DONE status=ok tokens=19922944 final_val=5.1946030259132385 train_time=143.3s throughput=139027 tok/s peak_mem=2460MB
+[select] muon_std: best 4.6354 (tune_muon_std_t09) median 5.1708 over 12 ok trials; best params={'lr_muon': 0.032803, 'wd': 0.1, 'momentum': 0.9, 'lr_sgd': 0.029877, 'sgd_momentum': 0.9, 'rms_scale': 0.2, 'ns_steps': 5}
+[tune_muon_nowd_t00] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.027488 lr_sgd=0.004227 mu=0.9
+[tune_muon_nowd_t00] step 50/76 tok 13.1M loss 6.2611 gn 1.265 urms_m 0.005073 urms_s 1.22e-05 137376 tok/s mem 2457MB
+[tune_muon_nowd_t00] step 76/76 tok 19.9M loss 5.5941 gn 0.582 urms_m 0.005013 urms_s 1.014e-05 133077 tok/s mem 2457MB
+[tune_muon_nowd_t00] eval step 76 tokens 19922944 val_loss 5.6249 (149.7s, 133077 tok/s)
+[tune_muon_nowd_t00] DONE status=ok tokens=19922944 final_val=5.624865345656872 train_time=149.7s throughput=133077 tok/s peak_mem=2457MB
+[tune_muon_nowd_t01] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.012443 lr_sgd=0.018784 mu=0.99
+[tune_muon_nowd_t01] step 50/76 tok 13.1M loss 5.4371 gn 0.559 urms_m 0.002054 urms_s 2.704e-05 124396 tok/s mem 2457MB
+[tune_muon_nowd_t01] step 76/76 tok 19.9M loss 4.9296 gn 0.318 urms_m 0.002117 urms_s 2.001e-05 124225 tok/s mem 2457MB
+[tune_muon_nowd_t01] eval step 76 tokens 19922944 val_loss 4.9736 (160.4s, 124225 tok/s)
+[tune_muon_nowd_t01] DONE status=ok tokens=19922944 final_val=4.973639495670795 train_time=160.4s throughput=124225 tok/s peak_mem=2457MB
+[tune_muon_nowd_t02] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.016295 lr_sgd=0.052446 mu=0.99
+[tune_muon_nowd_t02] step 50/76 tok 13.1M loss 5.0748 gn 0.353 urms_m 0.002509 urms_s 4.383e-05 123995 tok/s mem 2457MB
+[tune_muon_nowd_t02] step 76/76 tok 19.9M loss 4.6119 gn 0.229 urms_m 0.00259 urms_s 3.162e-05 123785 tok/s mem 2457MB
+[tune_muon_nowd_t02] eval step 76 tokens 19922944 val_loss 4.6668 (160.9s, 123784 tok/s)
+[tune_muon_nowd_t02] DONE status=ok tokens=19922944 final_val=4.666827812790871 train_time=160.9s throughput=123784 tok/s peak_mem=2457MB
+[tune_muon_nowd_t03] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.025157 lr_sgd=0.010407 mu=0.9
+[tune_muon_nowd_t03] step 50/76 tok 13.1M loss 5.6619 gn 0.515 urms_m 0.004656 urms_s 2.147e-05 123668 tok/s mem 2457MB
+[tune_muon_nowd_t03] step 76/76 tok 19.9M loss 5.0108 gn 0.457 urms_m 0.004629 urms_s 1.549e-05 123592 tok/s mem 2457MB
+[tune_muon_nowd_t03] eval step 76 tokens 19922944 val_loss 5.0502 (161.2s, 123592 tok/s)
+[tune_muon_nowd_t03] DONE status=ok tokens=19922944 final_val=5.05022157728672 train_time=161.2s throughput=123591 tok/s peak_mem=2457MB
+[tune_muon_nowd_t04] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.012996 lr_sgd=0.007354 mu=0.95
+[tune_muon_nowd_t04] step 50/76 tok 13.1M loss 5.9109 gn 0.649 urms_m 0.00234 urms_s 1.748e-05 123739 tok/s mem 2457MB
+[tune_muon_nowd_t04] step 76/76 tok 19.9M loss 5.2888 gn 0.524 urms_m 0.002392 urms_s 1.349e-05 124466 tok/s mem 2457MB
+[tune_muon_nowd_t04] eval step 76 tokens 19922944 val_loss 5.3134 (160.1s, 124466 tok/s)
+[tune_muon_nowd_t04] DONE status=ok tokens=19922944 final_val=5.313400439918041 train_time=160.1s throughput=124466 tok/s peak_mem=2457MB
+[tune_muon_nowd_t05] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.039001 lr_sgd=0.054999 mu=0.99
+[tune_muon_nowd_t05] step 50/76 tok 13.1M loss 5.1173 gn 0.356 urms_m 0.006031 urms_s 4.508e-05 137225 tok/s mem 2457MB
+[tune_muon_nowd_t05] step 76/76 tok 19.9M loss 4.6915 gn 0.653 urms_m 0.006127 urms_s 4.178e-05 136618 tok/s mem 2457MB
+[tune_muon_nowd_t05] eval step 76 tokens 19922944 val_loss 4.7417 (145.8s, 136618 tok/s)
+[tune_muon_nowd_t05] DONE status=ok tokens=19922944 final_val=4.7417246624827385 train_time=145.8s throughput=136618 tok/s peak_mem=2457MB
+[tune_muon_nowd_t06] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.03561 lr_sgd=0.003161 mu=0.99
+[tune_muon_nowd_t06] step 50/76 tok 13.1M loss 6.6199 gn 0.736 urms_m 0.005692 urms_s 1.051e-05 131703 tok/s mem 2457MB
+[tune_muon_nowd_t06] step 76/76 tok 19.9M loss 6.1801 gn 0.867 urms_m 0.005794 urms_s 8.595e-06 128983 tok/s mem 2457MB
+[tune_muon_nowd_t06] eval step 76 tokens 19922944 val_loss 6.2044 (154.5s, 128983 tok/s)
+[tune_muon_nowd_t06] DONE status=ok tokens=19922944 final_val=6.204412281513214 train_time=154.5s throughput=128983 tok/s peak_mem=2457MB
+[tune_muon_nowd_t07] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.022414 lr_sgd=0.025292 mu=0.9
+[tune_muon_nowd_t07] step 50/76 tok 13.1M loss 5.2005 gn 0.535 urms_m 0.00411 urms_s 3.106e-05 123501 tok/s mem 2457MB
+[tune_muon_nowd_t07] step 76/76 tok 19.9M loss 4.5640 gn 0.357 urms_m 0.004123 urms_s 2.32e-05 123492 tok/s mem 2457MB
+[tune_muon_nowd_t07] eval step 76 tokens 19922944 val_loss 4.6259 (161.3s, 123492 tok/s)
+[tune_muon_nowd_t07] DONE status=ok tokens=19922944 final_val=4.625863067805767 train_time=161.3s throughput=123492 tok/s peak_mem=2457MB
+[tune_muon_nowd_t08] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.023105 lr_sgd=0.026244 mu=0.9
+[tune_muon_nowd_t08] step 50/76 tok 13.1M loss 5.1831 gn 0.496 urms_m 0.004249 urms_s 3.148e-05 123980 tok/s mem 2457MB
+[tune_muon_nowd_t08] step 76/76 tok 19.9M loss 4.5615 gn 0.409 urms_m 0.004255 urms_s 2.347e-05 123974 tok/s mem 2457MB
+[tune_muon_nowd_t08] eval step 76 tokens 19922944 val_loss 4.6099 (160.7s, 123974 tok/s)
+[tune_muon_nowd_t08] DONE status=ok tokens=19922944 final_val=4.609869547188282 train_time=160.7s throughput=123974 tok/s peak_mem=2457MB
+[tune_muon_nowd_t09] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.037585 lr_sgd=0.090327 mu=0.9
+[tune_muon_nowd_t09] step 50/76 tok 13.1M loss 4.8090 gn 0.654 urms_m 0.006663 urms_s 5.774e-05 123971 tok/s mem 2457MB
+[tune_muon_nowd_t09] step 76/76 tok 19.9M loss 4.2756 gn 0.356 urms_m 0.006973 urms_s 4.236e-05 123869 tok/s mem 2457MB
+[tune_muon_nowd_t09] eval step 76 tokens 19922944 val_loss 4.3311 (160.8s, 123869 tok/s)
+[tune_muon_nowd_t09] DONE status=ok tokens=19922944 final_val=4.331136163324118 train_time=160.8s throughput=123869 tok/s peak_mem=2457MB
+[tune_muon_nowd_t10] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.018999 lr_sgd=0.007684 mu=0.9
+[tune_muon_nowd_t10] step 50/76 tok 13.1M loss 5.8564 gn 0.554 urms_m 0.003509 urms_s 1.795e-05 128379 tok/s mem 2457MB
+[tune_muon_nowd_t10] step 76/76 tok 19.9M loss 5.1766 gn 0.544 urms_m 0.003492 urms_s 1.381e-05 126574 tok/s mem 2457MB
+[tune_muon_nowd_t10] eval step 76 tokens 19922944 val_loss 5.2260 (157.4s, 126573 tok/s)
+[tune_muon_nowd_t10] DONE status=ok tokens=19922944 final_val=5.225973181426525 train_time=157.4s throughput=126573 tok/s peak_mem=2457MB
+[tune_muon_nowd_t11] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.007946 lr_sgd=0.052659 mu=0.95
+[tune_muon_nowd_t11] step 50/76 tok 13.1M loss 5.0346 gn 0.672 urms_m 0.001304 urms_s 4.493e-05 126140 tok/s mem 2457MB
+[tune_muon_nowd_t11] step 76/76 tok 19.9M loss 4.4546 gn 0.315 urms_m 0.001441 urms_s 3.236e-05 124953 tok/s mem 2457MB
+[tune_muon_nowd_t11] eval step 76 tokens 19922944 val_loss 4.5130 (159.4s, 124953 tok/s)
+[tune_muon_nowd_t11] DONE status=ok tokens=19922944 final_val=4.513030648231506 train_time=159.4s throughput=124953 tok/s peak_mem=2457MB
+[select] muon_nowd: best 4.3311 (tune_muon_nowd_t09) median 4.8577 over 12 ok trials; best params={'lr_muon': 0.037585, 'momentum': 0.9, 'lr_sgd': 0.090327, 'sgd_momentum': 0.9, 'rms_scale': 0.2, 'ns_steps': 5, 'wd': 0.0}
+[tune_muon_ns3_t00] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.015232 lr_sgd=0.039844 mu=0.95
+[tune_muon_ns3_t00] step 50/76 tok 13.1M loss 5.4178 gn 0.728 urms_m 0.001134 urms_s 3.816e-05 123481 tok/s mem 2457MB
+[tune_muon_ns3_t00] step 76/76 tok 19.9M loss 4.9360 gn 0.335 urms_m 0.001297 urms_s 2.77e-05 125122 tok/s mem 2457MB
+[tune_muon_ns3_t00] eval step 76 tokens 19922944 val_loss 4.9656 (159.2s, 125122 tok/s)
+[tune_muon_ns3_t00] DONE status=ok tokens=19922944 final_val=4.965649537742138 train_time=159.2s throughput=125122 tok/s peak_mem=2457MB
+[tune_muon_ns3_t01] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.01 rms=0.2 lr_muon=0.012342 lr_sgd=0.010211 mu=0.9
+[tune_muon_ns3_t01] step 50/76 tok 13.1M loss 5.8509 gn 1.078 urms_m 0.001213 urms_s 2.124e-05 123472 tok/s mem 2457MB
+[tune_muon_ns3_t01] step 76/76 tok 19.9M loss 5.2942 gn 0.754 urms_m 0.001375 urms_s 1.49e-05 123532 tok/s mem 2457MB
+[tune_muon_ns3_t01] eval step 76 tokens 19922944 val_loss 5.3181 (161.3s, 123532 tok/s)
+[tune_muon_ns3_t01] DONE status=ok tokens=19922944 final_val=5.3180974796414375 train_time=161.3s throughput=123532 tok/s peak_mem=2457MB
+[tune_muon_ns3_t02] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.003985 lr_sgd=0.003437 mu=0.9
+[tune_muon_ns3_t02] step 50/76 tok 13.1M loss 6.4548 gn 1.073 urms_m 0.0004245 urms_s 1.092e-05 123941 tok/s mem 2457MB
+[tune_muon_ns3_t02] step 76/76 tok 19.9M loss 5.9181 gn 0.864 urms_m 0.0004531 urms_s 8.85e-06 123913 tok/s mem 2457MB
+[tune_muon_ns3_t02] eval step 76 tokens 19922944 val_loss 5.9453 (160.8s, 123913 tok/s)
+[tune_muon_ns3_t02] DONE status=ok tokens=19922944 final_val=5.9453175365924835 train_time=160.8s throughput=123913 tok/s peak_mem=2457MB
+[tune_muon_ns3_t03] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.01 rms=0.2 lr_muon=0.028601 lr_sgd=0.007599 mu=0.9
+[tune_muon_ns3_t03] step 50/76 tok 13.1M loss 6.1468 gn 0.579 urms_m 0.002763 urms_s 1.837e-05 123917 tok/s mem 2457MB
+[tune_muon_ns3_t03] step 76/76 tok 19.9M loss 5.5705 gn 0.456 urms_m 0.003278 urms_s 1.349e-05 123926 tok/s mem 2457MB
+[tune_muon_ns3_t03] eval step 76 tokens 19922944 val_loss 5.5831 (160.8s, 123926 tok/s)
+[tune_muon_ns3_t03] DONE status=ok tokens=19922944 final_val=5.5831145122647285 train_time=160.8s throughput=123925 tok/s peak_mem=2457MB
+[tune_muon_ns3_t04] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.01 rms=0.2 lr_muon=0.01523 lr_sgd=0.010678 mu=0.9
+[tune_muon_ns3_t04] step 50/76 tok 13.1M loss 5.8731 gn 0.760 urms_m 0.001473 urms_s 2.16e-05 124013 tok/s mem 2457MB
+[tune_muon_ns3_t04] step 76/76 tok 19.9M loss 5.3515 gn 0.922 urms_m 0.001565 urms_s 1.527e-05 124013 tok/s mem 2457MB
+[tune_muon_ns3_t04] eval step 76 tokens 19922944 val_loss 5.3702 (160.7s, 124013 tok/s)
+[tune_muon_ns3_t04] DONE status=ok tokens=19922944 final_val=5.37022789567709 train_time=160.7s throughput=124013 tok/s peak_mem=2457MB
+[tune_muon_ns3_t05] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.007709 lr_sgd=0.016405 mu=0.99
+[tune_muon_ns3_t05] step 50/76 tok 13.1M loss 5.6640 gn 0.949 urms_m 0.0006986 urms_s 2.558e-05 124560 tok/s mem 2457MB
+[tune_muon_ns3_t05] step 76/76 tok 19.9M loss 5.2022 gn 0.532 urms_m 0.0007466 urms_s 1.869e-05 124566 tok/s mem 2457MB
+[tune_muon_ns3_t05] eval step 76 tokens 19922944 val_loss 5.2301 (159.9s, 124566 tok/s)
+[tune_muon_ns3_t05] DONE status=ok tokens=19922944 final_val=5.230104207992554 train_time=159.9s throughput=124566 tok/s peak_mem=2457MB
+[tune_muon_ns3_t06] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.00428 lr_sgd=0.017466 mu=0.9
+[tune_muon_ns3_t06] step 50/76 tok 13.1M loss 5.4768 gn 0.776 urms_m 0.0004735 urms_s 2.633e-05 124426 tok/s mem 2457MB
+[tune_muon_ns3_t06] step 76/76 tok 19.9M loss 4.9284 gn 0.739 urms_m 0.0004825 urms_s 1.924e-05 124408 tok/s mem 2457MB
+[tune_muon_ns3_t06] eval step 76 tokens 19922944 val_loss 4.9656 (160.1s, 124408 tok/s)
+[tune_muon_ns3_t06] DONE status=ok tokens=19922944 final_val=4.965564154088497 train_time=160.1s throughput=124408 tok/s peak_mem=2457MB
+[tune_muon_ns3_t07] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.01 rms=0.2 lr_muon=0.014482 lr_sgd=0.016585 mu=0.9
+[tune_muon_ns3_t07] step 50/76 tok 13.1M loss 5.6472 gn 0.647 urms_m 0.001376 urms_s 2.569e-05 124622 tok/s mem 2457MB
+[tune_muon_ns3_t07] step 76/76 tok 19.9M loss 5.0893 gn 0.553 urms_m 0.001555 urms_s 1.885e-05 124628 tok/s mem 2457MB
+[tune_muon_ns3_t07] eval step 76 tokens 19922944 val_loss 5.1243 (159.9s, 124628 tok/s)
+[tune_muon_ns3_t07] DONE status=ok tokens=19922944 final_val=5.124292626976967 train_time=159.9s throughput=124628 tok/s peak_mem=2457MB
+[tune_muon_ns3_t08] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.015043 lr_sgd=0.004349 mu=0.99
+[tune_muon_ns3_t08] step 50/76 tok 13.1M loss 6.5359 gn 0.667 urms_m 0.001362 urms_s 1.264e-05 124492 tok/s mem 2457MB
+[tune_muon_ns3_t08] step 76/76 tok 19.9M loss 6.0715 gn 0.567 urms_m 0.001405 urms_s 1.042e-05 124443 tok/s mem 2457MB
+[tune_muon_ns3_t08] eval step 76 tokens 19922944 val_loss 6.0812 (160.1s, 124443 tok/s)
+[tune_muon_ns3_t08] DONE status=ok tokens=19922944 final_val=6.0811629220843315 train_time=160.1s throughput=124443 tok/s peak_mem=2457MB
+[tune_muon_ns3_t09] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.01 rms=0.2 lr_muon=0.041861 lr_sgd=0.0513 mu=0.95
+[tune_muon_ns3_t09] step 50/76 tok 13.1M loss 5.4585 gn 0.538 urms_m 0.00291 urms_s 4.271e-05 132288 tok/s mem 2457MB
+[tune_muon_ns3_t09] step 76/76 tok 19.9M loss 5.0313 gn 0.386 urms_m 0.00319 urms_s 3.163e-05 129411 tok/s mem 2457MB
+[tune_muon_ns3_t09] eval step 76 tokens 19922944 val_loss 5.0575 (154.0s, 129410 tok/s)
+[tune_muon_ns3_t09] DONE status=ok tokens=19922944 final_val=5.057482145726681 train_time=154.0s throughput=129410 tok/s peak_mem=2457MB
+[tune_muon_ns3_t10] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.01 rms=0.2 lr_muon=0.003865 lr_sgd=0.079174 mu=0.99
+[tune_muon_ns3_t10] step 50/76 tok 13.1M loss 6.2636 gn 7.514 urms_m 0.0002533 urms_s 0.000177 125179 tok/s mem 2457MB
+[tune_muon_ns3_t10] step 76/76 tok 19.9M loss 5.1727 gn 1.575 urms_m 0.0002658 urms_s 7.607e-05 125260 tok/s mem 2457MB
+[tune_muon_ns3_t10] eval step 76 tokens 19922944 val_loss 5.1749 (159.1s, 125260 tok/s)
+[tune_muon_ns3_t10] DONE status=ok tokens=19922944 final_val=5.17488120496273 train_time=159.1s throughput=125259 tok/s peak_mem=2457MB
+[tune_muon_ns3_t11] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.028722 lr_sgd=0.01229 mu=0.95
+[tune_muon_ns3_t11] step 50/76 tok 13.1M loss 5.9141 gn 0.603 urms_m 0.002374 urms_s 2.299e-05 125499 tok/s mem 2457MB
+[tune_muon_ns3_t11] step 76/76 tok 19.9M loss 5.4409 gn 0.343 urms_m 0.002663 urms_s 1.608e-05 125464 tok/s mem 2457MB
+[tune_muon_ns3_t11] eval step 76 tokens 19922944 val_loss 5.4559 (158.8s, 125464 tok/s)
+[tune_muon_ns3_t11] DONE status=ok tokens=19922944 final_val=5.45591925829649 train_time=158.8s throughput=125463 tok/s peak_mem=2457MB
+[select] muon_ns3: best 4.9656 (tune_muon_ns3_t06) median 5.2741 over 12 ok trials; best params={'lr_muon': 0.00428, 'wd': 0.05, 'momentum': 0.9, 'lr_sgd': 0.017466, 'sgd_momentum': 0.9, 'rms_scale': 0.2, 'ns_steps': 3}
+[tune_sgd_t00] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.022044 mu=0.99
+[tune_sgd_t00] step 50/76 tok 13.1M loss 6.4911 gn 1.464 urms_m 0 urms_s 8.221e-05 126914 tok/s mem 2457MB
+[tune_sgd_t00] step 76/76 tok 19.9M loss 6.1204 gn 1.258 urms_m 0 urms_s 7.041e-05 126944 tok/s mem 2457MB
+[tune_sgd_t00] eval step 76 tokens 19922944 val_loss 6.1506 (156.9s, 126944 tok/s)
+[tune_sgd_t00] DONE status=ok tokens=19922944 final_val=6.150583408772945 train_time=156.9s throughput=126944 tok/s peak_mem=2457MB
+[tune_sgd_t01] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.09186 mu=0.9
+[tune_sgd_t01] step 50/76 tok 13.1M loss 6.1631 gn 0.738 urms_m 0 urms_s 3.706e-05 127117 tok/s mem 2457MB
+[tune_sgd_t01] step 76/76 tok 19.9M loss 5.8927 gn 1.289 urms_m 0 urms_s 4.872e-05 127066 tok/s mem 2457MB
+[tune_sgd_t01] eval step 76 tokens 19922944 val_loss 5.9052 (156.8s, 127066 tok/s)
+[tune_sgd_t01] DONE status=ok tokens=19922944 final_val=5.905159622430801 train_time=156.8s throughput=127065 tok/s peak_mem=2457MB
+[tune_sgd_t02] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.015002 mu=0.9
+[tune_sgd_t02] step 50/76 tok 13.1M loss 6.3401 gn 0.755 urms_m 0 urms_s 1.76e-05 126885 tok/s mem 2457MB
+[tune_sgd_t02] step 76/76 tok 19.9M loss 5.8892 gn 1.145 urms_m 0 urms_s 1.509e-05 126841 tok/s mem 2457MB
+[tune_sgd_t02] eval step 76 tokens 19922944 val_loss 5.9040 (157.1s, 126841 tok/s)
+[tune_sgd_t02] DONE status=ok tokens=19922944 final_val=5.903994202613831 train_time=157.1s throughput=126841 tok/s peak_mem=2457MB
+[tune_sgd_t03] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.071567 mu=0.9
+[tune_sgd_t03] step 50/76 tok 13.1M loss 7.0849 gn 0.947 urms_m 0 urms_s 4.542e-05 127254 tok/s mem 2457MB
+[tune_sgd_t03] step 76/76 tok 19.9M loss 6.1096 gn 0.565 urms_m 0 urms_s 2.932e-05 127259 tok/s mem 2457MB
+[tune_sgd_t03] eval step 76 tokens 19922944 val_loss 6.1521 (156.6s, 127259 tok/s)
+[tune_sgd_t03] DONE status=ok tokens=19922944 final_val=6.152125641703606 train_time=156.6s throughput=127258 tok/s peak_mem=2457MB
+[tune_sgd_t04] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.112019 mu=0.99
+[tune_sgd_t04] step 50/76 tok 13.1M loss 7.5166 gn 2.170 urms_m 0 urms_s 0.0003058 127488 tok/s mem 2457MB
+[tune_sgd_t04] step 76/76 tok 19.9M loss 6.9127 gn 3.020 urms_m 0 urms_s 0.0002642 127551 tok/s mem 2457MB
+[tune_sgd_t04] eval step 76 tokens 19922944 val_loss 6.8951 (156.2s, 127550 tok/s)
+[tune_sgd_t04] DONE status=ok tokens=19922944 final_val=6.895099766552448 train_time=156.2s throughput=127550 tok/s peak_mem=2457MB
+[tune_sgd_t05] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.098272 mu=0.9
+[tune_sgd_t05] step 50/76 tok 13.1M loss 6.5229 gn 0.579 urms_m 0 urms_s 5.027e-05 127446 tok/s mem 2457MB
+[tune_sgd_t05] step 76/76 tok 19.9M loss 6.2067 gn 0.341 urms_m 0 urms_s 2.182e-05 127479 tok/s mem 2457MB
+[tune_sgd_t05] eval step 76 tokens 19922944 val_loss 6.2297 (156.3s, 127479 tok/s)
+[tune_sgd_t05] DONE status=ok tokens=19922944 final_val=6.229675397276878 train_time=156.3s throughput=127479 tok/s peak_mem=2457MB
+[tune_sgd_t06] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.091739 mu=0.99
+[tune_sgd_t06] step 50/76 tok 13.1M loss 6.9871 gn 3.624 urms_m 0 urms_s 0.000257 127614 tok/s mem 2457MB
+[tune_sgd_t06] step 76/76 tok 19.9M loss 6.5148 gn 0.991 urms_m 0 urms_s 0.0002038 127625 tok/s mem 2457MB
+[tune_sgd_t06] eval step 76 tokens 19922944 val_loss 6.4868 (156.1s, 127625 tok/s)
+[tune_sgd_t06] DONE status=ok tokens=19922944 final_val=6.4867928102612495 train_time=156.1s throughput=127625 tok/s peak_mem=2457MB
+[tune_sgd_t07] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.010472 mu=0.99
+[tune_sgd_t07] step 50/76 tok 13.1M loss 6.6924 gn 2.116 urms_m 0 urms_s 5.537e-05 129325 tok/s mem 2457MB
+[tune_sgd_t07] step 76/76 tok 19.9M loss 6.2989 gn 1.372 urms_m 0 urms_s 4.799e-05 128461 tok/s mem 2457MB
+[tune_sgd_t07] eval step 76 tokens 19922944 val_loss 6.3600 (155.1s, 128461 tok/s)
+[tune_sgd_t07] DONE status=ok tokens=19922944 final_val=6.359998293220997 train_time=155.1s throughput=128460 tok/s peak_mem=2457MB
+[tune_sgd_t08] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.171765 mu=0.9
+[tune_sgd_t08] DIVERGED at step 45 (loss=1027161.552734375, grad_norm=nan)
+[tune_sgd_t08] DONE status=diverged tokens=11796480 final_val=None train_time=92.3s throughput=127745 tok/s peak_mem=2457MB
+[tune_sgd_t09] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.015023 mu=0.9
+[tune_sgd_t09] step 50/76 tok 13.1M loss 6.3395 gn 0.757 urms_m 0 urms_s 1.761e-05 126685 tok/s mem 2457MB
+[tune_sgd_t09] step 76/76 tok 19.9M loss 5.8814 gn 1.339 urms_m 0 urms_s 1.569e-05 126656 tok/s mem 2457MB
+[tune_sgd_t09] eval step 76 tokens 19922944 val_loss 5.8932 (157.3s, 126656 tok/s)
+[tune_sgd_t09] DONE status=ok tokens=19922944 final_val=5.893242530524731 train_time=157.3s throughput=126655 tok/s peak_mem=2457MB
+[tune_sgd_t10] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.942481 mu=0.99
+[tune_sgd_t10] DIVERGED at step 13 (loss=nan, grad_norm=nan)
+[tune_sgd_t10] DONE status=diverged tokens=3407872 final_val=None train_time=26.4s throughput=129205 tok/s peak_mem=2457MB
+[tune_sgd_t11] method=sgd params=10787328 muon=0 sgd=10787328 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.2 lr_muon=0.02 lr_sgd=0.023478 mu=0.99
+[tune_sgd_t11] step 50/76 tok 13.1M loss 6.5231 gn 1.749 urms_m 0 urms_s 8.537e-05 126705 tok/s mem 2457MB
+[tune_sgd_t11] step 76/76 tok 19.9M loss 6.1622 gn 1.076 urms_m 0 urms_s 7.227e-05 126747 tok/s mem 2457MB
+[tune_sgd_t11] eval step 76 tokens 19922944 val_loss 6.1991 (157.2s, 126747 tok/s)
+[tune_sgd_t11] DONE status=ok tokens=19922944 final_val=6.199148312211037 train_time=157.2s throughput=126747 tok/s peak_mem=2457MB
+[select] sgd: best 5.8932 (tune_sgd_t09) median 6.1756 over 10 ok trials; best params={'lr_sgd': 0.015023, 'momentum': 0.9, 'sgd_momentum': 0.0, 'wd': 0.0, 'ns_steps': 0, 'rms_scale': 0.0, 'lr_muon': 0.0}
+[tune_muon_all2d_t00] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.02775 lr_sgd=0.046996 mu=0.95
+[tune_muon_all2d_t00] step 50/76 tok 13.1M loss 8.6533 gn 3.125 urms_m 0.003729 urms_s 0.002177 124929 tok/s mem 2457MB
+[tune_muon_all2d_t00] step 76/76 tok 19.9M loss 14.3746 gn 5.549 urms_m 0.003631 urms_s 0.002559 124964 tok/s mem 2457MB
+[tune_muon_all2d_t00] eval step 76 tokens 19922944 val_loss 13.7757 (159.4s, 124964 tok/s)
+[tune_muon_all2d_t00] DONE status=ok tokens=19922944 final_val=13.775673285126686 train_time=159.4s throughput=124963 tok/s peak_mem=2457MB
+[tune_muon_all2d_t01] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.012039 lr_sgd=0.004655 mu=0.9
+[tune_muon_all2d_t01] step 50/76 tok 13.1M loss 4.4594 gn 2.731 urms_m 0.001705 urms_s 3.239e-05 124786 tok/s mem 2457MB
+[tune_muon_all2d_t01] step 76/76 tok 19.9M loss 3.8910 gn 1.631 urms_m 0.001637 urms_s 1.738e-05 124885 tok/s mem 2457MB
+[tune_muon_all2d_t01] eval step 76 tokens 19922944 val_loss 4.1073 (159.5s, 124885 tok/s)
+[tune_muon_all2d_t01] DONE status=ok tokens=19922944 final_val=4.1073458679020405 train_time=159.5s throughput=124885 tok/s peak_mem=2457MB
+[tune_muon_all2d_t02] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.003951 lr_sgd=0.022608 mu=0.95
+[tune_muon_all2d_t02] step 50/76 tok 13.1M loss 4.1389 gn 1.417 urms_m 0.000693 urms_s 5.969e-05 124837 tok/s mem 2457MB
+[tune_muon_all2d_t02] step 76/76 tok 19.9M loss 3.6748 gn 1.239 urms_m 0.0007328 urms_s 3.916e-05 124812 tok/s mem 2457MB
+[tune_muon_all2d_t02] eval step 76 tokens 19922944 val_loss 3.7225 (159.6s, 124812 tok/s)
+[tune_muon_all2d_t02] DONE status=ok tokens=19922944 final_val=3.7224924117326736 train_time=159.6s throughput=124812 tok/s peak_mem=2457MB
+[tune_muon_all2d_t03] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.007838 lr_sgd=0.003648 mu=0.9
+[tune_muon_all2d_t03] step 50/76 tok 13.1M loss 4.0949 gn 1.375 urms_m 0.001308 urms_s 8.829e-06 124732 tok/s mem 2457MB
+[tune_muon_all2d_t03] step 76/76 tok 19.9M loss 3.5956 gn 1.028 urms_m 0.001336 urms_s 5.572e-06 124760 tok/s mem 2457MB
+[tune_muon_all2d_t03] eval step 76 tokens 19922944 val_loss 3.7501 (159.7s, 124760 tok/s)
+[tune_muon_all2d_t03] DONE status=ok tokens=19922944 final_val=3.7500569820404053 train_time=159.7s throughput=124760 tok/s peak_mem=2457MB
+[tune_muon_all2d_t04] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.023022 lr_sgd=0.087959 mu=0.95
+[tune_muon_all2d_t04] step 50/76 tok 13.1M loss 6.6211 gn 5.914 urms_m 0.003012 urms_s 0.00551 124934 tok/s mem 2457MB
+[tune_muon_all2d_t04] step 76/76 tok 19.9M loss 6.7949 gn 3.652 urms_m 0.003404 urms_s 0.003011 124830 tok/s mem 2457MB
+[tune_muon_all2d_t04] eval step 76 tokens 19922944 val_loss 7.1585 (159.6s, 124830 tok/s)
+[tune_muon_all2d_t04] DONE status=ok tokens=19922944 final_val=7.1584561839699745 train_time=159.6s throughput=124830 tok/s peak_mem=2457MB
+[tune_muon_all2d_t05] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.004757 lr_sgd=0.011433 mu=0.9
+[tune_muon_all2d_t05] step 50/76 tok 13.1M loss 4.0177 gn 1.010 urms_m 0.0008424 urms_s 2.236e-05 124757 tok/s mem 2457MB
+[tune_muon_all2d_t05] step 76/76 tok 19.9M loss 3.5043 gn 1.358 urms_m 0.0008463 urms_s 1.995e-05 124729 tok/s mem 2457MB
+[tune_muon_all2d_t05] eval step 76 tokens 19922944 val_loss 3.5713 (159.7s, 124729 tok/s)
+[tune_muon_all2d_t05] DONE status=ok tokens=19922944 final_val=3.5713330022990704 train_time=159.7s throughput=124728 tok/s peak_mem=2457MB
+[tune_muon_all2d_t06] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.010017 lr_sgd=0.028843 mu=0.95
+[tune_muon_all2d_t06] step 50/76 tok 13.1M loss 4.8779 gn 8.167 urms_m 0.001402 urms_s 0.0004763 124857 tok/s mem 2457MB
+[tune_muon_all2d_t06] step 76/76 tok 19.9M loss 4.0196 gn 1.335 urms_m 0.001521 urms_s 0.0002311 124781 tok/s mem 2457MB
+[tune_muon_all2d_t06] eval step 76 tokens 19922944 val_loss 4.0475 (159.7s, 124781 tok/s)
+[tune_muon_all2d_t06] DONE status=ok tokens=19922944 final_val=4.047456808388233 train_time=159.7s throughput=124781 tok/s peak_mem=2457MB
+[tune_muon_all2d_t07] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.014471 lr_sgd=0.022721 mu=0.9
+[tune_muon_all2d_t07] step 50/76 tok 13.1M loss 5.0944 gn 4.788 urms_m 0.001954 urms_s 0.0001999 124839 tok/s mem 2457MB
+[tune_muon_all2d_t07] step 76/76 tok 19.9M loss 4.2427 gn 2.323 urms_m 0.001925 urms_s 0.0001468 124803 tok/s mem 2457MB
+[tune_muon_all2d_t07] eval step 76 tokens 19922944 val_loss 4.1202 (159.6s, 124803 tok/s)
+[tune_muon_all2d_t07] DONE status=ok tokens=19922944 final_val=4.120211895555258 train_time=159.6s throughput=124803 tok/s peak_mem=2457MB
+[tune_muon_all2d_t08] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.006713 lr_sgd=0.016278 mu=0.99
+[tune_muon_all2d_t08] step 50/76 tok 13.1M loss 4.0992 gn 1.521 urms_m 0.001164 urms_s 4.705e-05 124521 tok/s mem 2457MB
+[tune_muon_all2d_t08] step 76/76 tok 19.9M loss 3.7588 gn 1.534 urms_m 0.001197 urms_s 5.483e-05 124502 tok/s mem 2457MB
+[tune_muon_all2d_t08] eval step 76 tokens 19922944 val_loss 3.8144 (160.0s, 124502 tok/s)
+[tune_muon_all2d_t08] DONE status=ok tokens=19922944 final_val=3.814356677234173 train_time=160.0s throughput=124501 tok/s peak_mem=2457MB
+[tune_muon_all2d_t09] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.010183 lr_sgd=0.004754 mu=0.9
+[tune_muon_all2d_t09] step 50/76 tok 13.1M loss 4.2763 gn 1.739 urms_m 0.001513 urms_s 1.637e-05 124625 tok/s mem 2457MB
+[tune_muon_all2d_t09] step 76/76 tok 19.9M loss 3.8837 gn 1.428 urms_m 0.001601 urms_s 1.429e-05 124704 tok/s mem 2457MB
+[tune_muon_all2d_t09] eval step 76 tokens 19922944 val_loss 3.8073 (159.8s, 124704 tok/s)
+[tune_muon_all2d_t09] DONE status=ok tokens=19922944 final_val=3.807307254523039 train_time=159.8s throughput=124704 tok/s peak_mem=2457MB
+[tune_muon_all2d_t10] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.05 rms=0.2 lr_muon=0.042763 lr_sgd=0.050145 mu=0.99
+[tune_muon_all2d_t10] step 50/76 tok 13.1M loss 64.5502 gn 39.866 urms_m 0.004756 urms_s 0.01591 124689 tok/s mem 2457MB
+[tune_muon_all2d_t10] step 76/76 tok 19.9M loss 164.6041 gn 53.256 urms_m 0.004717 urms_s 0.02258 124853 tok/s mem 2457MB
+[tune_muon_all2d_t10] eval step 76 tokens 19922944 val_loss 167.0494 (159.6s, 124852 tok/s)
+[tune_muon_all2d_t10] DONE status=ok tokens=19922944 final_val=167.04941725730896 train_time=159.6s throughput=124852 tok/s peak_mem=2457MB
+[tune_muon_all2d_t11] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.007212 lr_sgd=0.021942 mu=0.95
+[tune_muon_all2d_t11] step 50/76 tok 13.1M loss 4.2081 gn 2.398 urms_m 0.001265 urms_s 8.304e-05 124776 tok/s mem 2457MB
+[tune_muon_all2d_t11] step 76/76 tok 19.9M loss 3.7002 gn 1.147 urms_m 0.00131 urms_s 5.297e-05 124703 tok/s mem 2457MB
+[tune_muon_all2d_t11] eval step 76 tokens 19922944 val_loss 3.7182 (159.8s, 124703 tok/s)
+[tune_muon_all2d_t11] DONE status=ok tokens=19922944 final_val=3.7181971929967403 train_time=159.8s throughput=124703 tok/s peak_mem=2457MB
+[select] muon_all2d: best 3.5713 (tune_muon_all2d_t05) median 3.9309 over 12 ok trials; best params={'lr_muon': 0.004757, 'wd': 0.2, 'momentum': 0.9, 'lr_sgd': 0.011433, 'sgd_momentum': 0.9, 'rms_scale': 0.2, 'ns_steps': 5}
+[main_muon_std_s0] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[main_muon_std_s0] eval step 0 tokens 0 val_loss 9.7450 (0.0s, 0 tok/s)
+[main_muon_std_s0] step 50/762 tok 13.1M loss 5.1741 gn 0.962 urms_m 0.005959 urms_s 3.413e-05 123878 tok/s mem 2457MB
+[main_muon_std_s0] step 100/762 tok 26.2M loss 4.2820 gn 0.377 urms_m 0.005977 urms_s 2.123e-05 124011 tok/s mem 2457MB
+[main_muon_std_s0] eval step 100 tokens 26214400 val_loss 4.3244 (211.4s, 124011 tok/s)
+[main_muon_std_s0] step 150/762 tok 39.3M loss 3.9181 gn 0.416 urms_m 0.005898 urms_s 1.992e-05 124135 tok/s mem 2457MB
+[main_muon_std_s0] step 200/762 tok 52.4M loss 3.3519 gn 0.471 urms_m 0.00591 urms_s 1.719e-05 124186 tok/s mem 2457MB
+[main_muon_std_s0] eval step 200 tokens 52428800 val_loss 3.6467 (422.2s, 124186 tok/s)
+[main_muon_std_s0] step 250/762 tok 65.5M loss 3.2356 gn 0.441 urms_m 0.005919 urms_s 1.554e-05 124224 tok/s mem 2457MB
+[main_muon_std_s0] step 300/762 tok 78.6M loss 3.2688 gn 0.422 urms_m 0.005915 urms_s 1.433e-05 124245 tok/s mem 2457MB
+[main_muon_std_s0] eval step 300 tokens 78643200 val_loss 3.2757 (633.0s, 124245 tok/s)
+[main_muon_std_s0] step 350/762 tok 91.8M loss 3.1050 gn 0.437 urms_m 0.005938 urms_s 1.354e-05 124248 tok/s mem 2457MB
+[main_muon_std_s0] step 400/762 tok 104.9M loss 2.8240 gn 0.534 urms_m 0.005909 urms_s 1.471e-05 124240 tok/s mem 2457MB
+[main_muon_std_s0] eval step 400 tokens 104857600 val_loss 3.1096 (844.0s, 124240 tok/s)
+[main_muon_std_s0] step 450/762 tok 118.0M loss 2.9918 gn 0.533 urms_m 0.00594 urms_s 1.419e-05 124230 tok/s mem 2457MB
+[main_muon_std_s0] step 500/762 tok 131.1M loss 2.9049 gn 0.459 urms_m 0.005943 urms_s 1.465e-05 124234 tok/s mem 2457MB
+[main_muon_std_s0] eval step 500 tokens 131072000 val_loss 2.9890 (1055.0s, 124234 tok/s)
+[main_muon_std_s0] step 550/762 tok 144.2M loss 2.9786 gn 0.535 urms_m 0.005942 urms_s 1.714e-05 124249 tok/s mem 2457MB
+[main_muon_std_s0] step 600/762 tok 157.3M loss 2.8436 gn 0.457 urms_m 0.005919 urms_s 1.751e-05 124251 tok/s mem 2457MB
+[main_muon_std_s0] eval step 600 tokens 157286400 val_loss 2.9077 (1265.9s, 124251 tok/s)
+[main_muon_std_s0] step 650/762 tok 170.4M loss 3.0424 gn 0.667 urms_m 0.00593 urms_s 1.757e-05 124261 tok/s mem 2457MB
+[main_muon_std_s0] step 700/762 tok 183.5M loss 2.9717 gn 0.682 urms_m 0.005952 urms_s 1.903e-05 124256 tok/s mem 2457MB
+[main_muon_std_s0] eval step 700 tokens 183500800 val_loss 2.8349 (1476.8s, 124256 tok/s)
+[main_muon_std_s0] step 750/762 tok 196.6M loss 2.6245 gn 0.672 urms_m 0.005954 urms_s 2.003e-05 124269 tok/s mem 2457MB
+[main_muon_std_s0] step 762/762 tok 199.8M loss 2.7323 gn 1.001 urms_m 0.005959 urms_s 2.354e-05 124273 tok/s mem 2457MB
+[main_muon_std_s0] eval step 762 tokens 199753728 val_loss 2.7981 (1607.4s, 124273 tok/s)
+[main_muon_std_s0] DONE status=ok tokens=199753728 final_val=2.7981275022029877 train_time=1607.4s throughput=124273 tok/s peak_mem=2457MB
+[main_muon_std_s1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[main_muon_std_s1] eval step 0 tokens 0 val_loss 9.7244 (0.0s, 0 tok/s)
+[main_muon_std_s1] step 50/762 tok 13.1M loss 5.1346 gn 0.327 urms_m 0.006084 urms_s 3.331e-05 124123 tok/s mem 2457MB
+[main_muon_std_s1] step 100/762 tok 26.2M loss 4.2932 gn 0.378 urms_m 0.005986 urms_s 2.149e-05 124165 tok/s mem 2457MB
+[main_muon_std_s1] eval step 100 tokens 26214400 val_loss 4.3406 (211.1s, 124165 tok/s)
+[main_muon_std_s1] step 150/762 tok 39.3M loss 3.9365 gn 0.471 urms_m 0.005897 urms_s 1.974e-05 124196 tok/s mem 2457MB
+[main_muon_std_s1] step 200/762 tok 52.4M loss 3.3780 gn 0.458 urms_m 0.005921 urms_s 1.716e-05 124220 tok/s mem 2457MB
+[main_muon_std_s1] eval step 200 tokens 52428800 val_loss 3.6883 (422.1s, 124220 tok/s)
+[main_muon_std_s1] step 250/762 tok 65.5M loss 3.2572 gn 0.491 urms_m 0.005914 urms_s 1.502e-05 124215 tok/s mem 2457MB
+[main_muon_std_s1] step 300/762 tok 78.6M loss 3.2835 gn 0.448 urms_m 0.005917 urms_s 1.404e-05 124241 tok/s mem 2457MB
+[main_muon_std_s1] eval step 300 tokens 78643200 val_loss 3.2798 (633.0s, 124241 tok/s)
+[main_muon_std_s1] step 350/762 tok 91.8M loss 3.1105 gn 0.401 urms_m 0.005931 urms_s 1.349e-05 124257 tok/s mem 2457MB
+[main_muon_std_s1] step 400/762 tok 104.9M loss 2.8029 gn 0.455 urms_m 0.005918 urms_s 1.387e-05 124291 tok/s mem 2457MB
+[main_muon_std_s1] eval step 400 tokens 104857600 val_loss 3.1129 (843.6s, 124291 tok/s)
+[main_muon_std_s1] step 450/762 tok 118.0M loss 2.9879 gn 0.507 urms_m 0.005936 urms_s 1.362e-05 124299 tok/s mem 2457MB
+[main_muon_std_s1] step 500/762 tok 131.1M loss 2.8982 gn 0.442 urms_m 0.005928 urms_s 1.383e-05 124310 tok/s mem 2457MB
+[main_muon_std_s1] eval step 500 tokens 131072000 val_loss 2.9817 (1054.4s, 124310 tok/s)
+[main_muon_std_s1] step 550/762 tok 144.2M loss 2.9632 gn 0.474 urms_m 0.005955 urms_s 1.479e-05 124318 tok/s mem 2457MB
+[main_muon_std_s1] step 600/762 tok 157.3M loss 2.8284 gn 0.516 urms_m 0.005954 urms_s 1.406e-05 124328 tok/s mem 2457MB
+[main_muon_std_s1] eval step 600 tokens 157286400 val_loss 2.9034 (1265.1s, 124328 tok/s)
+[main_muon_std_s1] step 650/762 tok 170.4M loss 3.0344 gn 0.454 urms_m 0.005934 urms_s 1.401e-05 124340 tok/s mem 2457MB
+[main_muon_std_s1] step 700/762 tok 183.5M loss 2.9729 gn 0.524 urms_m 0.005948 urms_s 1.537e-05 124350 tok/s mem 2457MB
+[main_muon_std_s1] eval step 700 tokens 183500800 val_loss 2.8380 (1475.7s, 124350 tok/s)
+[main_muon_std_s1] step 750/762 tok 196.6M loss 2.6427 gn 0.726 urms_m 0.005955 urms_s 2.207e-05 124358 tok/s mem 2457MB
+[main_muon_std_s1] step 762/762 tok 199.8M loss 2.7310 gn 0.515 urms_m 0.005951 urms_s 1.802e-05 124369 tok/s mem 2457MB
+[main_muon_std_s1] eval step 762 tokens 199753728 val_loss 2.8148 (1606.1s, 124369 tok/s)
+[main_muon_std_s1] DONE status=ok tokens=199753728 final_val=2.814839869737625 train_time=1606.1s throughput=124369 tok/s peak_mem=2457MB
+[main_muon_std_s2] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[main_muon_std_s2] eval step 0 tokens 0 val_loss 9.7568 (0.0s, 0 tok/s)
+[main_muon_std_s2] step 50/762 tok 13.1M loss 5.1569 gn 0.475 urms_m 0.006024 urms_s 3.358e-05 124048 tok/s mem 2457MB
+[main_muon_std_s2] step 100/762 tok 26.2M loss 4.2781 gn 0.355 urms_m 0.005973 urms_s 2.131e-05 124183 tok/s mem 2457MB
+[main_muon_std_s2] eval step 100 tokens 26214400 val_loss 4.3204 (211.1s, 124183 tok/s)
+[main_muon_std_s2] step 150/762 tok 39.3M loss 3.9171 gn 0.644 urms_m 0.0059 urms_s 1.916e-05 124217 tok/s mem 2457MB
+[main_muon_std_s2] step 200/762 tok 52.4M loss 3.3368 gn 0.410 urms_m 0.005898 urms_s 1.652e-05 124288 tok/s mem 2457MB
+[main_muon_std_s2] eval step 200 tokens 52428800 val_loss 3.6242 (421.8s, 124287 tok/s)
+[main_muon_std_s2] step 250/762 tok 65.5M loss 3.2183 gn 0.381 urms_m 0.005909 urms_s 1.455e-05 124319 tok/s mem 2457MB
+[main_muon_std_s2] step 300/762 tok 78.6M loss 3.2721 gn 0.511 urms_m 0.005899 urms_s 1.418e-05 124330 tok/s mem 2457MB
+[main_muon_std_s2] eval step 300 tokens 78643200 val_loss 3.2736 (632.5s, 124330 tok/s)
+[main_muon_std_s2] step 350/762 tok 91.8M loss 3.1077 gn 0.468 urms_m 0.005931 urms_s 1.379e-05 124342 tok/s mem 2457MB
+[main_muon_std_s2] step 400/762 tok 104.9M loss 2.8053 gn 0.494 urms_m 0.005917 urms_s 1.494e-05 124352 tok/s mem 2457MB
+[main_muon_std_s2] eval step 400 tokens 104857600 val_loss 3.0991 (843.2s, 124352 tok/s)
+[main_muon_std_s2] step 450/762 tok 118.0M loss 2.9846 gn 0.556 urms_m 0.005937 urms_s 1.447e-05 124361 tok/s mem 2457MB
+[main_muon_std_s2] step 500/762 tok 131.1M loss 2.9055 gn 0.533 urms_m 0.005938 urms_s 1.561e-05 124382 tok/s mem 2457MB
+[main_muon_std_s2] eval step 500 tokens 131072000 val_loss 2.9883 (1053.8s, 124382 tok/s)
+[main_muon_std_s2] step 550/762 tok 144.2M loss 2.9726 gn 0.834 urms_m 0.005943 urms_s 1.698e-05 124401 tok/s mem 2457MB
+[main_muon_std_s2] step 600/762 tok 157.3M loss 2.8303 gn 0.494 urms_m 0.005954 urms_s 1.509e-05 124409 tok/s mem 2457MB
+[main_muon_std_s2] eval step 600 tokens 157286400 val_loss 2.8974 (1264.3s, 124409 tok/s)
+[main_muon_std_s2] step 650/762 tok 170.4M loss 3.0419 gn 0.657 urms_m 0.005938 urms_s 1.931e-05 124414 tok/s mem 2457MB
+[main_muon_std_s2] step 700/762 tok 183.5M loss 2.9704 gn 0.503 urms_m 0.005958 urms_s 1.661e-05 124418 tok/s mem 2457MB
+[main_muon_std_s2] eval step 700 tokens 183500800 val_loss 2.8357 (1474.9s, 124418 tok/s)
+[main_muon_std_s2] step 750/762 tok 196.6M loss 2.6299 gn 0.532 urms_m 0.005958 urms_s 2.31e-05 124418 tok/s mem 2457MB
+[main_muon_std_s2] step 762/762 tok 199.8M loss 2.7337 gn 0.772 urms_m 0.005956 urms_s 2.1e-05 124428 tok/s mem 2457MB
+[main_muon_std_s2] eval step 762 tokens 199753728 val_loss 2.8072 (1605.4s, 124428 tok/s)
+[main_muon_std_s2] DONE status=ok tokens=199753728 final_val=2.80720341950655 train_time=1605.4s throughput=124428 tok/s peak_mem=2457MB
+[main_muon_nowd_s0] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.037585 lr_sgd=0.090327 mu=0.9
+[main_muon_nowd_s0] eval step 0 tokens 0 val_loss 9.7450 (0.0s, 0 tok/s)
+[main_muon_nowd_s0] step 50/762 tok 13.1M loss 4.7772 gn 0.388 urms_m 0.006712 urms_s 5.574e-05 124206 tok/s mem 2457MB
+[main_muon_nowd_s0] step 100/762 tok 26.2M loss 4.0136 gn 0.478 urms_m 0.006903 urms_s 5.207e-05 124278 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 100 tokens 26214400 val_loss 4.0657 (210.9s, 124278 tok/s)
+[main_muon_nowd_s0] step 150/762 tok 39.3M loss 4.3468 gn 6.695 urms_m 0.006913 urms_s 0.0005785 124326 tok/s mem 2457MB
+[main_muon_nowd_s0] step 200/762 tok 52.4M loss 3.9489 gn 4.828 urms_m 0.006923 urms_s 0.0004139 124418 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 200 tokens 52428800 val_loss 4.2240 (421.4s, 124418 tok/s)
+[main_muon_nowd_s0] step 250/762 tok 65.5M loss 4.2289 gn 3.997 urms_m 0.00686 urms_s 0.0006266 124477 tok/s mem 2457MB
+[main_muon_nowd_s0] step 300/762 tok 78.6M loss 4.6031 gn 5.634 urms_m 0.006507 urms_s 0.0006213 124517 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 300 tokens 78643200 val_loss 4.6541 (631.6s, 124517 tok/s)
+[main_muon_nowd_s0] step 350/762 tok 91.8M loss 4.6286 gn 10.275 urms_m 0.006655 urms_s 0.0009326 124610 tok/s mem 2457MB
+[main_muon_nowd_s0] step 400/762 tok 104.9M loss 6.4099 gn 9.469 urms_m 0.005822 urms_s 0.001549 124668 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 400 tokens 104857600 val_loss 6.6970 (841.1s, 124668 tok/s)
+[main_muon_nowd_s0] step 450/762 tok 118.0M loss 6.6984 gn 4.467 urms_m 0.005441 urms_s 0.001093 124737 tok/s mem 2457MB
+[main_muon_nowd_s0] step 500/762 tok 131.1M loss 14.8552 gn 19.173 urms_m 0.003677 urms_s 0.0008619 124785 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 500 tokens 131072000 val_loss 14.8737 (1050.4s, 124785 tok/s)
+[main_muon_nowd_s0] step 550/762 tok 144.2M loss 10.4444 gn 4.168 urms_m 0.003696 urms_s 0.00036 124833 tok/s mem 2457MB
+[main_muon_nowd_s0] step 600/762 tok 157.3M loss 8.3090 gn 2.817 urms_m 0.003928 urms_s 0.0001692 124874 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 600 tokens 157286400 val_loss 7.9273 (1259.6s, 124874 tok/s)
+[main_muon_nowd_s0] step 650/762 tok 170.4M loss 5.4828 gn 1.301 urms_m 0.004904 urms_s 7.27e-05 124910 tok/s mem 2457MB
+[main_muon_nowd_s0] step 700/762 tok 183.5M loss 4.8598 gn 0.782 urms_m 0.006138 urms_s 9.951e-05 124938 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 700 tokens 183500800 val_loss 4.7568 (1468.7s, 124938 tok/s)
+[main_muon_nowd_s0] step 750/762 tok 196.6M loss 4.4359 gn 2.726 urms_m 0.00603 urms_s 0.0001898 124956 tok/s mem 2457MB
+[main_muon_nowd_s0] step 762/762 tok 199.8M loss 4.5353 gn 1.522 urms_m 0.005755 urms_s 0.000702 124966 tok/s mem 2457MB
+[main_muon_nowd_s0] eval step 762 tokens 199753728 val_loss 4.5781 (1598.5s, 124966 tok/s)
+[main_muon_nowd_s0] DONE status=ok tokens=199753728 final_val=4.5781160816550255 train_time=1598.5s throughput=124966 tok/s peak_mem=2457MB
+[main_muon_nowd_s1] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.037585 lr_sgd=0.090327 mu=0.9
+[main_muon_nowd_s1] eval step 0 tokens 0 val_loss 9.7244 (0.0s, 0 tok/s)
+[main_muon_nowd_s1] step 50/762 tok 13.1M loss 5.3219 gn 1.179 urms_m 0.005197 urms_s 6.835e-05 123904 tok/s mem 2457MB
+[main_muon_nowd_s1] step 100/762 tok 26.2M loss 4.4244 gn 0.407 urms_m 0.006699 urms_s 4.242e-05 123741 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 100 tokens 26214400 val_loss 4.4621 (211.8s, 123741 tok/s)
+[main_muon_nowd_s1] step 150/762 tok 39.3M loss 4.2768 gn 2.651 urms_m 0.006897 urms_s 0.0002169 123574 tok/s mem 2457MB
+[main_muon_nowd_s1] step 200/762 tok 52.4M loss 5.5166 gn 6.902 urms_m 0.005875 urms_s 0.0004849 123590 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 200 tokens 52428800 val_loss 5.4506 (424.2s, 123589 tok/s)
+[main_muon_nowd_s1] step 250/762 tok 65.5M loss 4.9980 gn 16.077 urms_m 0.006492 urms_s 0.0008231 123667 tok/s mem 2457MB
+[main_muon_nowd_s1] step 300/762 tok 78.6M loss 5.0861 gn 4.524 urms_m 0.006603 urms_s 0.0004633 123793 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 300 tokens 78643200 val_loss 5.0424 (635.3s, 123793 tok/s)
+[main_muon_nowd_s1] step 350/762 tok 91.8M loss 7.7456 gn 19.330 urms_m 0.005625 urms_s 0.001181 123932 tok/s mem 2457MB
+[main_muon_nowd_s1] step 400/762 tok 104.9M loss 5.5295 gn 1.716 urms_m 0.005787 urms_s 0.0002283 124064 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 400 tokens 104857600 val_loss 5.7182 (845.2s, 124063 tok/s)
+[main_muon_nowd_s1] step 450/762 tok 118.0M loss 5.1369 gn 4.334 urms_m 0.006186 urms_s 0.0005644 124174 tok/s mem 2457MB
+[main_muon_nowd_s1] step 500/762 tok 131.1M loss 6.0962 gn 9.620 urms_m 0.005808 urms_s 0.0007488 124271 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 500 tokens 131072000 val_loss 6.3489 (1054.7s, 124271 tok/s)
+[main_muon_nowd_s1] step 550/762 tok 144.2M loss 6.0948 gn 3.538 urms_m 0.005374 urms_s 0.0003432 124368 tok/s mem 2457MB
+[main_muon_nowd_s1] step 600/762 tok 157.3M loss 28.9993 gn 9.726 urms_m 0.003417 urms_s 0.0011 124438 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 600 tokens 157286400 val_loss 24.3319 (1264.0s, 124438 tok/s)
+[main_muon_nowd_s1] step 650/762 tok 170.4M loss 64.9283 gn 27.154 urms_m 0.002676 urms_s 0.001511 124499 tok/s mem 2457MB
+[main_muon_nowd_s1] step 700/762 tok 183.5M loss 188.7678 gn 62.573 urms_m 0.002543 urms_s 0.002385 124610 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 700 tokens 183500800 val_loss 121.2829 (1472.6s, 124610 tok/s)
+[main_muon_nowd_s1] step 750/762 tok 196.6M loss 140.0295 gn 46.480 urms_m 0.002365 urms_s 0.002568 124701 tok/s mem 2457MB
+[main_muon_nowd_s1] step 762/762 tok 199.8M loss 89.6610 gn 25.521 urms_m 0.002487 urms_s 0.001921 124715 tok/s mem 2457MB
+[main_muon_nowd_s1] eval step 762 tokens 199753728 val_loss 83.1775 (1601.7s, 124715 tok/s)
+[main_muon_nowd_s1] DONE status=ok tokens=199753728 final_val=83.17753612995148 train_time=1601.7s throughput=124715 tok/s peak_mem=2457MB
+[main_muon_nowd_s2] method=muon_nowd params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.037585 lr_sgd=0.090327 mu=0.9
+[main_muon_nowd_s2] eval step 0 tokens 0 val_loss 9.7568 (0.0s, 0 tok/s)
+[main_muon_nowd_s2] step 50/762 tok 13.1M loss 4.9609 gn 0.364 urms_m 0.006254 urms_s 6.08e-05 124096 tok/s mem 2457MB
+[main_muon_nowd_s2] step 100/762 tok 26.2M loss 4.1964 gn 0.478 urms_m 0.006934 urms_s 4.895e-05 124266 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 100 tokens 26214400 val_loss 4.2496 (211.0s, 124266 tok/s)
+[main_muon_nowd_s2] step 150/762 tok 39.3M loss 4.3335 gn 5.244 urms_m 0.006923 urms_s 0.0004937 124345 tok/s mem 2457MB
+[main_muon_nowd_s2] step 200/762 tok 52.4M loss 4.3627 gn 5.763 urms_m 0.006445 urms_s 0.0006808 124404 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 200 tokens 52428800 val_loss 4.6684 (421.4s, 124404 tok/s)
+[main_muon_nowd_s2] step 250/762 tok 65.5M loss 4.4263 gn 5.279 urms_m 0.0069 urms_s 0.0005782 124462 tok/s mem 2457MB
+[main_muon_nowd_s2] step 300/762 tok 78.6M loss 4.3827 gn 3.923 urms_m 0.006741 urms_s 0.0004002 124526 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 300 tokens 78643200 val_loss 4.4691 (631.5s, 124526 tok/s)
+[main_muon_nowd_s2] step 350/762 tok 91.8M loss 4.2269 gn 14.087 urms_m 0.006724 urms_s 0.0006677 124580 tok/s mem 2457MB
+[main_muon_nowd_s2] step 400/762 tok 104.9M loss 4.4637 gn 4.411 urms_m 0.006519 urms_s 0.0005218 124648 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 400 tokens 104857600 val_loss 4.9389 (841.2s, 124648 tok/s)
+[main_muon_nowd_s2] step 450/762 tok 118.0M loss 5.0141 gn 4.026 urms_m 0.006302 urms_s 0.0004715 124688 tok/s mem 2457MB
+[main_muon_nowd_s2] step 500/762 tok 131.1M loss 5.2484 gn 4.497 urms_m 0.006429 urms_s 0.0008228 124721 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 500 tokens 131072000 val_loss 5.3590 (1050.9s, 124721 tok/s)
+[main_muon_nowd_s2] step 550/762 tok 144.2M loss 10.8131 gn 27.080 urms_m 0.004934 urms_s 0.006806 124764 tok/s mem 2457MB
+[main_muon_nowd_s2] step 600/762 tok 157.3M loss 557.8692 gn 133.235 urms_m 0.002823 urms_s 0.005893 124893 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 600 tokens 157286400 val_loss 583.3442 (1259.4s, 124893 tok/s)
+[main_muon_nowd_s2] step 650/762 tok 170.4M loss 394.4530 gn 116.635 urms_m 0.002352 urms_s 0.004839 125081 tok/s mem 2457MB
+[main_muon_nowd_s2] step 700/762 tok 183.5M loss 186.0746 gn 53.955 urms_m 0.002536 urms_s 0.003043 125248 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 700 tokens 183500800 val_loss 174.8696 (1465.1s, 125248 tok/s)
+[main_muon_nowd_s2] step 750/762 tok 196.6M loss 212.1048 gn 40.751 urms_m 0.002209 urms_s 0.003778 125393 tok/s mem 2457MB
+[main_muon_nowd_s2] step 762/762 tok 199.8M loss 210.9907 gn 62.361 urms_m 0.002176 urms_s 0.003118 125430 tok/s mem 2457MB
+[main_muon_nowd_s2] eval step 762 tokens 199753728 val_loss 181.9351 (1592.6s, 125430 tok/s)
+[main_muon_nowd_s2] DONE status=ok tokens=199753728 final_val=181.93506789207458 train_time=1592.6s throughput=125430 tok/s peak_mem=2457MB
+[main_muon_ns3_s0] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.00428 lr_sgd=0.017466 mu=0.9
+[main_muon_ns3_s0] eval step 0 tokens 0 val_loss 9.7450 (0.0s, 0 tok/s)
+[main_muon_ns3_s0] step 50/762 tok 13.1M loss 5.4768 gn 0.776 urms_m 0.0004735 urms_s 2.633e-05 124589 tok/s mem 2457MB
+[main_muon_ns3_s0] step 100/762 tok 26.2M loss 4.6243 gn 0.670 urms_m 0.000513 urms_s 1.625e-05 124657 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 100 tokens 26214400 val_loss 4.6614 (210.3s, 124657 tok/s)
+[main_muon_ns3_s0] step 150/762 tok 39.3M loss 4.2253 gn 0.989 urms_m 0.0005336 urms_s 1.267e-05 124697 tok/s mem 2457MB
+[main_muon_ns3_s0] step 200/762 tok 52.4M loss 3.5970 gn 0.751 urms_m 0.0005544 urms_s 1.11e-05 124721 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 200 tokens 52428800 val_loss 3.8664 (420.4s, 124721 tok/s)
+[main_muon_ns3_s0] step 250/762 tok 65.5M loss 3.3782 gn 0.639 urms_m 0.0006424 urms_s 9.447e-06 124725 tok/s mem 2457MB
+[main_muon_ns3_s0] step 300/762 tok 78.6M loss 3.3609 gn 0.642 urms_m 0.0006168 urms_s 8.698e-06 124706 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 300 tokens 78643200 val_loss 3.3608 (630.6s, 124706 tok/s)
+[main_muon_ns3_s0] step 350/762 tok 91.8M loss 3.1334 gn 0.565 urms_m 0.0006684 urms_s 7.774e-06 124703 tok/s mem 2457MB
+[main_muon_ns3_s0] step 400/762 tok 104.9M loss 2.7662 gn 0.807 urms_m 0.0006314 urms_s 7.546e-06 124703 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 400 tokens 104857600 val_loss 3.0705 (840.9s, 124703 tok/s)
+[main_muon_ns3_s0] step 450/762 tok 118.0M loss 2.9122 gn 0.551 urms_m 0.0006819 urms_s 6.74e-06 124705 tok/s mem 2457MB
+[main_muon_ns3_s0] step 500/762 tok 131.1M loss 2.7924 gn 0.446 urms_m 0.0006886 urms_s 6.293e-06 124719 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 500 tokens 131072000 val_loss 2.8767 (1050.9s, 124719 tok/s)
+[main_muon_ns3_s0] step 550/762 tok 144.2M loss 2.8381 gn 0.633 urms_m 0.0006852 urms_s 6.021e-06 124723 tok/s mem 2457MB
+[main_muon_ns3_s0] step 600/762 tok 157.3M loss 2.6730 gn 0.545 urms_m 0.000686 urms_s 5.59e-06 124725 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 600 tokens 157286400 val_loss 2.7438 (1261.1s, 124725 tok/s)
+[main_muon_ns3_s0] step 650/762 tok 170.4M loss 2.8708 gn 0.470 urms_m 0.0006728 urms_s 5.402e-06 124718 tok/s mem 2457MB
+[main_muon_ns3_s0] step 700/762 tok 183.5M loss 2.7892 gn 0.492 urms_m 0.0006946 urms_s 5.17e-06 124714 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 700 tokens 183500800 val_loss 2.6378 (1471.4s, 124714 tok/s)
+[main_muon_ns3_s0] step 750/762 tok 196.6M loss 2.3949 gn 0.429 urms_m 0.0007123 urms_s 4.825e-06 124711 tok/s mem 2457MB
+[main_muon_ns3_s0] step 762/762 tok 199.8M loss 2.4989 gn 0.448 urms_m 0.0007006 urms_s 4.84e-06 124718 tok/s mem 2457MB
+[main_muon_ns3_s0] eval step 762 tokens 199753728 val_loss 2.5850 (1601.6s, 124718 tok/s)
+[main_muon_ns3_s0] DONE status=ok tokens=199753728 final_val=2.584971908479929 train_time=1601.6s throughput=124718 tok/s peak_mem=2457MB
+[main_muon_ns3_s1] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.00428 lr_sgd=0.017466 mu=0.9
+[main_muon_ns3_s1] eval step 0 tokens 0 val_loss 9.7244 (0.0s, 0 tok/s)
+[main_muon_ns3_s1] step 50/762 tok 13.1M loss 5.4983 gn 0.782 urms_m 0.0004555 urms_s 2.642e-05 124641 tok/s mem 2457MB
+[main_muon_ns3_s1] step 100/762 tok 26.2M loss 4.6529 gn 0.663 urms_m 0.0005113 urms_s 1.609e-05 124826 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 100 tokens 26214400 val_loss 4.6870 (210.0s, 124825 tok/s)
+[main_muon_ns3_s1] step 150/762 tok 39.3M loss 4.2481 gn 0.658 urms_m 0.0005457 urms_s 1.26e-05 124886 tok/s mem 2457MB
+[main_muon_ns3_s1] step 200/762 tok 52.4M loss 3.6198 gn 0.790 urms_m 0.0005651 urms_s 1.104e-05 124859 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 200 tokens 52428800 val_loss 3.8732 (419.9s, 124858 tok/s)
+[main_muon_ns3_s1] step 250/762 tok 65.5M loss 3.3967 gn 0.592 urms_m 0.0006376 urms_s 9.411e-06 124862 tok/s mem 2457MB
+[main_muon_ns3_s1] step 300/762 tok 78.6M loss 3.3723 gn 0.546 urms_m 0.0006345 urms_s 8.524e-06 124851 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 300 tokens 78643200 val_loss 3.3757 (629.9s, 124851 tok/s)
+[main_muon_ns3_s1] step 350/762 tok 91.8M loss 3.1563 gn 0.570 urms_m 0.0006668 urms_s 7.741e-06 124852 tok/s mem 2457MB
+[main_muon_ns3_s1] step 400/762 tok 104.9M loss 2.7691 gn 0.727 urms_m 0.0006506 urms_s 7.35e-06 124841 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 400 tokens 104857600 val_loss 3.0951 (839.9s, 124841 tok/s)
+[main_muon_ns3_s1] step 450/762 tok 118.0M loss 2.9350 gn 0.555 urms_m 0.0006791 urms_s 6.631e-06 124844 tok/s mem 2457MB
+[main_muon_ns3_s1] step 500/762 tok 131.1M loss 2.8105 gn 0.435 urms_m 0.0006869 urms_s 6.215e-06 124836 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 500 tokens 131072000 val_loss 2.8959 (1050.0s, 124836 tok/s)
+[main_muon_ns3_s1] step 550/762 tok 144.2M loss 2.8560 gn 0.439 urms_m 0.0006889 urms_s 5.86e-06 124813 tok/s mem 2457MB
+[main_muon_ns3_s1] step 600/762 tok 157.3M loss 2.6949 gn 0.506 urms_m 0.000681 urms_s 5.558e-06 124799 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 600 tokens 157286400 val_loss 2.7628 (1260.3s, 124799 tok/s)
+[main_muon_ns3_s1] step 650/762 tok 170.4M loss 2.8943 gn 0.504 urms_m 0.0006587 urms_s 5.486e-06 124780 tok/s mem 2457MB
+[main_muon_ns3_s1] step 700/762 tok 183.5M loss 2.8103 gn 0.488 urms_m 0.0006955 urms_s 5.12e-06 124781 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 700 tokens 183500800 val_loss 2.6573 (1470.6s, 124781 tok/s)
+[main_muon_ns3_s1] step 750/762 tok 196.6M loss 2.4140 gn 0.444 urms_m 0.0007037 urms_s 4.83e-06 124810 tok/s mem 2457MB
+[main_muon_ns3_s1] step 762/762 tok 199.8M loss 2.5212 gn 0.438 urms_m 0.0006943 urms_s 4.888e-06 124988 tok/s mem 2457MB
+[main_muon_ns3_s1] eval step 762 tokens 199753728 val_loss 2.6092 (1598.2s, 124988 tok/s)
+[main_muon_ns3_s1] DONE status=ok tokens=199753728 final_val=2.6092104129493237 train_time=1598.2s throughput=124988 tok/s peak_mem=2457MB
+[main_muon_ns3_s2] method=muon_ns3 params=10787328 muon=5971968 sgd=4815360 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.05 rms=0.2 lr_muon=0.00428 lr_sgd=0.017466 mu=0.9
+[main_muon_ns3_s2] eval step 0 tokens 0 val_loss 9.7568 (0.0s, 0 tok/s)
+[main_muon_ns3_s2] step 50/762 tok 13.1M loss 5.5214 gn 1.197 urms_m 0.0004207 urms_s 2.675e-05 124056 tok/s mem 2457MB
+[main_muon_ns3_s2] step 100/762 tok 26.2M loss 4.6455 gn 0.818 urms_m 0.0005103 urms_s 1.629e-05 124272 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 100 tokens 26214400 val_loss 4.6862 (210.9s, 124272 tok/s)
+[main_muon_ns3_s2] step 150/762 tok 39.3M loss 4.2579 gn 1.467 urms_m 0.0005074 urms_s 1.311e-05 124358 tok/s mem 2457MB
+[main_muon_ns3_s2] step 200/762 tok 52.4M loss 3.6233 gn 0.906 urms_m 0.0005434 urms_s 1.111e-05 124286 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 200 tokens 52428800 val_loss 3.8758 (421.8s, 124286 tok/s)
+[main_muon_ns3_s2] step 250/762 tok 65.5M loss 3.4017 gn 0.653 urms_m 0.0006258 urms_s 9.411e-06 124794 tok/s mem 2457MB
+[main_muon_ns3_s2] step 300/762 tok 78.6M loss 3.3707 gn 0.502 urms_m 0.0006322 urms_s 8.47e-06 124761 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 300 tokens 78643200 val_loss 3.3814 (630.4s, 124761 tok/s)
+[main_muon_ns3_s2] step 350/762 tok 91.8M loss 3.1550 gn 0.676 urms_m 0.0006685 urms_s 7.713e-06 124741 tok/s mem 2457MB
+[main_muon_ns3_s2] step 400/762 tok 104.9M loss 2.7934 gn 0.809 urms_m 0.0006243 urms_s 7.529e-06 124715 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 400 tokens 104857600 val_loss 3.0937 (840.8s, 124715 tok/s)
+[main_muon_ns3_s2] step 450/762 tok 118.0M loss 2.9380 gn 0.439 urms_m 0.0006881 urms_s 6.579e-06 124668 tok/s mem 2457MB
+[main_muon_ns3_s2] step 500/762 tok 131.1M loss 2.8162 gn 0.442 urms_m 0.0006828 urms_s 6.194e-06 124650 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 500 tokens 131072000 val_loss 2.9040 (1051.5s, 124650 tok/s)
+[main_muon_ns3_s2] step 550/762 tok 144.2M loss 2.8599 gn 0.459 urms_m 0.0006977 urms_s 5.771e-06 124636 tok/s mem 2457MB
+[main_muon_ns3_s2] step 600/762 tok 157.3M loss 2.7019 gn 0.523 urms_m 0.0006753 urms_s 5.639e-06 124634 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 600 tokens 157286400 val_loss 2.7701 (1262.0s, 124634 tok/s)
+[main_muon_ns3_s2] step 650/762 tok 170.4M loss 2.9031 gn 0.573 urms_m 0.0006643 urms_s 5.431e-06 124624 tok/s mem 2457MB
+[main_muon_ns3_s2] step 700/762 tok 183.5M loss 2.8159 gn 0.474 urms_m 0.0007105 urms_s 5.038e-06 124616 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 700 tokens 183500800 val_loss 2.6661 (1472.5s, 124616 tok/s)
+[main_muon_ns3_s2] step 750/762 tok 196.6M loss 2.4282 gn 0.537 urms_m 0.000695 urms_s 4.87e-06 124600 tok/s mem 2457MB
+[main_muon_ns3_s2] step 762/762 tok 199.8M loss 2.5303 gn 0.466 urms_m 0.0006932 urms_s 4.864e-06 124603 tok/s mem 2457MB
+[main_muon_ns3_s2] eval step 762 tokens 199753728 val_loss 2.6143 (1603.1s, 124603 tok/s)
+[main_muon_ns3_s2] DONE status=ok tokens=199753728 final_val=2.614287883043289 train_time=1603.1s throughput=124603 tok/s peak_mem=2457MB
+[main_sgd_s0] method=sgd params=10787328 muon=0 sgd=10787328 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.0 lr_muon=0.0 lr_sgd=0.015023 mu=0.9
+[main_sgd_s0] eval step 0 tokens 0 val_loss 9.7450 (0.0s, 0 tok/s)
+[main_sgd_s0] step 50/762 tok 13.1M loss 6.3395 gn 0.757 urms_m 0 urms_s 1.761e-05 125401 tok/s mem 2457MB
+[main_sgd_s0] step 100/762 tok 26.2M loss 5.5656 gn 1.197 urms_m 0 urms_s 1.356e-05 125447 tok/s mem 2457MB
+[main_sgd_s0] eval step 100 tokens 26214400 val_loss 5.5885 (209.0s, 125447 tok/s)
+[main_sgd_s0] step 150/762 tok 39.3M loss 5.1750 gn 0.703 urms_m 0 urms_s 1.108e-05 125423 tok/s mem 2457MB
+[main_sgd_s0] step 200/762 tok 52.4M loss 4.7362 gn 1.864 urms_m 0 urms_s 1.134e-05 125413 tok/s mem 2457MB
+[main_sgd_s0] eval step 200 tokens 52428800 val_loss 4.9082 (418.0s, 125413 tok/s)
+[main_sgd_s0] step 250/762 tok 65.5M loss 4.5945 gn 1.176 urms_m 0 urms_s 8.412e-06 125807 tok/s mem 2457MB
+[main_sgd_s0] step 300/762 tok 78.6M loss 4.5825 gn 0.760 urms_m 0 urms_s 8.05e-06 126020 tok/s mem 2457MB
+[main_sgd_s0] eval step 300 tokens 78643200 val_loss 4.5660 (624.1s, 126020 tok/s)
+[main_sgd_s0] step 350/762 tok 91.8M loss 4.4097 gn 1.163 urms_m 0 urms_s 7.771e-06 127561 tok/s mem 2457MB
+[main_sgd_s0] step 400/762 tok 104.9M loss 4.1535 gn 2.588 urms_m 0 urms_s 1.066e-05 128095 tok/s mem 2457MB
+[main_sgd_s0] eval step 400 tokens 104857600 val_loss 4.3747 (818.6s, 128095 tok/s)
+[main_sgd_s0] step 450/762 tok 118.0M loss 4.2409 gn 1.828 urms_m 0 urms_s 8.615e-06 127305 tok/s mem 2457MB
+[main_sgd_s0] step 500/762 tok 131.1M loss 4.1393 gn 1.867 urms_m 0 urms_s 1.097e-05 127007 tok/s mem 2457MB
+[main_sgd_s0] eval step 500 tokens 131072000 val_loss 4.2160 (1032.0s, 127007 tok/s)
+[main_sgd_s0] step 550/762 tok 144.2M loss 4.1517 gn 2.055 urms_m 0 urms_s 8.589e-06 127233 tok/s mem 2457MB
+[main_sgd_s0] step 600/762 tok 157.3M loss 4.0123 gn 2.208 urms_m 0 urms_s 9.049e-06 127430 tok/s mem 2457MB
+[main_sgd_s0] eval step 600 tokens 157286400 val_loss 4.0550 (1234.3s, 127430 tok/s)
+[main_sgd_s0] step 650/762 tok 170.4M loss 4.1415 gn 2.990 urms_m 0 urms_s 1.293e-05 126888 tok/s mem 2457MB
+[main_sgd_s0] step 700/762 tok 183.5M loss 4.0651 gn 2.865 urms_m 0 urms_s 1.085e-05 126440 tok/s mem 2457MB
+[main_sgd_s0] eval step 700 tokens 183500800 val_loss 3.9449 (1451.3s, 126440 tok/s)
+[main_sgd_s0] step 750/762 tok 196.6M loss 3.7579 gn 3.526 urms_m 0 urms_s 1.292e-05 126079 tok/s mem 2457MB
+[main_sgd_s0] step 762/762 tok 199.8M loss 3.8368 gn 3.541 urms_m 0 urms_s 1.397e-05 126003 tok/s mem 2457MB
+[main_sgd_s0] eval step 762 tokens 199753728 val_loss 3.9112 (1585.3s, 126003 tok/s)
+[main_sgd_s0] DONE status=ok tokens=199753728 final_val=3.9112441055476665 train_time=1585.3s throughput=126003 tok/s peak_mem=2457MB
+[main_sgd_s1] method=sgd params=10787328 muon=0 sgd=10787328 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.0 lr_muon=0.0 lr_sgd=0.015023 mu=0.9
+[main_sgd_s1] eval step 0 tokens 0 val_loss 9.7244 (0.0s, 0 tok/s)
+[main_sgd_s1] step 50/762 tok 13.1M loss 6.2566 gn 3.648 urms_m 0 urms_s 2.262e-05 121179 tok/s mem 2457MB
+[main_sgd_s1] step 100/762 tok 26.2M loss 5.4907 gn 0.769 urms_m 0 urms_s 1.25e-05 123569 tok/s mem 2457MB
+[main_sgd_s1] eval step 100 tokens 26214400 val_loss 5.5193 (212.1s, 123569 tok/s)
+[main_sgd_s1] step 150/762 tok 39.3M loss 5.1432 gn 0.979 urms_m 0 urms_s 1.049e-05 126558 tok/s mem 2457MB
+[main_sgd_s1] step 200/762 tok 52.4M loss 4.7102 gn 1.051 urms_m 0 urms_s 9.146e-06 127943 tok/s mem 2457MB
+[main_sgd_s1] eval step 200 tokens 52428800 val_loss 4.8887 (409.8s, 127943 tok/s)
+[main_sgd_s1] step 250/762 tok 65.5M loss 4.5824 gn 0.793 urms_m 0 urms_s 7.82e-06 128623 tok/s mem 2457MB
+[main_sgd_s1] step 300/762 tok 78.6M loss 4.5816 gn 0.990 urms_m 0 urms_s 7.658e-06 127087 tok/s mem 2457MB
+[main_sgd_s1] eval step 300 tokens 78643200 val_loss 4.5591 (618.8s, 127087 tok/s)
+[main_sgd_s1] step 350/762 tok 91.8M loss 4.4098 gn 1.533 urms_m 0 urms_s 7.77e-06 126055 tok/s mem 2457MB
+[main_sgd_s1] step 400/762 tok 104.9M loss 4.1762 gn 3.151 urms_m 0 urms_s 1.191e-05 125321 tok/s mem 2457MB
+[main_sgd_s1] eval step 400 tokens 104857600 val_loss 4.3865 (836.7s, 125321 tok/s)
+[main_sgd_s1] step 450/762 tok 118.0M loss 4.2439 gn 1.553 urms_m 0 urms_s 7.902e-06 124775 tok/s mem 2457MB
+[main_sgd_s1] step 500/762 tok 131.1M loss 4.1343 gn 1.609 urms_m 0 urms_s 9.49e-06 124357 tok/s mem 2457MB
+[main_sgd_s1] eval step 500 tokens 131072000 val_loss 4.2101 (1054.0s, 124357 tok/s)
+[main_sgd_s1] step 550/762 tok 144.2M loss 4.1582 gn 2.082 urms_m 0 urms_s 9.007e-06 123995 tok/s mem 2457MB
+[main_sgd_s1] step 600/762 tok 157.3M loss 4.0198 gn 2.015 urms_m 0 urms_s 1.015e-05 123728 tok/s mem 2457MB
+[main_sgd_s1] eval step 600 tokens 157286400 val_loss 4.0714 (1271.2s, 123728 tok/s)
+[main_sgd_s1] step 650/762 tok 170.4M loss 4.1401 gn 2.459 urms_m 0 urms_s 1.239e-05 123469 tok/s mem 2457MB
+[main_sgd_s1] step 700/762 tok 183.5M loss 4.0680 gn 2.391 urms_m 0 urms_s 1.076e-05 123249 tok/s mem 2457MB
+[main_sgd_s1] eval step 700 tokens 183500800 val_loss 3.9508 (1488.9s, 123249 tok/s)
+[main_sgd_s1] step 750/762 tok 196.6M loss 3.7386 gn 2.014 urms_m 0 urms_s 1.088e-05 123070 tok/s mem 2457MB
+[main_sgd_s1] step 762/762 tok 199.8M loss 3.8249 gn 2.493 urms_m 0 urms_s 1.138e-05 123035 tok/s mem 2457MB
+[main_sgd_s1] eval step 762 tokens 199753728 val_loss 3.8845 (1623.6s, 123035 tok/s)
+[main_sgd_s1] DONE status=ok tokens=199753728 final_val=3.8844504430890083 train_time=1623.6s throughput=123035 tok/s peak_mem=2457MB
+[main_sgd_s2] method=sgd params=10787328 muon=0 sgd=10787328 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=0 wd=0.0 rms=0.0 lr_muon=0.0 lr_sgd=0.015023 mu=0.9
+[main_sgd_s2] eval step 0 tokens 0 val_loss 9.7568 (0.0s, 0 tok/s)
+[main_sgd_s2] step 50/762 tok 13.1M loss 6.3353 gn 0.750 urms_m 0 urms_s 1.763e-05 120509 tok/s mem 2457MB
+[main_sgd_s2] step 100/762 tok 26.2M loss 5.6708 gn 0.923 urms_m 0 urms_s 1.405e-05 120676 tok/s mem 2457MB
+[main_sgd_s2] eval step 100 tokens 26214400 val_loss 5.7000 (217.2s, 120676 tok/s)
+[main_sgd_s2] step 150/762 tok 39.3M loss 5.2505 gn 0.792 urms_m 0 urms_s 1.123e-05 120661 tok/s mem 2457MB
+[main_sgd_s2] step 200/762 tok 52.4M loss 4.7968 gn 1.438 urms_m 0 urms_s 1.041e-05 120638 tok/s mem 2457MB
+[main_sgd_s2] eval step 200 tokens 52428800 val_loss 4.9638 (434.6s, 120638 tok/s)
+[main_sgd_s2] step 250/762 tok 65.5M loss 4.6458 gn 0.941 urms_m 0 urms_s 8.344e-06 120650 tok/s mem 2457MB
+[main_sgd_s2] step 300/762 tok 78.6M loss 4.6373 gn 1.345 urms_m 0 urms_s 9.095e-06 120634 tok/s mem 2457MB
+[main_sgd_s2] eval step 300 tokens 78643200 val_loss 4.6147 (651.9s, 120634 tok/s)
+[main_sgd_s2] step 350/762 tok 91.8M loss 4.4498 gn 0.967 urms_m 0 urms_s 7.089e-06 120848 tok/s mem 2457MB
+[main_sgd_s2] step 400/762 tok 104.9M loss 4.1969 gn 2.489 urms_m 0 urms_s 1.008e-05 120979 tok/s mem 2457MB
+[main_sgd_s2] eval step 400 tokens 104857600 val_loss 4.4196 (866.7s, 120979 tok/s)
+[main_sgd_s2] step 450/762 tok 118.0M loss 4.2844 gn 2.060 urms_m 0 urms_s 8.587e-06 120924 tok/s mem 2457MB
+[main_sgd_s2] step 500/762 tok 131.1M loss 4.1626 gn 1.280 urms_m 0 urms_s 8.708e-06 120906 tok/s mem 2457MB
+[main_sgd_s2] eval step 500 tokens 131072000 val_loss 4.2431 (1084.1s, 120906 tok/s)
+[main_sgd_s2] step 550/762 tok 144.2M loss 4.2019 gn 2.403 urms_m 0 urms_s 8.649e-06 120864 tok/s mem 2457MB
+[main_sgd_s2] step 600/762 tok 157.3M loss 4.0905 gn 2.524 urms_m 0 urms_s 1.287e-05 120847 tok/s mem 2457MB
+[main_sgd_s2] eval step 600 tokens 157286400 val_loss 4.1462 (1301.5s, 120847 tok/s)
+[main_sgd_s2] step 650/762 tok 170.4M loss 4.1685 gn 2.266 urms_m 0 urms_s 1.117e-05 120956 tok/s mem 2457MB
+[main_sgd_s2] step 700/762 tok 183.5M loss 4.1035 gn 2.249 urms_m 0 urms_s 9.986e-06 120908 tok/s mem 2457MB
+[main_sgd_s2] eval step 700 tokens 183500800 val_loss 3.9863 (1517.7s, 120908 tok/s)
+[main_sgd_s2] step 750/762 tok 196.6M loss 3.7800 gn 1.620 urms_m 0 urms_s 8.529e-06 120878 tok/s mem 2457MB
+[main_sgd_s2] step 762/762 tok 199.8M loss 3.8771 gn 2.769 urms_m 0 urms_s 1.104e-05 120882 tok/s mem 2457MB
+[main_sgd_s2] eval step 762 tokens 199753728 val_loss 3.9255 (1652.5s, 120882 tok/s)
+[main_sgd_s2] DONE status=ok tokens=199753728 final_val=3.925502985715866 train_time=1652.5s throughput=120882 tok/s peak_mem=2457MB
+[main_muon_all2d_s0] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.004757 lr_sgd=0.011433 mu=0.9
+[main_muon_all2d_s0] eval step 0 tokens 0 val_loss 9.7450 (0.0s, 0 tok/s)
+[main_muon_all2d_s0] step 50/762 tok 13.1M loss 4.0177 gn 1.010 urms_m 0.0008424 urms_s 2.236e-05 121073 tok/s mem 2457MB
+[main_muon_all2d_s0] step 100/762 tok 26.2M loss 3.1900 gn 0.691 urms_m 0.0008975 urms_s 1.02e-05 120144 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 100 tokens 26214400 val_loss 3.2477 (218.2s, 120144 tok/s)
+[main_muon_all2d_s0] step 150/762 tok 39.3M loss 2.7670 gn 0.771 urms_m 0.0008817 urms_s 1.125e-05 119749 tok/s mem 2457MB
+[main_muon_all2d_s0] step 200/762 tok 52.4M loss 2.1727 gn 0.606 urms_m 0.0008621 urms_s 1.309e-05 119706 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 200 tokens 52428800 val_loss 2.4815 (438.0s, 119706 tok/s)
+[main_muon_all2d_s0] step 250/762 tok 65.5M loss 2.0926 gn 0.502 urms_m 0.0008524 urms_s 7.368e-06 119650 tok/s mem 2457MB
+[main_muon_all2d_s0] step 300/762 tok 78.6M loss 2.1570 gn 0.412 urms_m 0.0008411 urms_s 8.282e-06 119567 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 300 tokens 78643200 val_loss 2.1757 (657.7s, 119567 tok/s)
+[main_muon_all2d_s0] step 350/762 tok 91.8M loss 2.0355 gn 0.353 urms_m 0.0008375 urms_s 6.217e-06 119517 tok/s mem 2457MB
+[main_muon_all2d_s0] step 400/762 tok 104.9M loss 1.7975 gn 0.669 urms_m 0.000886 urms_s 1.469e-05 119481 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 400 tokens 104857600 val_loss 2.0643 (877.6s, 119481 tok/s)
+[main_muon_all2d_s0] step 450/762 tok 118.0M loss 1.9710 gn 0.407 urms_m 0.0008407 urms_s 6.546e-06 119447 tok/s mem 2457MB
+[main_muon_all2d_s0] step 500/762 tok 131.1M loss 1.9121 gn 0.330 urms_m 0.0008394 urms_s 6.523e-06 119418 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 500 tokens 131072000 val_loss 1.9809 (1097.6s, 119418 tok/s)
+[main_muon_all2d_s0] step 550/762 tok 144.2M loss 1.9686 gn 0.355 urms_m 0.0008367 urms_s 6.395e-06 119600 tok/s mem 2457MB
+[main_muon_all2d_s0] step 600/762 tok 157.3M loss 1.8587 gn 0.352 urms_m 0.0008358 urms_s 6.235e-06 119566 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 600 tokens 157286400 val_loss 1.9162 (1315.5s, 119566 tok/s)
+[main_muon_all2d_s0] step 650/762 tok 170.4M loss 2.0917 gn 0.399 urms_m 0.0008641 urms_s 7.474e-06 119953 tok/s mem 2457MB
+[main_muon_all2d_s0] step 700/762 tok 183.5M loss 2.0241 gn 0.342 urms_m 0.0008714 urms_s 6.688e-06 120202 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 700 tokens 183500800 val_loss 1.9299 (1526.6s, 120202 tok/s)
+[main_muon_all2d_s0] step 750/762 tok 196.6M loss 1.7028 gn 0.333 urms_m 0.0008365 urms_s 5.84e-06 120412 tok/s mem 2457MB
+[main_muon_all2d_s0] step 762/762 tok 199.8M loss 1.8085 gn 0.348 urms_m 0.000838 urms_s 6.145e-06 120466 tok/s mem 2457MB
+[main_muon_all2d_s0] eval step 762 tokens 199753728 val_loss 1.8748 (1658.2s, 120466 tok/s)
+[main_muon_all2d_s0] DONE status=ok tokens=199753728 final_val=1.8747640550136566 train_time=1658.2s throughput=120466 tok/s peak_mem=2457MB
+[main_muon_all2d_s1] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.004757 lr_sgd=0.011433 mu=0.9
+[main_muon_all2d_s1] eval step 0 tokens 0 val_loss 9.7244 (0.0s, 0 tok/s)
+[main_muon_all2d_s1] step 50/762 tok 13.1M loss 4.0329 gn 1.299 urms_m 0.000851 urms_s 2.466e-05 123458 tok/s mem 2457MB
+[main_muon_all2d_s1] step 100/762 tok 26.2M loss 3.1865 gn 0.690 urms_m 0.000893 urms_s 1.189e-05 123561 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 100 tokens 26214400 val_loss 3.2431 (212.2s, 123561 tok/s)
+[main_muon_all2d_s1] step 150/762 tok 39.3M loss 2.7440 gn 0.675 urms_m 0.0008717 urms_s 1.158e-05 123582 tok/s mem 2457MB
+[main_muon_all2d_s1] step 200/762 tok 52.4M loss 2.1666 gn 0.628 urms_m 0.000869 urms_s 1.41e-05 123556 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 200 tokens 52428800 val_loss 2.5036 (424.3s, 123555 tok/s)
+[main_muon_all2d_s1] step 250/762 tok 65.5M loss 2.0929 gn 0.441 urms_m 0.0008438 urms_s 7.552e-06 123407 tok/s mem 2457MB
+[main_muon_all2d_s1] step 300/762 tok 78.6M loss 2.1605 gn 0.419 urms_m 0.0008416 urms_s 7.957e-06 123233 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 300 tokens 78643200 val_loss 2.1740 (638.2s, 123233 tok/s)
+[main_muon_all2d_s1] step 350/762 tok 91.8M loss 2.0462 gn 0.403 urms_m 0.0008395 urms_s 6.564e-06 123080 tok/s mem 2457MB
+[main_muon_all2d_s1] step 400/762 tok 104.9M loss 1.7658 gn 0.469 urms_m 0.0008417 urms_s 8.731e-06 122972 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 400 tokens 104857600 val_loss 2.0650 (852.7s, 122972 tok/s)
+[main_muon_all2d_s1] step 450/762 tok 118.0M loss 1.9606 gn 0.354 urms_m 0.0008375 urms_s 5.75e-06 122905 tok/s mem 2457MB
+[main_muon_all2d_s1] step 500/762 tok 131.1M loss 1.9063 gn 0.317 urms_m 0.0008382 urms_s 6.111e-06 122831 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 500 tokens 131072000 val_loss 1.9758 (1067.1s, 122831 tok/s)
+[main_muon_all2d_s1] step 550/762 tok 144.2M loss 1.9716 gn 0.374 urms_m 0.0008361 urms_s 6.246e-06 122776 tok/s mem 2457MB
+[main_muon_all2d_s1] step 600/762 tok 157.3M loss 1.8658 gn 0.377 urms_m 0.0008362 urms_s 6.177e-06 122716 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 600 tokens 157286400 val_loss 1.9207 (1281.7s, 122716 tok/s)
+[main_muon_all2d_s1] step 650/762 tok 170.4M loss 2.1019 gn 0.399 urms_m 0.0008475 urms_s 7.772e-06 122626 tok/s mem 2457MB
+[main_muon_all2d_s1] step 700/762 tok 183.5M loss 2.0297 gn 0.371 urms_m 0.0008344 urms_s 5.981e-06 122763 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 700 tokens 183500800 val_loss 1.8930 (1494.8s, 122763 tok/s)
+[main_muon_all2d_s1] step 750/762 tok 196.6M loss 1.7065 gn 0.304 urms_m 0.0008378 urms_s 5.936e-06 122692 tok/s mem 2457MB
+[main_muon_all2d_s1] step 762/762 tok 199.8M loss 1.8187 gn 0.407 urms_m 0.0008479 urms_s 6.958e-06 122683 tok/s mem 2457MB
+[main_muon_all2d_s1] eval step 762 tokens 199753728 val_loss 1.8939 (1628.2s, 122683 tok/s)
+[main_muon_all2d_s1] DONE status=ok tokens=199753728 final_val=1.8939227350056171 train_time=1628.2s throughput=122683 tok/s peak_mem=2457MB
+[main_muon_all2d_s2] method=muon_all2d params=10787328 muon=10764288 sgd=23040 steps=762 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.2 rms=0.2 lr_muon=0.004757 lr_sgd=0.011433 mu=0.9
+[main_muon_all2d_s2] eval step 0 tokens 0 val_loss 9.7568 (0.0s, 0 tok/s)
+[main_muon_all2d_s2] step 50/762 tok 13.1M loss 4.0039 gn 1.199 urms_m 0.0008502 urms_s 2.406e-05 121815 tok/s mem 2457MB
+[main_muon_all2d_s2] step 100/762 tok 26.2M loss 3.1506 gn 0.559 urms_m 0.0008859 urms_s 9.856e-06 121911 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 100 tokens 26214400 val_loss 3.2270 (215.0s, 121911 tok/s)
+[main_muon_all2d_s2] step 150/762 tok 39.3M loss 2.7634 gn 0.803 urms_m 0.0008968 urms_s 1.326e-05 121937 tok/s mem 2457MB
+[main_muon_all2d_s2] step 200/762 tok 52.4M loss 2.1943 gn 0.661 urms_m 0.0008654 urms_s 1.277e-05 121944 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 200 tokens 52428800 val_loss 2.4569 (429.9s, 121944 tok/s)
+[main_muon_all2d_s2] step 250/762 tok 65.5M loss 2.0840 gn 0.492 urms_m 0.000842 urms_s 7.341e-06 121971 tok/s mem 2457MB
+[main_muon_all2d_s2] step 300/762 tok 78.6M loss 2.1583 gn 0.434 urms_m 0.000854 urms_s 8.255e-06 121961 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 300 tokens 78643200 val_loss 2.1866 (644.8s, 121961 tok/s)
+[main_muon_all2d_s2] step 350/762 tok 91.8M loss 2.0499 gn 0.434 urms_m 0.0008425 urms_s 6.982e-06 121927 tok/s mem 2457MB
+[main_muon_all2d_s2] step 400/762 tok 104.9M loss 1.7593 gn 0.411 urms_m 0.0008524 urms_s 8.282e-06 121898 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 400 tokens 104857600 val_loss 2.0775 (860.2s, 121898 tok/s)
+[main_muon_all2d_s2] step 450/762 tok 118.0M loss 1.9725 gn 0.423 urms_m 0.0008592 urms_s 6.889e-06 121863 tok/s mem 2457MB
+[main_muon_all2d_s2] step 500/762 tok 131.1M loss 1.9148 gn 0.403 urms_m 0.000841 urms_s 6.281e-06 121823 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 500 tokens 131072000 val_loss 1.9760 (1075.9s, 121823 tok/s)
+[main_muon_all2d_s2] step 550/762 tok 144.2M loss 1.9861 gn 0.414 urms_m 0.0008362 urms_s 7.67e-06 121943 tok/s mem 2457MB
+[main_muon_all2d_s2] step 600/762 tok 157.3M loss 1.8756 gn 0.454 urms_m 0.0008543 urms_s 6.628e-06 122343 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 600 tokens 157286400 val_loss 1.9284 (1285.6s, 122343 tok/s)
+[main_muon_all2d_s2] step 650/762 tok 170.4M loss 2.0942 gn 0.378 urms_m 0.0008476 urms_s 8.447e-06 122258 tok/s mem 2457MB
+[main_muon_all2d_s2] step 700/762 tok 183.5M loss 2.0359 gn 0.472 urms_m 0.0008557 urms_s 7.141e-06 122152 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 700 tokens 183500800 val_loss 1.9010 (1502.2s, 122152 tok/s)
+[main_muon_all2d_s2] step 750/762 tok 196.6M loss 1.7057 gn 0.339 urms_m 0.0008359 urms_s 6.063e-06 122072 tok/s mem 2457MB
+[main_muon_all2d_s2] step 762/762 tok 199.8M loss 1.8265 gn 0.396 urms_m 0.0008613 urms_s 7.09e-06 122060 tok/s mem 2457MB
+[main_muon_all2d_s2] eval step 762 tokens 199753728 val_loss 1.8833 (1636.5s, 122060 tok/s)
+[main_muon_all2d_s2] DONE status=ok tokens=199753728 final_val=1.8833267837762833 train_time=1636.5s throughput=122060 tok/s peak_mem=2457MB
+[abl_nslr_ns1_lr0] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=1 wd=0.1 rms=0.2 lr_muon=0.008201 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns1_lr0] step 50/76 tok 13.1M loss 6.3679 gn 0.558 urms_m 0.0001145 urms_s 8.885e-05 122883 tok/s mem 2457MB
+[abl_nslr_ns1_lr0] step 76/76 tok 19.9M loss 6.3499 gn 3.196 urms_m 0.000137 urms_s 3.136e-05 122946 tok/s mem 2457MB
+[abl_nslr_ns1_lr0] eval step 76 tokens 19922944 val_loss 6.2867 (162.0s, 122946 tok/s)
+[abl_nslr_ns1_lr0] DONE status=ok tokens=19922944 final_val=6.286697871983051 train_time=162.0s throughput=122946 tok/s peak_mem=2457MB
+[abl_nslr_ns1_lr1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=1 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns1_lr1] step 50/76 tok 13.1M loss 6.0129 gn 1.127 urms_m 0.000433 urms_s 3.076e-05 122670 tok/s mem 2457MB
+[abl_nslr_ns1_lr1] step 76/76 tok 19.9M loss 5.5656 gn 0.623 urms_m 0.0004055 urms_s 2.434e-05 122613 tok/s mem 2457MB
+[abl_nslr_ns1_lr1] eval step 76 tokens 19922944 val_loss 5.6292 (162.5s, 122613 tok/s)
+[abl_nslr_ns1_lr1] DONE status=ok tokens=19922944 final_val=5.62922590225935 train_time=162.5s throughput=122613 tok/s peak_mem=2457MB
+[abl_nslr_ns1_lr2] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=1 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns1_lr2] step 50/76 tok 13.1M loss 6.3417 gn 0.866 urms_m 0.0006012 urms_s 2.683e-05 123088 tok/s mem 2457MB
+[abl_nslr_ns1_lr2] step 76/76 tok 19.9M loss 5.8732 gn 0.620 urms_m 0.0007089 urms_s 2.599e-05 122916 tok/s mem 2457MB
+[abl_nslr_ns1_lr2] eval step 76 tokens 19922944 val_loss 5.8987 (162.1s, 122916 tok/s)
+[abl_nslr_ns1_lr2] DONE status=ok tokens=19922944 final_val=5.89868376404047 train_time=162.1s throughput=122916 tok/s peak_mem=2457MB
+[abl_nslr_ns1_lr3] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=1 wd=0.1 rms=0.2 lr_muon=0.065606 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns1_lr3] step 50/76 tok 13.1M loss 6.2210 gn 0.337 urms_m 0.00163 urms_s 2.871e-05 122959 tok/s mem 2457MB
+[abl_nslr_ns1_lr3] step 76/76 tok 19.9M loss 5.7528 gn 0.439 urms_m 0.001599 urms_s 2.433e-05 122870 tok/s mem 2457MB
+[abl_nslr_ns1_lr3] eval step 76 tokens 19922944 val_loss 5.7885 (162.1s, 122870 tok/s)
+[abl_nslr_ns1_lr3] DONE status=ok tokens=19922944 final_val=5.788540236651897 train_time=162.1s throughput=122870 tok/s peak_mem=2457MB
+[abl_nslr_ns1_lr4] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=1 wd=0.1 rms=0.2 lr_muon=0.131212 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns1_lr4] step 50/76 tok 13.1M loss 6.2599 gn 0.484 urms_m 0.003148 urms_s 3.008e-05 123000 tok/s mem 2457MB
+[abl_nslr_ns1_lr4] step 76/76 tok 19.9M loss 5.7583 gn 0.391 urms_m 0.003283 urms_s 2.7e-05 122894 tok/s mem 2457MB
+[abl_nslr_ns1_lr4] eval step 76 tokens 19922944 val_loss 5.7934 (162.1s, 122893 tok/s)
+[abl_nslr_ns1_lr4] DONE status=ok tokens=19922944 final_val=5.79336841404438 train_time=162.1s throughput=122893 tok/s peak_mem=2457MB
+[abl_nslr_ns2_lr0] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=2 wd=0.1 rms=0.2 lr_muon=0.008201 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns2_lr0] step 50/76 tok 13.1M loss 5.5410 gn 0.965 urms_m 0.0004355 urms_s 3.383e-05 122857 tok/s mem 2457MB
+[abl_nslr_ns2_lr0] step 76/76 tok 19.9M loss 5.0095 gn 0.912 urms_m 0.0004725 urms_s 2.536e-05 122866 tok/s mem 2457MB
+[abl_nslr_ns2_lr0] eval step 76 tokens 19922944 val_loss 5.0424 (162.2s, 122865 tok/s)
+[abl_nslr_ns2_lr0] DONE status=ok tokens=19922944 final_val=5.042365185916424 train_time=162.2s throughput=122865 tok/s peak_mem=2457MB
+[abl_nslr_ns2_lr1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=2 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns2_lr1] step 50/76 tok 13.1M loss 5.7830 gn 0.767 urms_m 0.0007591 urms_s 3.283e-05 123249 tok/s mem 2457MB
+[abl_nslr_ns2_lr1] step 76/76 tok 19.9M loss 5.2459 gn 0.452 urms_m 0.0008431 urms_s 2.568e-05 123212 tok/s mem 2457MB
+[abl_nslr_ns2_lr1] eval step 76 tokens 19922944 val_loss 5.2616 (161.7s, 123212 tok/s)
+[abl_nslr_ns2_lr1] DONE status=ok tokens=19922944 final_val=5.261627376079559 train_time=161.7s throughput=123212 tok/s peak_mem=2457MB
+[abl_nslr_ns2_lr2] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=2 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns2_lr2] step 50/76 tok 13.1M loss 5.8866 gn 0.410 urms_m 0.001508 urms_s 3.187e-05 123227 tok/s mem 2457MB
+[abl_nslr_ns2_lr2] step 76/76 tok 19.9M loss 5.3330 gn 0.386 urms_m 0.001693 urms_s 2.613e-05 123049 tok/s mem 2457MB
+[abl_nslr_ns2_lr2] eval step 76 tokens 19922944 val_loss 5.3460 (161.9s, 123049 tok/s)
+[abl_nslr_ns2_lr2] DONE status=ok tokens=19922944 final_val=5.345971688628197 train_time=161.9s throughput=123049 tok/s peak_mem=2457MB
+[abl_nslr_ns2_lr3] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=2 wd=0.1 rms=0.2 lr_muon=0.065606 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns2_lr3] step 50/76 tok 13.1M loss 5.8777 gn 0.436 urms_m 0.002925 urms_s 3.298e-05 122786 tok/s mem 2457MB
+[abl_nslr_ns2_lr3] step 76/76 tok 19.9M loss 5.3542 gn 0.436 urms_m 0.003397 urms_s 2.56e-05 122709 tok/s mem 2457MB
+[abl_nslr_ns2_lr3] eval step 76 tokens 19922944 val_loss 5.3708 (162.4s, 122709 tok/s)
+[abl_nslr_ns2_lr3] DONE status=ok tokens=19922944 final_val=5.370806768536568 train_time=162.4s throughput=122709 tok/s peak_mem=2457MB
+[abl_nslr_ns2_lr4] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=2 wd=0.1 rms=0.2 lr_muon=0.131212 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns2_lr4] step 50/76 tok 13.1M loss 5.9708 gn 0.688 urms_m 0.005186 urms_s 3.32e-05 122766 tok/s mem 2457MB
+[abl_nslr_ns2_lr4] step 76/76 tok 19.9M loss 5.4886 gn 0.517 urms_m 0.006161 urms_s 2.672e-05 122793 tok/s mem 2457MB
+[abl_nslr_ns2_lr4] eval step 76 tokens 19922944 val_loss 5.5087 (162.2s, 122793 tok/s)
+[abl_nslr_ns2_lr4] DONE status=ok tokens=19922944 final_val=5.508722364902496 train_time=162.2s throughput=122792 tok/s peak_mem=2457MB
+[abl_nslr_ns3_lr0] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.008201 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns3_lr0] step 50/76 tok 13.1M loss 5.2921 gn 0.808 urms_m 0.0008045 urms_s 3.366e-05 122384 tok/s mem 2457MB
+[abl_nslr_ns3_lr0] step 76/76 tok 19.9M loss 4.7275 gn 0.865 urms_m 0.0008691 urms_s 2.444e-05 122298 tok/s mem 2457MB
+[abl_nslr_ns3_lr0] eval step 76 tokens 19922944 val_loss 4.7677 (162.9s, 122298 tok/s)
+[abl_nslr_ns3_lr0] DONE status=ok tokens=19922944 final_val=4.7677439376711845 train_time=162.9s throughput=122298 tok/s peak_mem=2457MB
+[abl_nslr_ns3_lr1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns3_lr1] step 50/76 tok 13.1M loss 5.4919 gn 0.826 urms_m 0.001361 urms_s 3.359e-05 122199 tok/s mem 2457MB
+[abl_nslr_ns3_lr1] step 76/76 tok 19.9M loss 4.9247 gn 0.520 urms_m 0.001564 urms_s 2.494e-05 122121 tok/s mem 2457MB
+[abl_nslr_ns3_lr1] eval step 76 tokens 19922944 val_loss 4.9569 (163.1s, 122121 tok/s)
+[abl_nslr_ns3_lr1] DONE status=ok tokens=19922944 final_val=4.9569351226091385 train_time=163.1s throughput=122121 tok/s peak_mem=2457MB
+[abl_nslr_ns3_lr2] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns3_lr2] step 50/76 tok 13.1M loss 5.5099 gn 0.790 urms_m 0.002626 urms_s 3.382e-05 122045 tok/s mem 2457MB
+[abl_nslr_ns3_lr2] step 76/76 tok 19.9M loss 4.9886 gn 0.438 urms_m 0.002963 urms_s 2.462e-05 121973 tok/s mem 2457MB
+[abl_nslr_ns3_lr2] eval step 76 tokens 19922944 val_loss 5.0131 (163.3s, 121973 tok/s)
+[abl_nslr_ns3_lr2] DONE status=ok tokens=19922944 final_val=5.013127341866493 train_time=163.3s throughput=121973 tok/s peak_mem=2457MB
+[abl_nslr_ns3_lr3] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.065606 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns3_lr3] step 50/76 tok 13.1M loss 5.4997 gn 0.673 urms_m 0.005553 urms_s 3.374e-05 121997 tok/s mem 2457MB
+[abl_nslr_ns3_lr3] step 76/76 tok 19.9M loss 5.0208 gn 0.516 urms_m 0.006274 urms_s 2.607e-05 122023 tok/s mem 2457MB
+[abl_nslr_ns3_lr3] eval step 76 tokens 19922944 val_loss 5.0461 (163.3s, 122023 tok/s)
+[abl_nslr_ns3_lr3] DONE status=ok tokens=19922944 final_val=5.046067506074905 train_time=163.3s throughput=122023 tok/s peak_mem=2457MB
+[abl_nslr_ns3_lr4] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.131212 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns3_lr4] step 50/76 tok 13.1M loss 5.5889 gn 0.906 urms_m 0.01043 urms_s 3.487e-05 122325 tok/s mem 2457MB
+[abl_nslr_ns3_lr4] step 76/76 tok 19.9M loss 5.1299 gn 0.951 urms_m 0.01158 urms_s 3.373e-05 122539 tok/s mem 2457MB
+[abl_nslr_ns3_lr4] eval step 76 tokens 19922944 val_loss 5.1679 (162.6s, 122539 tok/s)
+[abl_nslr_ns3_lr4] DONE status=ok tokens=19922944 final_val=5.167903304100037 train_time=162.6s throughput=122539 tok/s peak_mem=2457MB
+[abl_nslr_ns5_lr0] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.008201 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns5_lr0] step 50/76 tok 13.1M loss 5.1890 gn 0.849 urms_m 0.001445 urms_s 3.414e-05 122348 tok/s mem 2457MB
+[abl_nslr_ns5_lr0] step 76/76 tok 19.9M loss 4.5521 gn 0.725 urms_m 0.001501 urms_s 2.499e-05 122422 tok/s mem 2457MB
+[abl_nslr_ns5_lr0] eval step 76 tokens 19922944 val_loss 4.6012 (162.7s, 122421 tok/s)
+[abl_nslr_ns5_lr0] DONE status=ok tokens=19922944 final_val=4.60118967294693 train_time=162.7s throughput=122421 tok/s peak_mem=2457MB
+[abl_nslr_ns5_lr1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns5_lr1] step 50/76 tok 13.1M loss 5.0904 gn 0.349 urms_m 0.003011 urms_s 3.343e-05 122656 tok/s mem 2457MB
+[abl_nslr_ns5_lr1] step 76/76 tok 19.9M loss 4.4837 gn 0.476 urms_m 0.003019 urms_s 2.486e-05 122628 tok/s mem 2457MB
+[abl_nslr_ns5_lr1] eval step 76 tokens 19922944 val_loss 4.5400 (162.5s, 122628 tok/s)
+[abl_nslr_ns5_lr1] DONE status=ok tokens=19922944 final_val=4.539964415132999 train_time=162.5s throughput=122628 tok/s peak_mem=2457MB
+[abl_nslr_ns5_lr2] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns5_lr2] step 50/76 tok 13.1M loss 5.1682 gn 0.890 urms_m 0.00595 urms_s 3.425e-05 122595 tok/s mem 2457MB
+[abl_nslr_ns5_lr2] step 76/76 tok 19.9M loss 4.5719 gn 0.388 urms_m 0.006095 urms_s 2.452e-05 122440 tok/s mem 2457MB
+[abl_nslr_ns5_lr2] eval step 76 tokens 19922944 val_loss 4.6305 (162.7s, 122440 tok/s)
+[abl_nslr_ns5_lr2] DONE status=ok tokens=19922944 final_val=4.630527004599571 train_time=162.7s throughput=122440 tok/s peak_mem=2457MB
+[abl_nslr_ns5_lr3] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.065606 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns5_lr3] step 50/76 tok 13.1M loss 5.2327 gn 0.559 urms_m 0.0119 urms_s 3.439e-05 122131 tok/s mem 2457MB
+[abl_nslr_ns5_lr3] step 76/76 tok 19.9M loss 4.7284 gn 2.429 urms_m 0.01211 urms_s 4.556e-05 122094 tok/s mem 2457MB
+[abl_nslr_ns5_lr3] eval step 76 tokens 19922944 val_loss 4.7737 (163.2s, 122094 tok/s)
+[abl_nslr_ns5_lr3] DONE status=ok tokens=19922944 final_val=4.77368950098753 train_time=163.2s throughput=122094 tok/s peak_mem=2457MB
+[abl_nslr_ns5_lr4] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.131212 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns5_lr4] step 50/76 tok 13.1M loss 5.3639 gn 1.244 urms_m 0.02331 urms_s 4.887e-05 122007 tok/s mem 2457MB
+[abl_nslr_ns5_lr4] step 76/76 tok 19.9M loss 4.9964 gn 2.806 urms_m 0.02411 urms_s 9.205e-05 122059 tok/s mem 2457MB
+[abl_nslr_ns5_lr4] eval step 76 tokens 19922944 val_loss 5.0527 (163.2s, 122059 tok/s)
+[abl_nslr_ns5_lr4] DONE status=ok tokens=19922944 final_val=5.052725128829479 train_time=163.2s throughput=122059 tok/s peak_mem=2457MB
+[abl_nslr_ns8_lr0] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=8 wd=0.1 rms=0.2 lr_muon=0.008201 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns8_lr0] step 50/76 tok 13.1M loss 5.1656 gn 0.697 urms_m 0.001488 urms_s 3.384e-05 121265 tok/s mem 2457MB
+[abl_nslr_ns8_lr0] step 76/76 tok 19.9M loss 4.5170 gn 0.436 urms_m 0.001495 urms_s 2.463e-05 121228 tok/s mem 2457MB
+[abl_nslr_ns8_lr0] eval step 76 tokens 19922944 val_loss 4.5839 (164.3s, 121228 tok/s)
+[abl_nslr_ns8_lr0] DONE status=ok tokens=19922944 final_val=4.583904057741165 train_time=164.3s throughput=121228 tok/s peak_mem=2457MB
+[abl_nslr_ns8_lr1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=8 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns8_lr1] step 50/76 tok 13.1M loss 5.1233 gn 0.435 urms_m 0.002972 urms_s 3.363e-05 121290 tok/s mem 2457MB
+[abl_nslr_ns8_lr1] step 76/76 tok 19.9M loss 4.4917 gn 0.374 urms_m 0.002987 urms_s 2.466e-05 121210 tok/s mem 2457MB
+[abl_nslr_ns8_lr1] eval step 76 tokens 19922944 val_loss 4.5536 (164.4s, 121209 tok/s)
+[abl_nslr_ns8_lr1] DONE status=ok tokens=19922944 final_val=4.553599037230015 train_time=164.4s throughput=121209 tok/s peak_mem=2457MB
+[abl_nslr_ns8_lr2] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=8 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns8_lr2] step 50/76 tok 13.1M loss 5.1316 gn 0.380 urms_m 0.005942 urms_s 3.384e-05 121221 tok/s mem 2457MB
+[abl_nslr_ns8_lr2] step 76/76 tok 19.9M loss 4.5432 gn 0.337 urms_m 0.005998 urms_s 2.462e-05 121132 tok/s mem 2457MB
+[abl_nslr_ns8_lr2] eval step 76 tokens 19922944 val_loss 4.6022 (164.5s, 121132 tok/s)
+[abl_nslr_ns8_lr2] DONE status=ok tokens=19922944 final_val=4.602188564836979 train_time=164.5s throughput=121132 tok/s peak_mem=2457MB
+[abl_nslr_ns8_lr3] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=8 wd=0.1 rms=0.2 lr_muon=0.065606 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns8_lr3] step 50/76 tok 13.1M loss 5.2089 gn 0.567 urms_m 0.01187 urms_s 3.447e-05 121033 tok/s mem 2457MB
+[abl_nslr_ns8_lr3] step 76/76 tok 19.9M loss 4.7026 gn 1.409 urms_m 0.01198 urms_s 4.405e-05 121068 tok/s mem 2457MB
+[abl_nslr_ns8_lr3] eval step 76 tokens 19922944 val_loss 4.7576 (164.6s, 121068 tok/s)
+[abl_nslr_ns8_lr3] DONE status=ok tokens=19922944 final_val=4.757559813559055 train_time=164.6s throughput=121067 tok/s peak_mem=2457MB
+[abl_nslr_ns8_lr4] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=8 wd=0.1 rms=0.2 lr_muon=0.131212 lr_sgd=0.029877 mu=0.9
+[abl_nslr_ns8_lr4] step 50/76 tok 13.1M loss 5.3598 gn 1.988 urms_m 0.02382 urms_s 5.741e-05 121392 tok/s mem 2457MB
+[abl_nslr_ns8_lr4] step 76/76 tok 19.9M loss 5.0258 gn 5.638 urms_m 0.02392 urms_s 0.0001693 121579 tok/s mem 2457MB
+[abl_nslr_ns8_lr4] eval step 76 tokens 19922944 val_loss 5.0679 (163.9s, 121579 tok/s)
+[abl_nslr_ns8_lr4] DONE status=ok tokens=19922944 final_val=5.067880496382713 train_time=163.9s throughput=121579 tok/s peak_mem=2457MB
+[ablate] NS=1: best lr=0.016401 (val=5.6292)
+[ablate] NS=2: best lr=0.008201 (val=5.0424)
+[ablate] NS=3: best lr=0.008201 (val=4.7677)
+[ablate] NS=5: best lr=0.016401 (val=4.5400)
+[ablate] NS=8: best lr=0.016401 (val=4.5536)
+[abl_nsmom_ns1_m90] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=1 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.9
+[abl_nsmom_ns1_m90] step 50/76 tok 13.1M loss 6.0129 gn 1.127 urms_m 0.000433 urms_s 3.076e-05 123235 tok/s mem 2457MB
+[abl_nsmom_ns1_m90] step 76/76 tok 19.9M loss 5.5656 gn 0.623 urms_m 0.0004055 urms_s 2.434e-05 123152 tok/s mem 2457MB
+[abl_nsmom_ns1_m90] eval step 76 tokens 19922944 val_loss 5.6292 (161.8s, 123152 tok/s)
+[abl_nsmom_ns1_m90] DONE status=ok tokens=19922944 final_val=5.62922590225935 train_time=161.8s throughput=123152 tok/s peak_mem=2457MB
+[abl_nsmom_ns1_m99] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=1 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.99
+[abl_nsmom_ns1_m99] step 50/76 tok 13.1M loss 6.1831 gn 0.448 urms_m 0.0003813 urms_s 3.301e-05 123519 tok/s mem 2457MB
+[abl_nsmom_ns1_m99] step 76/76 tok 19.9M loss 5.7918 gn 0.438 urms_m 0.0003842 urms_s 2.441e-05 123493 tok/s mem 2457MB
+[abl_nsmom_ns1_m99] eval step 76 tokens 19922944 val_loss 5.8365 (161.3s, 123492 tok/s)
+[abl_nsmom_ns1_m99] DONE status=ok tokens=19922944 final_val=5.836524590849876 train_time=161.3s throughput=123492 tok/s peak_mem=2457MB
+[abl_nsmom_ns3_m90] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.008201 lr_sgd=0.029877 mu=0.9
+[abl_nsmom_ns3_m90] step 50/76 tok 13.1M loss 5.2921 gn 0.808 urms_m 0.0008045 urms_s 3.366e-05 123042 tok/s mem 2457MB
+[abl_nsmom_ns3_m90] step 76/76 tok 19.9M loss 4.7275 gn 0.865 urms_m 0.0008691 urms_s 2.444e-05 122962 tok/s mem 2457MB
+[abl_nsmom_ns3_m90] eval step 76 tokens 19922944 val_loss 4.7677 (162.0s, 122962 tok/s)
+[abl_nsmom_ns3_m90] DONE status=ok tokens=19922944 final_val=4.7677439376711845 train_time=162.0s throughput=122962 tok/s peak_mem=2457MB
+[abl_nsmom_ns3_m99] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=3 wd=0.1 rms=0.2 lr_muon=0.008201 lr_sgd=0.029877 mu=0.99
+[abl_nsmom_ns3_m99] step 50/76 tok 13.1M loss 5.4342 gn 0.728 urms_m 0.0006966 urms_s 3.412e-05 122796 tok/s mem 2457MB
+[abl_nsmom_ns3_m99] step 76/76 tok 19.9M loss 4.9696 gn 0.383 urms_m 0.0007354 urms_s 2.478e-05 122635 tok/s mem 2457MB
+[abl_nsmom_ns3_m99] eval step 76 tokens 19922944 val_loss 5.0054 (162.5s, 122635 tok/s)
+[abl_nsmom_ns3_m99] DONE status=ok tokens=19922944 final_val=5.0054192170500755 train_time=162.5s throughput=122635 tok/s peak_mem=2457MB
+[abl_nsmom_ns5_m90] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.9
+[abl_nsmom_ns5_m90] step 50/76 tok 13.1M loss 5.0903 gn 0.345 urms_m 0.003011 urms_s 3.343e-05 121953 tok/s mem 2457MB
+[abl_nsmom_ns5_m90] step 76/76 tok 19.9M loss 4.4822 gn 0.456 urms_m 0.003018 urms_s 2.482e-05 121967 tok/s mem 2457MB
+[abl_nsmom_ns5_m90] eval step 76 tokens 19922944 val_loss 4.5538 (163.3s, 121967 tok/s)
+[abl_nsmom_ns5_m90] DONE status=ok tokens=19922944 final_val=4.553815707564354 train_time=163.3s throughput=121967 tok/s peak_mem=2457MB
+[abl_nsmom_ns5_m99] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=76 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.016401 lr_sgd=0.029877 mu=0.99
+[abl_nsmom_ns5_m99] step 50/76 tok 13.1M loss 5.2366 gn 0.409 urms_m 0.002656 urms_s 3.371e-05 121611 tok/s mem 2457MB
+[abl_nsmom_ns5_m99] step 76/76 tok 19.9M loss 4.7501 gn 0.321 urms_m 0.002734 urms_s 2.433e-05 121648 tok/s mem 2457MB
+[abl_nsmom_ns5_m99] eval step 76 tokens 19922944 val_loss 4.7973 (163.8s, 121648 tok/s)
+[abl_nsmom_ns5_m99] DONE status=ok tokens=19922944 final_val=4.797288097441196 train_time=163.8s throughput=121648 tok/s peak_mem=2457MB
+[abl_wd_0p0] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.0 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_wd_0p0] step 50/191 tok 13.1M loss 5.1565 gn 0.493 urms_m 0.006029 urms_s 3.376e-05 121698 tok/s mem 2457MB
+[abl_wd_0p0] step 100/191 tok 26.2M loss 4.3082 gn 0.395 urms_m 0.005987 urms_s 2.188e-05 121588 tok/s mem 2457MB
+[abl_wd_0p0] step 150/191 tok 39.3M loss 4.0218 gn 1.209 urms_m 0.005903 urms_s 3.333e-05 121567 tok/s mem 2457MB
+[abl_wd_0p0] step 191/191 tok 50.1M loss 3.8472 gn 2.766 urms_m 0.005903 urms_s 9.385e-05 121565 tok/s mem 2457MB
+[abl_wd_0p0] eval step 191 tokens 50069504 val_loss 3.8739 (411.9s, 121565 tok/s)
+[abl_wd_0p0] DONE status=ok tokens=50069504 final_val=3.8739319145679474 train_time=411.9s throughput=121565 tok/s peak_mem=2457MB
+[abl_wd_0p01] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.01 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_wd_0p01] step 50/191 tok 13.1M loss 5.1572 gn 0.386 urms_m 0.006023 urms_s 3.369e-05 121452 tok/s mem 2457MB
+[abl_wd_0p01] step 100/191 tok 26.2M loss 4.3129 gn 0.421 urms_m 0.005983 urms_s 2.176e-05 121503 tok/s mem 2457MB
+[abl_wd_0p01] step 150/191 tok 39.3M loss 4.0093 gn 0.800 urms_m 0.005909 urms_s 3.053e-05 121712 tok/s mem 2457MB
+[abl_wd_0p01] step 191/191 tok 50.1M loss 3.7704 gn 2.283 urms_m 0.005898 urms_s 5.219e-05 121837 tok/s mem 2457MB
+[abl_wd_0p01] eval step 191 tokens 50069504 val_loss 3.8010 (411.0s, 121837 tok/s)
+[abl_wd_0p01] DONE status=ok tokens=50069504 final_val=3.8009722530841827 train_time=411.0s throughput=121837 tok/s peak_mem=2457MB
+[abl_wd_0p1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_wd_0p1] step 50/191 tok 13.1M loss 5.1741 gn 0.959 urms_m 0.005958 urms_s 3.413e-05 122191 tok/s mem 2457MB
+[abl_wd_0p1] step 100/191 tok 26.2M loss 4.2829 gn 0.454 urms_m 0.005997 urms_s 2.144e-05 122184 tok/s mem 2457MB
+[abl_wd_0p1] step 150/191 tok 39.3M loss 3.9132 gn 0.429 urms_m 0.005909 urms_s 1.893e-05 122274 tok/s mem 2457MB
+[abl_wd_0p1] step 191/191 tok 50.1M loss 3.6328 gn 0.468 urms_m 0.005917 urms_s 1.658e-05 122303 tok/s mem 2457MB
+[abl_wd_0p1] eval step 191 tokens 50069504 val_loss 3.6537 (409.4s, 122303 tok/s)
+[abl_wd_0p1] DONE status=ok tokens=50069504 final_val=3.6536839306354523 train_time=409.4s throughput=122303 tok/s peak_mem=2457MB
+[abl_rms_0p1] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.1 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_rms_0p1] step 50/191 tok 13.1M loss 5.1130 gn 0.395 urms_m 0.002996 urms_s 3.342e-05 122227 tok/s mem 2457MB
+[abl_rms_0p1] step 100/191 tok 26.2M loss 4.1329 gn 0.319 urms_m 0.002972 urms_s 2.106e-05 122060 tok/s mem 2457MB
+[abl_rms_0p1] step 150/191 tok 39.3M loss 3.7241 gn 0.371 urms_m 0.002931 urms_s 1.644e-05 121931 tok/s mem 2457MB
+[abl_rms_0p1] step 191/191 tok 50.1M loss 3.3976 gn 0.448 urms_m 0.002927 urms_s 1.43e-05 121859 tok/s mem 2457MB
+[abl_rms_0p1] eval step 191 tokens 50069504 val_loss 3.4413 (410.9s, 121859 tok/s)
+[abl_rms_0p1] DONE status=ok tokens=50069504 final_val=3.4412661008536816 train_time=410.9s throughput=121859 tok/s peak_mem=2457MB
+[abl_rms_0p2] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_rms_0p2] step 50/191 tok 13.1M loss 5.1741 gn 0.962 urms_m 0.005959 urms_s 3.413e-05 121671 tok/s mem 2457MB
+[abl_rms_0p2] step 100/191 tok 26.2M loss 4.2905 gn 0.373 urms_m 0.005978 urms_s 2.129e-05 121623 tok/s mem 2457MB
+[abl_rms_0p2] step 150/191 tok 39.3M loss 3.9317 gn 0.523 urms_m 0.005938 urms_s 1.86e-05 121607 tok/s mem 2457MB
+[abl_rms_0p2] step 191/191 tok 50.1M loss 3.6152 gn 0.386 urms_m 0.005908 urms_s 1.644e-05 121582 tok/s mem 2457MB
+[abl_rms_0p2] eval step 191 tokens 50069504 val_loss 3.6333 (411.8s, 121582 tok/s)
+[abl_rms_0p2] DONE status=ok tokens=50069504 final_val=3.6333245933055878 train_time=411.8s throughput=121582 tok/s peak_mem=2457MB
+[abl_rms_0p3] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.3 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_rms_0p3] step 50/191 tok 13.1M loss 5.2030 gn 0.541 urms_m 0.008971 urms_s 3.413e-05 121303 tok/s mem 2457MB
+[abl_rms_0p3] step 100/191 tok 26.2M loss 4.4477 gn 1.906 urms_m 0.009044 urms_s 4.322e-05 121367 tok/s mem 2457MB
+[abl_rms_0p3] step 150/191 tok 39.3M loss 4.6686 gn 8.674 urms_m 0.009055 urms_s 0.0003071 121586 tok/s mem 2457MB
+[abl_rms_0p3] step 191/191 tok 50.1M loss 4.6227 gn 8.227 urms_m 0.009056 urms_s 0.0003288 121781 tok/s mem 2457MB
+[abl_rms_0p3] eval step 191 tokens 50069504 val_loss 4.6303 (411.1s, 121781 tok/s)
+[abl_rms_0p3] DONE status=ok tokens=50069504 final_val=4.630343496799469 train_time=411.1s throughput=121781 tok/s peak_mem=2457MB
+[abl_mom_0p9] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_mom_0p9] step 50/191 tok 13.1M loss 5.1741 gn 0.962 urms_m 0.005959 urms_s 3.413e-05 122192 tok/s mem 2457MB
+[abl_mom_0p9] step 100/191 tok 26.2M loss 4.2859 gn 0.417 urms_m 0.005993 urms_s 2.136e-05 122267 tok/s mem 2457MB
+[abl_mom_0p9] step 150/191 tok 39.3M loss 3.9294 gn 0.602 urms_m 0.005928 urms_s 1.928e-05 122302 tok/s mem 2457MB
+[abl_mom_0p9] step 191/191 tok 50.1M loss 3.6231 gn 0.444 urms_m 0.005908 urms_s 1.727e-05 122372 tok/s mem 2457MB
+[abl_mom_0p9] eval step 191 tokens 50069504 val_loss 3.6337 (409.2s, 122372 tok/s)
+[abl_mom_0p9] DONE status=ok tokens=50069504 final_val=3.6336724907159805 train_time=409.2s throughput=122372 tok/s peak_mem=2457MB
+[abl_mom_0p95] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.95
+[abl_mom_0p95] step 50/191 tok 13.1M loss 5.2273 gn 0.309 urms_m 0.005525 urms_s 3.351e-05 130125 tok/s mem 2457MB
+[abl_mom_0p95] step 100/191 tok 26.2M loss 4.4799 gn 0.404 urms_m 0.006085 urms_s 2.223e-05 128535 tok/s mem 2457MB
+[abl_mom_0p95] step 150/191 tok 39.3M loss 4.2434 gn 1.498 urms_m 0.005965 urms_s 4.692e-05 126203 tok/s mem 2457MB
+[abl_mom_0p95] step 191/191 tok 50.1M loss 4.1840 gn 4.346 urms_m 0.005946 urms_s 0.0001372 125083 tok/s mem 2457MB
+[abl_mom_0p95] eval step 191 tokens 50069504 val_loss 4.2015 (400.3s, 125083 tok/s)
+[abl_mom_0p95] DONE status=ok tokens=50069504 final_val=4.201472915709019 train_time=400.3s throughput=125083 tok/s peak_mem=2457MB
+[abl_mom_0p99] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.99
+[abl_mom_0p99] step 50/191 tok 13.1M loss 5.3286 gn 0.328 urms_m 0.005205 urms_s 3.35e-05 121207 tok/s mem 2457MB
+[abl_mom_0p99] step 100/191 tok 26.2M loss 4.6863 gn 0.554 urms_m 0.005366 urms_s 2.488e-05 121149 tok/s mem 2457MB
+[abl_mom_0p99] step 150/191 tok 39.3M loss 4.5436 gn 2.330 urms_m 0.005587 urms_s 0.0001195 121226 tok/s mem 2457MB
+[abl_mom_0p99] step 191/191 tok 50.1M loss 4.5640 gn 4.693 urms_m 0.005789 urms_s 0.0001402 121333 tok/s mem 2457MB
+[abl_mom_0p99] eval step 191 tokens 50069504 val_loss 4.5758 (412.7s, 121333 tok/s)
+[abl_mom_0p99] DONE status=ok tokens=50069504 final_val=4.575768426060677 train_time=412.7s throughput=121333 tok/s peak_mem=2457MB
+[abl_batch_0p26M] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=191 batch_tokens=262144 grad_accum=32 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_batch_0p26M] step 50/191 tok 13.1M loss 5.1696 gn 0.850 urms_m 0.005941 urms_s 3.417e-05 121428 tok/s mem 2457MB
+[abl_batch_0p26M] step 100/191 tok 26.2M loss 4.2842 gn 0.474 urms_m 0.006001 urms_s 2.129e-05 121382 tok/s mem 2457MB
+[abl_batch_0p26M] step 150/191 tok 39.3M loss 3.9057 gn 0.437 urms_m 0.005911 urms_s 1.879e-05 121506 tok/s mem 2457MB
+[abl_batch_0p26M] step 191/191 tok 50.1M loss 3.5979 gn 0.376 urms_m 0.005895 urms_s 1.648e-05 121595 tok/s mem 2457MB
+[abl_batch_0p26M] eval step 191 tokens 50069504 val_loss 3.6221 (411.8s, 121595 tok/s)
+[abl_batch_0p26M] DONE status=ok tokens=50069504 final_val=3.622149296104908 train_time=411.8s throughput=121595 tok/s peak_mem=2457MB
+[abl_batch_0p52M] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=95 batch_tokens=524288 grad_accum=64 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_batch_0p52M] step 50/95 tok 26.2M loss 5.0377 gn 0.564 urms_m 0.006023 urms_s 3.392e-05 123379 tok/s mem 2457MB
+[abl_batch_0p52M] step 95/95 tok 49.8M loss 4.2291 gn 0.457 urms_m 0.006021 urms_s 2.188e-05 123376 tok/s mem 2457MB
+[abl_batch_0p52M] eval step 95 tokens 49807360 val_loss 4.2799 (403.7s, 123376 tok/s)
+[abl_batch_0p52M] DONE status=ok tokens=49807360 final_val=4.2798982337117195 train_time=403.7s throughput=123376 tok/s peak_mem=2457MB
+[abl_batch_1p05M] method=muon_std params=10787328 muon=5971968 sgd=4815360 steps=48 batch_tokens=1048576 grad_accum=128 micro_batch=32 ns=5 wd=0.1 rms=0.2 lr_muon=0.032803 lr_sgd=0.029877 mu=0.9
+[abl_batch_1p05M] step 48/48 tok 50.3M loss 5.0473 gn 0.383 urms_m 0.006017 urms_s 3.485e-05 123358 tok/s mem 2457MB
+[abl_batch_1p05M] eval step 48 tokens 50331648 val_loss 5.0567 (408.0s, 123357 tok/s)
+[abl_batch_1p05M] DONE status=ok tokens=50331648 final_val=5.056748308241367 train_time=408.0s throughput=123357 tok/s peak_mem=2457MB
+summary counts: {
+  "ablation": {
+    "ok": 43
+  },
+  "main": {
+    "ok": 15
+  },
+  "tuning": {
+    "ok": 58,
+    "diverged": 2
+  }
+}
+
+main runs:
+  muon_std     ok:2.7981  ok:2.8148  ok:2.8072
+  muon_nowd    ok:4.5781  ok:83.1775  ok:181.9351
+  muon_ns3     ok:2.5850  ok:2.6092  ok:2.6143
+  sgd          ok:3.9112  ok:3.8845  ok:3.9255
+  muon_all2d   ok:1.8748  ok:1.8939  ok:1.8833
+
+results dir: M:\课程作业\llm_experiment\results
+[sweep] finished 2026-12-20 01:09:59

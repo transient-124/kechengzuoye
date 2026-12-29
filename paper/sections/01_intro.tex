@@ -1,0 +1,49 @@
+\section{引言}\label{sec:intro}
+
+\subsection{研究背景}
+
+在给定算力预算下，语言模型的预训练效率取决于模型规模、训练数据量和参数更新方式。Chinchilla 缩放律研究表明，随计算预算增加，计算最优的模型参数量与训练词元（token）数大致按相同比例增长\cite{hoffmann2022training}。固定模型规模后，优化器的效率可从两个角度衡量。一是给定训练词元数时的验证损失，二是达到同一损失所需的词元数和实际训练时间。后者还取决于每步更新的计算与通信开销。
+
+Adam 和 AdamW 优化器广泛用于语言模型预训练。Adam（自适应矩估计，Adam）优化器用一阶矩与二阶矩的指数滑动平均为每个坐标构造自适应步长\cite{kingma2015adam}，AdamW（解耦权重衰减，AdamW）优化器把权重衰减从梯度中解耦出来，使正则项不再被自适应缩放扭曲\cite{loshchilov2019decoupled}。公开的 Llama 3 405B 训练使用 AdamW\cite{llama2024herd}，DeepSeek-V3 在 14.8T token 的预训练中同样沿用 AdamW\cite{deepseek2024v3}。对于线性层权重 $W\in\R^{m\times n}$，AdamW 根据各元素的历史梯度分别调整步长，行、列之间的相关性并未显式进入预条件矩阵。
+
+若将整个权重矩阵视为一个更新单元，步长的度量方式便成为算法设计的关键。在线性化目标下，Frobenius 范数约束给出沿负梯度的下降方向，谱范数约束则给出负梯度的极分解因子\cite{bernstein2024old}。Muon 优化器将后一种构造用于动量矩阵，并以多项式迭代近似极分解\cite{jordan2024muon}。由此产生两个相互关联的问题。近似误差如何影响理论下降量？有限步迭代又如何改变实际训练中的更新尺度？
+
+\subsection{工业应用现状}
+
+表~\ref{tab:industry} 列出了代表性模型的预训练配置。采用 Muon 的模型通常按参数类型分配优化器。例如，DeepSeek-V4 对大部分矩阵参数使用 Muon，对词嵌入、预测头和归一化参数使用 AdamW。
+
+\begin{table}[htbp]
+    \centering
+    \caption{工业界大模型预训练的优化器采用情况}\label{tab:industry}
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabularx}{\textwidth}{@{}l l X l@{}}
+        \toprule
+        模型/系列       & 预训练优化器       & 公开信息要点                                                                & 来源                    \\
+        \midrule
+        Llama 3     & AdamW        & Llama 3 405B 训练使用 AdamW                                               & \cite{llama2024herd}  \\
+        DeepSeek-V3 & AdamW        & 14.8T 词元预训练，沿用 AdamW 路线                                               & \cite{deepseek2024v3} \\
+        DeepSeek-V4 & Muon + AdamW & 大部分矩阵参数使用 Muon，词嵌入、预测头、RMSNorm 等使用 AdamW                              & \cite{deepseek2026v4} \\
+        Kimi K2     & MuonClip     & 1.04T 总参数、32B 激活的混合专家（MoE）；Muon 加 QK-Clip，15.5T 词元训练无损失尖峰（loss spike） & \cite{kimi2025k2}     \\
+        GLM-4.5     & Muon 及变体     & 除词嵌入、偏置（bias）、RMSNorm 外使用 Muon；NS 迭代 5 步、动量 0.95、更新均方根（Root Mean Square，RMS）0.2           & \cite{glm2025glm45}   \\
+
+        \bottomrule
+    \end{tabularx}
+
+\end{table}
+
+\subsection{文献综述}
+
+Bottou 等\cite{bottou2018optimization}从随机梯度的噪声与计算成本出发，梳理了方差缩减和曲率近似两类方法。Xu\cite{xu2026survey}进一步区分了梯度的时间估计与更新方向的几何构造。这一区分有助于理解 Muon 的两个步骤。动量利用历次梯度估计当前下降方向，正交化则重新分配该估计在各奇异向量方向上的权重。
+
+在更新方向与数值实现方面，Reddi 等\cite{reddi2018convergence}给出了 Adam 不收敛的反例，并提出 AMSGrad。Bernstein 与 Newhouse\cite{bernstein2024old}说明了范数选择如何决定最速下降方向。Jordan 采用 Newton--Schulz 迭代近似动量矩阵的极分解\cite{jordan2024muon,modded2024}。后续研究分别从数值计算与预条件角度改进这一过程。Polar Express 采用极小极大多项式加速极分解计算\cite{amsel2025polar}，PolarGrad 优化器则引入核范数缩放，以调节正交化后的更新幅度\cite{lau2025polargrad}。
+
+在收敛性理论方面，精确正交化条件下，Shen 等给出非凸情形平均梯度核范数 $O(T^{-1/4})$ 量级的收敛界（忽略对数因子），并从 Hessian 低秩结构解释 Muon 相对 AdamW 的加速来源\cite{shen2025convergence}；Chang 等在“Muon 及其推广”的框架下同时处理非凸与波利亚克–Łojasiewicz（Polyak–Łojasiewicz，PL）条件情形，并引入单批与两批方差缩减，把速率提高到 $\widetilde O(T^{-1/3})$ \cite{chang2025convergence}。对于有限步正交化，Shulgin 等把 Muon 放进不精确线性最小化 oracle（LMO）框架，用常数 $\delta$ 度量近似解与精确解的谱范数偏差，得到被 $1/(1-\delta)$ 放大的 $\widetilde O(T^{-1/4})$ 界，并给出最优步长与动量随 $\delta$ 变化的推论\cite{shulgin2025beyond}。
+
+在工业实践方面，Muon 进入大规模预训练始于 NanoGPT speedrun 与 Moonlight：Moonlight 报告了 Muon 在 MoE 模型上的可扩展性，强调权重衰减对 Muon 不可或缺，并给出更新 RMS 缩放的约定\cite{liu2025muon}。此后，Kimi K2 用 Muon 加查询–键裁剪（Query--Key Clip，QK-Clip）完成 15.5T token 训练，解决了超大规模多头潜在注意力（MLA）训练中的注意力 logits 爆炸\cite{kimi2025k2}；GLM-4.5 除词嵌入、偏置与 RMSNorm 外使用 Muon\cite{glm2025glm45}；DeepSeek-V4 报告在大部分矩阵参数上使用 Muon，并给出分布式与低精度实现的细节\cite{deepseek2026v4}。作为对照，Llama 3 405B 与 DeepSeek-V3 的公开配方仍是 AdamW\cite{llama2024herd,deepseek2024v3}。Essential AI 在公平调参下比较 Muon 与 AdamW 的预训练效率\cite{essentialai2025practical}，与 Wen 等的结论互为补充。Wen 等\cite{wen2025fantastic}发现，在相同调参预算下，Muon 相对 AdamW 的加速幅度随模型规模增大而缩小。这一结果提示，比较预训练效率时应同时报告模型规模、调参预算与目标损失。
+
+\subsection{研究内容}
+
+本文关注两个相互关联的问题。首先，有限步正交化产生的误差如何影响单步下降量与收敛界？其次，在训练数据量和调参预算相同的条件下，正交化精度的提高能否转化为更低的验证损失？
+
+第~\ref{sec:algorithm} 节从谱范数约束下的最速下降出发，推导 Muon 的更新规则。第~\ref{sec:convergence} 节和第~\ref{sec:proof} 节分析确定性精确更新与随机不精确更新的收敛性，并讨论方差缩减和 PL 条件下的结果。第~\ref{sec:simulation} 节通过矩阵回归测量正交化误差，再以动量 SGD 为基线，在语言模型预训练中比较不同 NS 步数、权重衰减系数和参数分组下的验证损失与训练稳定性。第~\ref{sec:conclusion} 节总结主要发现及其适用范围。附录给出补充推导、超参数搜索记录与复现步骤。
