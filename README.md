@@ -4,24 +4,22 @@
 
 ## 目录结构
 
-```
-make_figures.py   插图重绘脚本（从实验结果重绘全部论文插图，不重新训练）
-toy_experiment/   实验一：合成矩阵回归（验证收敛定理 O(1/√T) 斜率）
-  muon.py         精确极分解、Newton–Schulz 迭代
-  experiment.py   问题构造与调参/主实验（支持断点续跑）
-  analyze.py      斜率拟合、汇总表与图
-  results/        全部实验记录（1008 次调参 + 1080 次主实验）
-llm_experiment/   实验二：10.79M 参数 GPT-2 风格模型预训练对比
-  muon.py         Muon 优化器（NS 迭代）与动量 SGD
-  model.py        GPT-2 风格 decoder-only 模型与参数分组
-  data.py         TinyStories 下载、16k BPE 分词器、预分词
-  train.py        单次训练（BF16 autocast + SDPA、梯度累积）
-  sweep.py        调参、主实验、消融（断点续跑）
-  bench.py        吞吐与显存基准
-  analyze.py      汇总表与图
-  configs/        模型与实验配置
-  results/        全部实验记录（72 次调参 + 主实验与消融，逐步日志）
-```
+- `make_figures.py` — 插图重绘脚本（从实验结果重绘全部论文插图，不重新训练）
+- `toy_experiment/` — 实验一：合成矩阵回归（验证收敛定理 O(1/√T) 斜率）
+  - `muon.py` — 精确极分解、Newton–Schulz 迭代
+  - `experiment.py` — 问题构造与调参/主实验（支持断点续跑）
+  - `analyze.py` — 斜率拟合、汇总表与图
+  - `results/` — 全部实验记录（1008 次调参 + 1080 次主实验）
+- `llm_experiment/` — 实验二：10.79M 参数 GPT-2 风格模型预训练对比
+  - `muon.py` — Muon 优化器（NS 迭代）与动量 SGD
+  - `model.py` — GPT-2 风格 decoder-only 模型与参数分组
+  - `data.py` — TinyStories 下载、16k BPE 分词器、预分词
+  - `train.py` — 单次训练（BF16 autocast + SDPA、梯度累积）
+  - `sweep.py` — 调参、主实验、消融（断点续跑）
+  - `bench.py` — 吞吐与显存基准
+  - `analyze.py` — 汇总表与图
+  - `configs/` — 模型与实验配置
+  - `results/` — 全部实验记录（72 次调参 + 主实验与消融，逐步日志）
 
 ## 复现说明
 
